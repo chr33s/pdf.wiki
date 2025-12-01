@@ -2,7 +2,7 @@
 
 # Interface: RC4DropConfig
 
-Defined in: [rc4.ts:89](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/rc4.ts#L89)
+Defined in: [rc4.ts:89](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/rc4.ts#L89)
 
 Configuration options for RC4Drop cipher.
 
@@ -20,7 +20,7 @@ Configuration options for RC4Drop cipher.
 
 > `optional` **drop**: `number`
 
-Defined in: [rc4.ts:93](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/rc4.ts#L93)
+Defined in: [rc4.ts:93](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/rc4.ts#L93)
 
 The number of keystream words to drop. Default 192
 
@@ -30,7 +30,7 @@ The number of keystream words to drop. Default 192
 
 > `optional` **format**: [`CipherFormat`](../wiki/@chr33s.crypto.Interface.CipherFormat)
 
-Defined in: [cipher-core.ts:26](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L26)
+Defined in: [cipher-core.ts:26](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L26)
 
 #### Inherited from
 
@@ -42,7 +42,7 @@ Defined in: [cipher-core.ts:26](https://github.com/chr33s/pdf/blob/8d48a9aa20af3
 
 > `optional` **hasher**: `unknown`
 
-Defined in: [cipher-core.ts:28](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L28)
+Defined in: [cipher-core.ts:28](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L28)
 
 #### Inherited from
 
@@ -54,7 +54,7 @@ Defined in: [cipher-core.ts:28](https://github.com/chr33s/pdf/blob/8d48a9aa20af3
 
 > `optional` **iv**: [`WordArray`](../wiki/@chr33s.crypto.Class.WordArray)
 
-Defined in: [cipher-core.ts:23](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L23)
+Defined in: [cipher-core.ts:23](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L23)
 
 #### Inherited from
 
@@ -66,7 +66,7 @@ Defined in: [cipher-core.ts:23](https://github.com/chr33s/pdf/blob/8d48a9aa20af3
 
 > `optional` **kdf**: [`KDF`](../wiki/@chr33s.crypto.Interface.KDF)
 
-Defined in: [cipher-core.ts:27](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L27)
+Defined in: [cipher-core.ts:27](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L27)
 
 #### Inherited from
 
@@ -78,7 +78,7 @@ Defined in: [cipher-core.ts:27](https://github.com/chr33s/pdf/blob/8d48a9aa20af3
 
 > `optional` **mode**: `BlockCipherModeFactory` \| *typeof* [`CBC`](../wiki/@chr33s.crypto.Class.CBC)
 
-Defined in: [cipher-core.ts:24](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L24)
+Defined in: [cipher-core.ts:24](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L24)
 
 #### Inherited from
 
@@ -90,7 +90,7 @@ Defined in: [cipher-core.ts:24](https://github.com/chr33s/pdf/blob/8d48a9aa20af3
 
 > `optional` **padding**: [`Padding`](../wiki/@chr33s.crypto.Interface.Padding)
 
-Defined in: [cipher-core.ts:25](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L25)
+Defined in: [cipher-core.ts:25](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L25)
 
 #### Inherited from
 
@@ -102,7 +102,7 @@ Defined in: [cipher-core.ts:25](https://github.com/chr33s/pdf/blob/8d48a9aa20af3
 
 > `optional` **salt**: `string` \| [`WordArray`](../wiki/@chr33s.crypto.Class.WordArray)
 
-Defined in: [cipher-core.ts:29](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L29)
+Defined in: [cipher-core.ts:29](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L29)
 
 #### Inherited from
 

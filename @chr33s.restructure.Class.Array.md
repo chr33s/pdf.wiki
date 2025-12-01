@@ -2,7 +2,7 @@
 
 # Class: Array\<T, TResult\>
 
-Defined in: [array.ts:9](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/array.ts#L9)
+Defined in: [array.ts:9](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/array.ts#L9)
 
 ## Extends
 
@@ -28,7 +28,7 @@ Defined in: [array.ts:9](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **new Array**\<`T`, `TResult`\>(`type`, `length?`, `lengthType?`): `ArrayT`\<`T`, `TResult`\>
 
-Defined in: [array.ts:14](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/array.ts#L14)
+Defined in: [array.ts:14](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/array.ts#L14)
 
 #### Parameters
 
@@ -58,7 +58,7 @@ Defined in: [array.ts:14](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > `optional` **length**: [`LengthLike`](../wiki/@chr33s.restructure.TypeAlias.LengthLike)
 
-Defined in: [array.ts:11](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/array.ts#L11)
+Defined in: [array.ts:11](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/array.ts#L11)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [array.ts:11](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > **lengthType**: `LengthType`
 
-Defined in: [array.ts:12](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/array.ts#L12)
+Defined in: [array.ts:12](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/array.ts#L12)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [array.ts:12](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > **type**: `any`
 
-Defined in: [array.ts:10](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/array.ts#L10)
+Defined in: [array.ts:10](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/array.ts#L10)
 
 ## Methods
 
@@ -82,7 +82,7 @@ Defined in: [array.ts:10](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > **decode**(`stream`, `parent?`): `TResult`
 
-Defined in: [array.ts:21](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/array.ts#L21)
+Defined in: [array.ts:21](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/array.ts#L21)
 
 #### Parameters
 
@@ -104,7 +104,7 @@ Defined in: [array.ts:21](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > **encode**(`stream`, `array`, `parent?`): `void`
 
-Defined in: [array.ts:87](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/array.ts#L87)
+Defined in: [array.ts:87](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/array.ts#L87)
 
 #### Parameters
 
@@ -130,7 +130,7 @@ Defined in: [array.ts:87](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > **fromBuffer**(`buffer`): `TResult`
 
-Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/base.ts#L5)
+Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/base.ts#L5)
 
 #### Parameters
 
@@ -152,7 +152,7 @@ Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a50
 
 > **size**(`array?`, `ctx?`, `includePointers?`): `number`
 
-Defined in: [array.ts:63](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/array.ts#L63)
+Defined in: [array.ts:63](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/array.ts#L63)
 
 #### Parameters
 
@@ -178,7 +178,7 @@ Defined in: [array.ts:63](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > **toBuffer**(`value`): `Uint8Array`
 
-Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/base.ts#L10)
+Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/base.ts#L10)
 
 #### Parameters
 

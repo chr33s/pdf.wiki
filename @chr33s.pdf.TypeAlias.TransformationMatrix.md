@@ -4,7 +4,7 @@
 
 > **TransformationMatrix** = \[`number`, `number`, `number`, `number`, `number`, `number`\]
 
-Defined in: [packages/pdf/src/types/matrix.ts:20](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/types/matrix.ts#L20)
+Defined in: [packages/pdf/src/types/matrix.ts:20](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/types/matrix.ts#L20)
 
 A transformation matrix according to section `8.3.3 Common Transformations`
 of the PDF specification (page 117).

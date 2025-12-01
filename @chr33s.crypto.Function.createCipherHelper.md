@@ -4,7 +4,7 @@
 
 > **createCipherHelper**(`CipherClass`): `object`
 
-Defined in: [cipher-core.ts:623](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L623)
+Defined in: [cipher-core.ts:623](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L623)
 
 Creates shortcut functions to a cipher's object interface.
 

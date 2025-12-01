@@ -2,7 +2,7 @@
 
 # Interface: Degrees
 
-Defined in: [packages/pdf/src/api/rotations.ts:15](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/api/rotations.ts#L15)
+Defined in: [packages/pdf/src/api/rotations.ts:15](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/rotations.ts#L15)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/api/rotations.ts:15](https://github.com/chr33s/pdf
 
 > **angle**: `number`
 
-Defined in: [packages/pdf/src/api/rotations.ts:17](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/api/rotations.ts#L17)
+Defined in: [packages/pdf/src/api/rotations.ts:17](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/rotations.ts#L17)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [packages/pdf/src/api/rotations.ts:17](https://github.com/chr33s/pdf
 
 > **type**: `"degrees"`
 
-Defined in: [packages/pdf/src/api/rotations.ts:16](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/api/rotations.ts#L16)
+Defined in: [packages/pdf/src/api/rotations.ts:16](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/rotations.ts#L16)

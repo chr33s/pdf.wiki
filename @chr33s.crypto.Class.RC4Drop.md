@@ -2,7 +2,7 @@
 
 # Class: RC4Drop
 
-Defined in: [rc4.ts:100](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/rc4.ts#L100)
+Defined in: [rc4.ts:100](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/rc4.ts#L100)
 
 Modified RC4 stream cipher algorithm.
 This version drops initial keystream bytes to avoid known weaknesses.
@@ -17,7 +17,7 @@ This version drops initial keystream bytes to avoid known weaknesses.
 
 > **new RC4Drop**(`xformMode`, `key`, `cfg`): `RC4Drop`
 
-Defined in: [rc4.ts:103](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/rc4.ts#L103)
+Defined in: [rc4.ts:103](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/rc4.ts#L103)
 
 #### Parameters
 
@@ -47,7 +47,7 @@ Defined in: [rc4.ts:103](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > `protected` **\_data**: [`WordArray`](../wiki/@chr33s.crypto.Class.WordArray)
 
-Defined in: [core.ts:263](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L263)
+Defined in: [core.ts:263](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L263)
 
 #### Inherited from
 
@@ -59,7 +59,7 @@ Defined in: [core.ts:263](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > `protected` **\_minBufferSize**: `number` = `0`
 
-Defined in: [core.ts:353](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L353)
+Defined in: [core.ts:353](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L353)
 
 #### Inherited from
 
@@ -71,7 +71,7 @@ Defined in: [core.ts:353](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > `protected` **\_nDataBytes**: `number` = `0`
 
-Defined in: [core.ts:264](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L264)
+Defined in: [core.ts:264](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L264)
 
 #### Inherited from
 
@@ -83,7 +83,7 @@ Defined in: [core.ts:264](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > **blockSize**: `number` = `1`
 
-Defined in: [cipher-core.ts:147](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L147)
+Defined in: [cipher-core.ts:147](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L147)
 
 #### Inherited from
 
@@ -95,7 +95,7 @@ Defined in: [cipher-core.ts:147](https://github.com/chr33s/pdf/blob/8d48a9aa20af
 
 > **cfg**: [`RC4DropConfig`](../wiki/@chr33s.crypto.Interface.RC4DropConfig)
 
-Defined in: [rc4.ts:101](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/rc4.ts#L101)
+Defined in: [rc4.ts:101](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/rc4.ts#L101)
 
 #### Overrides
 
@@ -107,7 +107,7 @@ Defined in: [rc4.ts:101](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > `static` **\_DEC\_XFORM\_MODE**: `number` = `2`
 
-Defined in: [cipher-core.ts:66](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L66)
+Defined in: [cipher-core.ts:66](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L66)
 
 #### Inherited from
 
@@ -119,7 +119,7 @@ Defined in: [cipher-core.ts:66](https://github.com/chr33s/pdf/blob/8d48a9aa20af3
 
 > `static` **\_ENC\_XFORM\_MODE**: `number` = `1`
 
-Defined in: [cipher-core.ts:65](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L65)
+Defined in: [cipher-core.ts:65](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L65)
 
 #### Inherited from
 
@@ -131,7 +131,7 @@ Defined in: [cipher-core.ts:65](https://github.com/chr33s/pdf/blob/8d48a9aa20af3
 
 > `static` **ivSize**: `number` = `0`
 
-Defined in: [rc4.ts:12](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/rc4.ts#L12)
+Defined in: [rc4.ts:12](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/rc4.ts#L12)
 
 #### Inherited from
 
@@ -143,7 +143,7 @@ Defined in: [rc4.ts:12](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a50
 
 > `static` **keySize**: `number`
 
-Defined in: [rc4.ts:11](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/rc4.ts#L11)
+Defined in: [rc4.ts:11](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/rc4.ts#L11)
 
 #### Inherited from
 
@@ -157,7 +157,7 @@ Defined in: [rc4.ts:11](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a50
 
 > **get** `protected` **\_key**(): [`WordArray`](../wiki/@chr33s.crypto.Class.WordArray)
 
-Defined in: [cipher-core.ts:79](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L79)
+Defined in: [cipher-core.ts:79](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L79)
 
 ##### Returns
 
@@ -175,7 +175,7 @@ Defined in: [cipher-core.ts:79](https://github.com/chr33s/pdf/blob/8d48a9aa20af3
 
 > **get** `protected` **\_xformMode**(): `number`
 
-Defined in: [cipher-core.ts:75](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L75)
+Defined in: [cipher-core.ts:75](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L75)
 
 ##### Returns
 
@@ -191,7 +191,7 @@ Defined in: [cipher-core.ts:75](https://github.com/chr33s/pdf/blob/8d48a9aa20af3
 
 > `protected` **\_append**(`data`): `void`
 
-Defined in: [core.ts:281](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L281)
+Defined in: [core.ts:281](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L281)
 
 Adds new data to this block algorithm's buffer.
 
@@ -217,7 +217,7 @@ The data to append. Strings are converted to a WordArray using UTF-8.
 
 > `protected` **\_doFinalize**(): [`WordArray`](../wiki/@chr33s.crypto.Class.WordArray)
 
-Defined in: [cipher-core.ts:149](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L149)
+Defined in: [cipher-core.ts:149](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L149)
 
 #### Returns
 
@@ -233,7 +233,7 @@ Defined in: [cipher-core.ts:149](https://github.com/chr33s/pdf/blob/8d48a9aa20af
 
 > `protected` **\_doProcessBlock**(`M`, `offset`): `void`
 
-Defined in: [rc4.ts:54](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/rc4.ts#L54)
+Defined in: [rc4.ts:54](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/rc4.ts#L54)
 
 Process a block of data. Must be implemented by subclass.
 
@@ -261,7 +261,7 @@ Process a block of data. Must be implemented by subclass.
 
 > `protected` **\_doReset**(): `void`
 
-Defined in: [rc4.ts:110](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/rc4.ts#L110)
+Defined in: [rc4.ts:110](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/rc4.ts#L110)
 
 #### Returns
 
@@ -277,7 +277,7 @@ Defined in: [rc4.ts:110](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > `protected` **\_process**(`doFlush?`): [`WordArray`](../wiki/@chr33s.crypto.Class.WordArray)
 
-Defined in: [core.ts:298](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L298)
+Defined in: [core.ts:298](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L298)
 
 Processes available data blocks.
 
@@ -305,7 +305,7 @@ The processed data.
 
 > **clone**(): [`BufferedBlockAlgorithm`](../wiki/@chr33s.crypto.Class.BufferedBlockAlgorithm)
 
-Defined in: [core.ts:344](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L344)
+Defined in: [core.ts:344](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L344)
 
 Creates a copy of this object.
 
@@ -325,7 +325,7 @@ The clone.
 
 > **finalize**(`dataUpdate?`): [`WordArray`](../wiki/@chr33s.crypto.Class.WordArray)
 
-Defined in: [cipher-core.ts:132](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L132)
+Defined in: [cipher-core.ts:132](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L132)
 
 Finalizes the encryption or decryption process.
 
@@ -349,7 +349,7 @@ Finalizes the encryption or decryption process.
 
 > **process**(`dataUpdate`): [`WordArray`](../wiki/@chr33s.crypto.Class.WordArray)
 
-Defined in: [cipher-core.ts:124](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L124)
+Defined in: [cipher-core.ts:124](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L124)
 
 Adds data to be encrypted or decrypted.
 
@@ -373,7 +373,7 @@ Adds data to be encrypted or decrypted.
 
 > **reset**(): `void`
 
-Defined in: [cipher-core.ts:116](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L116)
+Defined in: [cipher-core.ts:116](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L116)
 
 Resets this cipher to its initial state.
 
@@ -391,7 +391,7 @@ Resets this cipher to its initial state.
 
 > `static` **createDecryptor**\<`T`\>(`this`, `key`, `cfg?`): `T`
 
-Defined in: [cipher-core.ts:97](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L97)
+Defined in: [cipher-core.ts:97](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L97)
 
 Creates this cipher in decryption mode.
 
@@ -429,7 +429,7 @@ Creates this cipher in decryption mode.
 
 > `static` **createEncryptor**\<`T`\>(`this`, `key`, `cfg?`): `T`
 
-Defined in: [cipher-core.ts:86](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L86)
+Defined in: [cipher-core.ts:86](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L86)
 
 Creates this cipher in encryption mode.
 

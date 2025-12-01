@@ -2,7 +2,7 @@
 
 # Class: PDFInvalidObjectParsingError
 
-Defined in: [packages/pdf/src/core/errors.ts:181](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/errors.ts#L181)
+Defined in: [packages/pdf/src/core/errors.ts:181](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/errors.ts#L181)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/errors.ts:181](https://github.com/chr33s/pdf/
 
 > **new PDFInvalidObjectParsingError**(`pos`): `PDFInvalidObjectParsingError`
 
-Defined in: [packages/pdf/src/core/errors.ts:182](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/errors.ts#L182)
+Defined in: [packages/pdf/src/core/errors.ts:182](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/errors.ts#L182)
 
 #### Parameters
 

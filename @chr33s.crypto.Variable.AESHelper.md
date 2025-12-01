@@ -4,7 +4,7 @@
 
 > `const` **AESHelper**: `object`
 
-Defined in: [aes.ts:290](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/aes.ts#L290)
+Defined in: [aes.ts:290](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/aes.ts#L290)
 
 Shortcut functions to the cipher's object interface.
 

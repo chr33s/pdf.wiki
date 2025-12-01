@@ -4,7 +4,7 @@
 
 > **pbkdf2**(`password`, `salt`, `cfg?`): [`WordArray`](../wiki/@chr33s.crypto.Class.WordArray)
 
-Defined in: [pbkdf2.ts:128](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/pbkdf2.ts#L128)
+Defined in: [pbkdf2.ts:128](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/pbkdf2.ts#L128)
 
 Computes the Password-Based Key Derivation Function 2.
 

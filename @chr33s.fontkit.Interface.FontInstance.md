@@ -2,7 +2,7 @@
 
 # Interface: FontInstance
 
-Defined in: [base.ts:25](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L25)
+Defined in: [base.ts:25](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L25)
 
 ## Indexable
 
@@ -14,7 +14,7 @@ Defined in: [base.ts:25](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **ascent**: `number`
 
-Defined in: [base.ts:34](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L34)
+Defined in: [base.ts:34](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L34)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [base.ts:34](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **availableFeatures**: `string`[]
 
-Defined in: [base.ts:57](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L57)
+Defined in: [base.ts:57](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L57)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [base.ts:57](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **bbox**: `BBox`
 
-Defined in: [base.ts:43](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L43)
+Defined in: [base.ts:43](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L43)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [base.ts:43](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **capHeight**: `number`
 
-Defined in: [base.ts:40](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L40)
+Defined in: [base.ts:40](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L40)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [base.ts:40](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **cff**: `unknown`
 
-Defined in: [base.ts:48](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L48)
+Defined in: [base.ts:48](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L48)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [base.ts:48](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **characterSet**: `number`[]
 
-Defined in: [base.ts:45](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L45)
+Defined in: [base.ts:45](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L45)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [base.ts:45](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **copyright**: `string` \| `null`
 
-Defined in: [base.ts:31](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L31)
+Defined in: [base.ts:31](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L31)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [base.ts:31](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **descent**: `number`
 
-Defined in: [base.ts:35](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L35)
+Defined in: [base.ts:35](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L35)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [base.ts:35](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **directory**: `DirectoryData`
 
-Defined in: [base.ts:44](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L44)
+Defined in: [base.ts:44](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L44)
 
 ***
 
@@ -86,7 +86,7 @@ Defined in: [base.ts:44](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **familyName**: `string` \| `null`
 
-Defined in: [base.ts:29](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L29)
+Defined in: [base.ts:29](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L29)
 
 ***
 
@@ -94,7 +94,7 @@ Defined in: [base.ts:29](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > `optional` **fonts**: `FontInstance`[]
 
-Defined in: [base.ts:71](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L71)
+Defined in: [base.ts:71](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L71)
 
 ***
 
@@ -102,7 +102,7 @@ Defined in: [base.ts:71](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **fullName**: `string` \| `null`
 
-Defined in: [base.ts:28](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L28)
+Defined in: [base.ts:28](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L28)
 
 ***
 
@@ -110,7 +110,7 @@ Defined in: [base.ts:28](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **head**: `object`
 
-Defined in: [base.ts:50](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L50)
+Defined in: [base.ts:50](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L50)
 
 #### macStyle
 
@@ -126,7 +126,7 @@ Defined in: [base.ts:50](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **italicAngle**: `number`
 
-Defined in: [base.ts:39](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L39)
+Defined in: [base.ts:39](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L39)
 
 ***
 
@@ -134,7 +134,7 @@ Defined in: [base.ts:39](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **lineGap**: `number`
 
-Defined in: [base.ts:36](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L36)
+Defined in: [base.ts:36](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L36)
 
 ***
 
@@ -142,7 +142,7 @@ Defined in: [base.ts:36](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **namedVariations**: `Record`\<`string`, `VariationSettings`\>
 
-Defined in: [base.ts:47](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L47)
+Defined in: [base.ts:47](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L47)
 
 ***
 
@@ -150,7 +150,7 @@ Defined in: [base.ts:47](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **numGlyphs**: `number`
 
-Defined in: [base.ts:42](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L42)
+Defined in: [base.ts:42](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L42)
 
 ***
 
@@ -158,7 +158,7 @@ Defined in: [base.ts:42](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > `optional` **OS/2**: `object`
 
-Defined in: [base.ts:49](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L49)
+Defined in: [base.ts:49](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L49)
 
 #### sFamilyClass
 
@@ -170,7 +170,7 @@ Defined in: [base.ts:49](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **post**: `object`
 
-Defined in: [base.ts:51](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L51)
+Defined in: [base.ts:51](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L51)
 
 #### isFixedPitch
 
@@ -182,7 +182,7 @@ Defined in: [base.ts:51](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **postscriptName**: `string` \| `null`
 
-Defined in: [base.ts:27](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L27)
+Defined in: [base.ts:27](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L27)
 
 ***
 
@@ -190,7 +190,7 @@ Defined in: [base.ts:27](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **subfamilyName**: `string` \| `null`
 
-Defined in: [base.ts:30](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L30)
+Defined in: [base.ts:30](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L30)
 
 ***
 
@@ -198,7 +198,7 @@ Defined in: [base.ts:30](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **underlinePosition**: `number`
 
-Defined in: [base.ts:37](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L37)
+Defined in: [base.ts:37](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L37)
 
 ***
 
@@ -206,7 +206,7 @@ Defined in: [base.ts:37](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **underlineThickness**: `number`
 
-Defined in: [base.ts:38](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L38)
+Defined in: [base.ts:38](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L38)
 
 ***
 
@@ -214,7 +214,7 @@ Defined in: [base.ts:38](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **unitsPerEm**: `number`
 
-Defined in: [base.ts:33](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L33)
+Defined in: [base.ts:33](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L33)
 
 ***
 
@@ -222,7 +222,7 @@ Defined in: [base.ts:33](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **variationAxes**: `Record`\<`string`, `unknown`\>
 
-Defined in: [base.ts:46](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L46)
+Defined in: [base.ts:46](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L46)
 
 ***
 
@@ -230,7 +230,7 @@ Defined in: [base.ts:46](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **version**: `string` \| `null`
 
-Defined in: [base.ts:32](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L32)
+Defined in: [base.ts:32](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L32)
 
 ***
 
@@ -238,7 +238,7 @@ Defined in: [base.ts:32](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **xHeight**: `number`
 
-Defined in: [base.ts:41](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L41)
+Defined in: [base.ts:41](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L41)
 
 ## Methods
 
@@ -246,7 +246,7 @@ Defined in: [base.ts:41](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **createSubset**(): [`Subset`](../wiki/@chr33s.fontkit.Interface.Subset)
 
-Defined in: [base.ts:67](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L67)
+Defined in: [base.ts:67](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L67)
 
 #### Returns
 
@@ -258,7 +258,7 @@ Defined in: [base.ts:67](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **getAvailableFeatures**(`script?`, `language?`): `string`[]
 
-Defined in: [base.ts:58](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L58)
+Defined in: [base.ts:58](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L58)
 
 #### Parameters
 
@@ -280,7 +280,7 @@ Defined in: [base.ts:58](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **getFont**(`postscriptName`): `FontInstance` \| `null`
 
-Defined in: [base.ts:70](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L70)
+Defined in: [base.ts:70](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L70)
 
 #### Parameters
 
@@ -298,7 +298,7 @@ Defined in: [base.ts:70](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **getGlyph**(`glyphId`, `codePoints?`): [`Glyph`](../wiki/@chr33s.fontkit.Interface.Glyph)
 
-Defined in: [base.ts:55](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L55)
+Defined in: [base.ts:55](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L55)
 
 #### Parameters
 
@@ -320,7 +320,7 @@ Defined in: [base.ts:55](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **getName**(`key`, `lang?`): `string` \| `null`
 
-Defined in: [base.ts:69](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L69)
+Defined in: [base.ts:69](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L69)
 
 #### Parameters
 
@@ -342,7 +342,7 @@ Defined in: [base.ts:69](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **getVariation**(`settings`): `FontInstance`
 
-Defined in: [base.ts:68](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L68)
+Defined in: [base.ts:68](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L68)
 
 #### Parameters
 
@@ -360,7 +360,7 @@ Defined in: [base.ts:68](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **glyphForCodePoint**(`codePoint`): [`Glyph`](../wiki/@chr33s.fontkit.Interface.Glyph)
 
-Defined in: [base.ts:53](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L53)
+Defined in: [base.ts:53](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L53)
 
 #### Parameters
 
@@ -378,7 +378,7 @@ Defined in: [base.ts:53](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **glyphsForString**(`text`): [`Glyph`](../wiki/@chr33s.fontkit.Interface.Glyph)[]
 
-Defined in: [base.ts:54](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L54)
+Defined in: [base.ts:54](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L54)
 
 #### Parameters
 
@@ -396,7 +396,7 @@ Defined in: [base.ts:54](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **hasGlyphForCodePoint**(`codePoint`): `boolean`
 
-Defined in: [base.ts:52](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L52)
+Defined in: [base.ts:52](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L52)
 
 #### Parameters
 
@@ -414,7 +414,7 @@ Defined in: [base.ts:52](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **layout**(`text`, `userFeatures?`, `script?`, `language?`, `direction?`): [`GlyphRun`](../wiki/@chr33s.fontkit.Interface.GlyphRun)
 
-Defined in: [base.ts:59](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L59)
+Defined in: [base.ts:59](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L59)
 
 #### Parameters
 
@@ -448,7 +448,7 @@ Defined in: [base.ts:59](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **stringsForGlyph**(`glyphId`): `string`[]
 
-Defined in: [base.ts:56](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L56)
+Defined in: [base.ts:56](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L56)
 
 #### Parameters
 
@@ -466,7 +466,7 @@ Defined in: [base.ts:56](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **widthOfGlyph**(`glyphId`): `number`
 
-Defined in: [base.ts:66](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/base.ts#L66)
+Defined in: [base.ts:66](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/base.ts#L66)
 
 #### Parameters
 

@@ -2,7 +2,7 @@
 
 # Interface: StateMachineConfig
 
-Defined in: [state-machine.ts:6](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/dfa/src/state-machine.ts#L6)
+Defined in: [state-machine.ts:6](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/dfa/src/state-machine.ts#L6)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [state-machine.ts:6](https://github.com/chr33s/pdf/blob/8d48a9aa20af
 
 > **accepting**: `boolean`[]
 
-Defined in: [state-machine.ts:8](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/dfa/src/state-machine.ts#L8)
+Defined in: [state-machine.ts:8](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/dfa/src/state-machine.ts#L8)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [state-machine.ts:8](https://github.com/chr33s/pdf/blob/8d48a9aa20af
 
 > **stateTable**: `number`[][]
 
-Defined in: [state-machine.ts:7](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/dfa/src/state-machine.ts#L7)
+Defined in: [state-machine.ts:7](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/dfa/src/state-machine.ts#L7)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [state-machine.ts:7](https://github.com/chr33s/pdf/blob/8d48a9aa20af
 
 > **tags**: `string`[][]
 
-Defined in: [state-machine.ts:9](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/dfa/src/state-machine.ts#L9)
+Defined in: [state-machine.ts:9](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/dfa/src/state-machine.ts#L9)

@@ -2,7 +2,7 @@
 
 # Interface: PointerOptions
 
-Defined in: [pointer.ts:8](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/pointer.ts#L8)
+Defined in: [pointer.ts:8](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/pointer.ts#L8)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [pointer.ts:8](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395
 
 > `optional` **allowNull**: `boolean`
 
-Defined in: [pointer.ts:10](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/pointer.ts#L10)
+Defined in: [pointer.ts:10](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/pointer.ts#L10)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [pointer.ts:10](https://github.com/chr33s/pdf/blob/8d48a9aa20af33639
 
 > `optional` **lazy**: `boolean`
 
-Defined in: [pointer.ts:13](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/pointer.ts#L13)
+Defined in: [pointer.ts:13](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/pointer.ts#L13)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [pointer.ts:13](https://github.com/chr33s/pdf/blob/8d48a9aa20af33639
 
 > `optional` **nullValue**: `number`
 
-Defined in: [pointer.ts:11](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/pointer.ts#L11)
+Defined in: [pointer.ts:11](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/pointer.ts#L11)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [pointer.ts:11](https://github.com/chr33s/pdf/blob/8d48a9aa20af33639
 
 > `optional` **relativeTo**: `string` \| (`ctx`) => `number`
 
-Defined in: [pointer.ts:12](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/pointer.ts#L12)
+Defined in: [pointer.ts:12](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/pointer.ts#L12)
 
 ***
 
@@ -42,4 +42,4 @@ Defined in: [pointer.ts:12](https://github.com/chr33s/pdf/blob/8d48a9aa20af33639
 
 > `optional` **type**: [`PointerType`](../wiki/@chr33s.restructure.TypeAlias.PointerType)
 
-Defined in: [pointer.ts:9](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/pointer.ts#L9)
+Defined in: [pointer.ts:9](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/pointer.ts#L9)

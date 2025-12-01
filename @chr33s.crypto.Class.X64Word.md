@@ -2,7 +2,7 @@
 
 # Class: X64Word
 
-Defined in: [x64-core.ts:11](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/x64-core.ts#L11)
+Defined in: [x64-core.ts:11](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/x64-core.ts#L11)
 
 A 64-bit word.
 
@@ -12,7 +12,7 @@ A 64-bit word.
 
 > **new X64Word**(`high`, `low`): `X64Word`
 
-Defined in: [x64-core.ts:21](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/x64-core.ts#L21)
+Defined in: [x64-core.ts:21](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/x64-core.ts#L21)
 
 Initializes a newly created 64-bit word.
 
@@ -40,7 +40,7 @@ The low 32 bits.
 
 > **high**: `number`
 
-Defined in: [x64-core.ts:12](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/x64-core.ts#L12)
+Defined in: [x64-core.ts:12](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/x64-core.ts#L12)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [x64-core.ts:12](https://github.com/chr33s/pdf/blob/8d48a9aa20af3363
 
 > **low**: `number`
 
-Defined in: [x64-core.ts:13](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/x64-core.ts#L13)
+Defined in: [x64-core.ts:13](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/x64-core.ts#L13)
 
 ## Methods
 
@@ -56,7 +56,7 @@ Defined in: [x64-core.ts:13](https://github.com/chr33s/pdf/blob/8d48a9aa20af3363
 
 > **clone**(): `X64Word`
 
-Defined in: [x64-core.ts:36](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/x64-core.ts#L36)
+Defined in: [x64-core.ts:36](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/x64-core.ts#L36)
 
 Creates a clone of this X64Word.
 
@@ -70,7 +70,7 @@ Creates a clone of this X64Word.
 
 > `static` **create**(`high`, `low`): `X64Word`
 
-Defined in: [x64-core.ts:29](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/x64-core.ts#L29)
+Defined in: [x64-core.ts:29](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/x64-core.ts#L29)
 
 Creates a new X64Word instance
 

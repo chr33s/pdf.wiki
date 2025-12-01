@@ -2,7 +2,7 @@
 
 # Class: PDFString
 
-Defined in: [packages/pdf/src/core/objects/pdf-string.ts:14](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/objects/pdf-string.ts#L14)
+Defined in: [packages/pdf/src/core/objects/pdf-string.ts:14](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-string.ts#L14)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-string.ts:14](https://github.com/
 
 > **asBytes**(): `Uint8Array`
 
-Defined in: [packages/pdf/src/core/objects/pdf-string.ts:37](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/objects/pdf-string.ts#L37)
+Defined in: [packages/pdf/src/core/objects/pdf-string.ts:37](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-string.ts#L37)
 
 #### Returns
 
@@ -26,7 +26,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-string.ts:37](https://github.com/
 
 > **asString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-string.ts:94](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/objects/pdf-string.ts#L94)
+Defined in: [packages/pdf/src/core/objects/pdf-string.ts:94](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-string.ts#L94)
 
 #### Returns
 
@@ -38,7 +38,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-string.ts:94](https://github.com/
 
 > **clone**(): `PDFString`
 
-Defined in: [packages/pdf/src/core/objects/pdf-string.ts:98](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/objects/pdf-string.ts#L98)
+Defined in: [packages/pdf/src/core/objects/pdf-string.ts:98](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-string.ts#L98)
 
 #### Returns
 
@@ -54,7 +54,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-string.ts:98](https://github.com/
 
 > **copyBytesInto**(`buffer`, `offset`): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-string.ts:110](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/objects/pdf-string.ts#L110)
+Defined in: [packages/pdf/src/core/objects/pdf-string.ts:110](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-string.ts#L110)
 
 #### Parameters
 
@@ -80,7 +80,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-string.ts:110](https://github.com
 
 > **decodeDate**(): `Date`
 
-Defined in: [packages/pdf/src/core/objects/pdf-string.ts:87](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/objects/pdf-string.ts#L87)
+Defined in: [packages/pdf/src/core/objects/pdf-string.ts:87](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-string.ts#L87)
 
 #### Returns
 
@@ -92,7 +92,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-string.ts:87](https://github.com/
 
 > **decodeText**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-string.ts:81](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/objects/pdf-string.ts#L81)
+Defined in: [packages/pdf/src/core/objects/pdf-string.ts:81](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-string.ts#L81)
 
 #### Returns
 
@@ -104,7 +104,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-string.ts:81](https://github.com/
 
 > **sizeInBytes**(): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-string.ts:106](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/objects/pdf-string.ts#L106)
+Defined in: [packages/pdf/src/core/objects/pdf-string.ts:106](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-string.ts#L106)
 
 #### Returns
 
@@ -120,7 +120,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-string.ts:106](https://github.com
 
 > **toString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-string.ts:102](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/objects/pdf-string.ts#L102)
+Defined in: [packages/pdf/src/core/objects/pdf-string.ts:102](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-string.ts#L102)
 
 #### Returns
 
@@ -136,7 +136,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-string.ts:102](https://github.com
 
 > `static` **fromDate**(`date`): `PDFString`
 
-Defined in: [packages/pdf/src/core/objects/pdf-string.ts:20](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/objects/pdf-string.ts#L20)
+Defined in: [packages/pdf/src/core/objects/pdf-string.ts:20](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-string.ts#L20)
 
 #### Parameters
 
@@ -154,7 +154,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-string.ts:20](https://github.com/
 
 > `static` **of**(`value`): `PDFString`
 
-Defined in: [packages/pdf/src/core/objects/pdf-string.ts:18](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/objects/pdf-string.ts#L18)
+Defined in: [packages/pdf/src/core/objects/pdf-string.ts:18](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-string.ts#L18)
 
 #### Parameters
 

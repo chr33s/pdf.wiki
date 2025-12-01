@@ -2,7 +2,7 @@
 
 # Class: Optional\<T\>
 
-Defined in: [optional.ts:7](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/optional.ts#L7)
+Defined in: [optional.ts:7](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/optional.ts#L7)
 
 ## Extends
 
@@ -20,7 +20,7 @@ Defined in: [optional.ts:7](https://github.com/chr33s/pdf/blob/8d48a9aa20af33639
 
 > **new Optional**\<`T`\>(`type`, `condition`): `Optional`\<`T`\>
 
-Defined in: [optional.ts:11](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/optional.ts#L11)
+Defined in: [optional.ts:11](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/optional.ts#L11)
 
 #### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [optional.ts:11](https://github.com/chr33s/pdf/blob/8d48a9aa20af3363
 
 > **condition**: `Condition`
 
-Defined in: [optional.ts:9](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/optional.ts#L9)
+Defined in: [optional.ts:9](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/optional.ts#L9)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [optional.ts:9](https://github.com/chr33s/pdf/blob/8d48a9aa20af33639
 
 > **type**: `any`
 
-Defined in: [optional.ts:8](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/optional.ts#L8)
+Defined in: [optional.ts:8](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/optional.ts#L8)
 
 ## Methods
 
@@ -62,7 +62,7 @@ Defined in: [optional.ts:8](https://github.com/chr33s/pdf/blob/8d48a9aa20af33639
 
 > **decode**(`stream`, `parent?`): `T` \| `undefined`
 
-Defined in: [optional.ts:25](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/optional.ts#L25)
+Defined in: [optional.ts:25](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/optional.ts#L25)
 
 #### Parameters
 
@@ -84,7 +84,7 @@ Defined in: [optional.ts:25](https://github.com/chr33s/pdf/blob/8d48a9aa20af3363
 
 > **encode**(`stream`, `value`, `parent?`): `void`
 
-Defined in: [optional.ts:41](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/optional.ts#L41)
+Defined in: [optional.ts:41](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/optional.ts#L41)
 
 #### Parameters
 
@@ -110,7 +110,7 @@ Defined in: [optional.ts:41](https://github.com/chr33s/pdf/blob/8d48a9aa20af3363
 
 > **fromBuffer**(`buffer`): `T` \| `undefined`
 
-Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/base.ts#L5)
+Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/base.ts#L5)
 
 #### Parameters
 
@@ -132,7 +132,7 @@ Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a50
 
 > **size**(`value?`, `parent?`): `number`
 
-Defined in: [optional.ts:33](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/optional.ts#L33)
+Defined in: [optional.ts:33](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/optional.ts#L33)
 
 #### Parameters
 
@@ -154,7 +154,7 @@ Defined in: [optional.ts:33](https://github.com/chr33s/pdf/blob/8d48a9aa20af3363
 
 > **toBuffer**(`value`): `Uint8Array`
 
-Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/base.ts#L10)
+Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/base.ts#L10)
 
 #### Parameters
 

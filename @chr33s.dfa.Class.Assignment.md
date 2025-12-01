@@ -2,7 +2,7 @@
 
 # Class: Assignment
 
-Defined in: [nodes.ts:84](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/dfa/src/nodes.ts#L84)
+Defined in: [nodes.ts:84](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/dfa/src/nodes.ts#L84)
 
 Represents an assignment statement.
 e.g. `variable = expression;`
@@ -17,7 +17,7 @@ e.g. `variable = expression;`
 
 > **new Assignment**(`variable`, `expression`): `Assignment`
 
-Defined in: [nodes.ts:88](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/dfa/src/nodes.ts#L88)
+Defined in: [nodes.ts:88](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/dfa/src/nodes.ts#L88)
 
 #### Parameters
 
@@ -43,7 +43,7 @@ Defined in: [nodes.ts:88](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > **expression**: [`ExpressionNode`](../wiki/@chr33s.dfa.TypeAlias.ExpressionNode)
 
-Defined in: [nodes.ts:86](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/dfa/src/nodes.ts#L86)
+Defined in: [nodes.ts:86](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/dfa/src/nodes.ts#L86)
 
 ***
 
@@ -51,7 +51,7 @@ Defined in: [nodes.ts:86](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > `readonly` **followpos**: `Set`\<[`PositionNode`](../wiki/@chr33s.dfa.TypeAlias.PositionNode)\>
 
-Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/dfa/src/nodes.ts#L20)
+Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/dfa/src/nodes.ts#L20)
 
 #### Inherited from
 
@@ -63,7 +63,7 @@ Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > `readonly` **variable**: [`Variable`](../wiki/@chr33s.dfa.Class.Variable)
 
-Defined in: [nodes.ts:85](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/dfa/src/nodes.ts#L85)
+Defined in: [nodes.ts:85](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/dfa/src/nodes.ts#L85)
 
 ## Methods
 
@@ -71,7 +71,7 @@ Defined in: [nodes.ts:85](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > **calcFollowpos**(): `void`
 
-Defined in: [nodes.ts:30](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/dfa/src/nodes.ts#L30)
+Defined in: [nodes.ts:30](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/dfa/src/nodes.ts#L30)
 
 #### Returns
 

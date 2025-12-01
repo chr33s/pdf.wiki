@@ -2,7 +2,7 @@
 
 # Interface: Position
 
-Defined in: [packages/pdf/src/core/errors.ts:143](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/errors.ts#L143)
+Defined in: [packages/pdf/src/core/errors.ts:143](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/errors.ts#L143)
 
 *** Parser Errors *****
 
@@ -12,7 +12,7 @@ Defined in: [packages/pdf/src/core/errors.ts:143](https://github.com/chr33s/pdf/
 
 > **column**: `number`
 
-Defined in: [packages/pdf/src/core/errors.ts:145](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/errors.ts#L145)
+Defined in: [packages/pdf/src/core/errors.ts:145](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/errors.ts#L145)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [packages/pdf/src/core/errors.ts:145](https://github.com/chr33s/pdf/
 
 > **line**: `number`
 
-Defined in: [packages/pdf/src/core/errors.ts:144](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/errors.ts#L144)
+Defined in: [packages/pdf/src/core/errors.ts:144](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/errors.ts#L144)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [packages/pdf/src/core/errors.ts:144](https://github.com/chr33s/pdf/
 
 > **offset**: `number`
 
-Defined in: [packages/pdf/src/core/errors.ts:146](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/errors.ts#L146)
+Defined in: [packages/pdf/src/core/errors.ts:146](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/errors.ts#L146)

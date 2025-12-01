@@ -2,7 +2,7 @@
 
 # Class: builder
 
-Defined in: [builder.ts:157](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/unicode-trie/src/builder.ts#L157)
+Defined in: [builder.ts:157](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/unicode-trie/src/builder.ts#L157)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [builder.ts:157](https://github.com/chr33s/pdf/blob/8d48a9aa20af3363
 
 > **new builder**(`initialValue`, `errorValue`): `UnicodeTrieBuilder`
 
-Defined in: [builder.ts:172](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/unicode-trie/src/builder.ts#L172)
+Defined in: [builder.ts:172](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/unicode-trie/src/builder.ts#L172)
 
 #### Parameters
 
@@ -32,7 +32,7 @@ Defined in: [builder.ts:172](https://github.com/chr33s/pdf/blob/8d48a9aa20af3363
 
 > **freeze**(): [`default`](../wiki/@chr33s.unicode-trie.Class.default)
 
-Defined in: [builder.ts:904](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/unicode-trie/src/builder.ts#L904)
+Defined in: [builder.ts:904](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/unicode-trie/src/builder.ts#L904)
 
 #### Returns
 
@@ -44,7 +44,7 @@ Defined in: [builder.ts:904](https://github.com/chr33s/pdf/blob/8d48a9aa20af3363
 
 > **get**(`c`, `fromLSCP`): `number`
 
-Defined in: [builder.ts:422](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/unicode-trie/src/builder.ts#L422)
+Defined in: [builder.ts:422](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/unicode-trie/src/builder.ts#L422)
 
 #### Parameters
 
@@ -66,7 +66,7 @@ Defined in: [builder.ts:422](https://github.com/chr33s/pdf/blob/8d48a9aa20af3363
 
 > **set**(`codePoint`, `value`): `this`
 
-Defined in: [builder.ts:284](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/unicode-trie/src/builder.ts#L284)
+Defined in: [builder.ts:284](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/unicode-trie/src/builder.ts#L284)
 
 #### Parameters
 
@@ -88,7 +88,7 @@ Defined in: [builder.ts:284](https://github.com/chr33s/pdf/blob/8d48a9aa20af3363
 
 > **setRange**(`start`, `end`, `value`, `overwrite`): `this`
 
-Defined in: [builder.ts:298](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/unicode-trie/src/builder.ts#L298)
+Defined in: [builder.ts:298](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/unicode-trie/src/builder.ts#L298)
 
 #### Parameters
 
@@ -118,7 +118,7 @@ Defined in: [builder.ts:298](https://github.com/chr33s/pdf/blob/8d48a9aa20af3363
 
 > **toBuffer**(): `Promise`\<`Buffer`\<`ArrayBufferLike`\>\>
 
-Defined in: [builder.ts:987](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/unicode-trie/src/builder.ts#L987)
+Defined in: [builder.ts:987](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/unicode-trie/src/builder.ts#L987)
 
 #### Returns
 

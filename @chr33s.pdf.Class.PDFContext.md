@@ -2,7 +2,7 @@
 
 # Class: PDFContext
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:46](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L46)
+Defined in: [packages/pdf/src/core/pdf-context.ts:46](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L46)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:46](https://github.com/chr33s/
 
 > **header**: [`PDFHeader`](../wiki/@chr33s.pdf.Class.PDFHeader)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:51](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L51)
+Defined in: [packages/pdf/src/core/pdf-context.ts:51](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L51)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:51](https://github.com/chr33s/
 
 > **isDecrypted**: `boolean` = `true`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:47](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L47)
+Defined in: [packages/pdf/src/core/pdf-context.ts:47](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L47)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:47](https://github.com/chr33s/
 
 > **largestObjectNumber**: `number`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:50](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L50)
+Defined in: [packages/pdf/src/core/pdf-context.ts:50](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L50)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:50](https://github.com/chr33s/
 
 > **rng**: `SimpleRNG`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:58](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L58)
+Defined in: [packages/pdf/src/core/pdf-context.ts:58](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L58)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:58](https://github.com/chr33s/
 
 > `optional` **security**: [`PDFSecurity`](../wiki/@chr33s.pdf.Class.PDFSecurity)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:60](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L60)
+Defined in: [packages/pdf/src/core/pdf-context.ts:60](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L60)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:60](https://github.com/chr33s/
 
 > **trailerInfo**: `object`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:52](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L52)
+Defined in: [packages/pdf/src/core/pdf-context.ts:52](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L52)
 
 #### Encrypt?
 
@@ -74,7 +74,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:52](https://github.com/chr33s/
 
 > **addRandomSuffix**(`prefix`, `suffixLength`): `string`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:343](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L343)
+Defined in: [packages/pdf/src/core/pdf-context.ts:343](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L343)
 
 #### Parameters
 
@@ -96,7 +96,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:343](https://github.com/chr33s
 
 > **assign**(`ref`, `object`): `void`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:76](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L76)
+Defined in: [packages/pdf/src/core/pdf-context.ts:76](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L76)
 
 #### Parameters
 
@@ -118,7 +118,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:76](https://github.com/chr33s/
 
 > **contentStream**(`operators`, `dict`): [`PDFContentStream`](../wiki/@chr33s.pdf.Class.PDFContentStream)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:295](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L295)
+Defined in: [packages/pdf/src/core/pdf-context.ts:295](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L295)
 
 #### Parameters
 
@@ -140,7 +140,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:295](https://github.com/chr33s
 
 > **delete**(`ref`): `boolean`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:94](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L94)
+Defined in: [packages/pdf/src/core/pdf-context.ts:94](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L94)
 
 #### Parameters
 
@@ -158,7 +158,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:94](https://github.com/chr33s/
 
 > **enumerateIndirectObjects**(): \[[`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef), [`PDFObject`](../wiki/@chr33s.pdf.Class.PDFObject)\][]
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:180](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L180)
+Defined in: [packages/pdf/src/core/pdf-context.ts:180](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L180)
 
 #### Returns
 
@@ -170,7 +170,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:180](https://github.com/chr33s
 
 > **flateStream**(`contents`, `dict`): `Promise`\<[`PDFRawStream`](../wiki/@chr33s.pdf.Class.PDFRawStream)\>
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:285](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L285)
+Defined in: [packages/pdf/src/core/pdf-context.ts:285](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L285)
 
 #### Parameters
 
@@ -192,7 +192,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:285](https://github.com/chr33s
 
 > **formXObject**(`operators`, `dict`): [`PDFContentStream`](../wiki/@chr33s.pdf.Class.PDFContentStream)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:299](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L299)
+Defined in: [packages/pdf/src/core/pdf-context.ts:299](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L299)
 
 #### Parameters
 
@@ -216,7 +216,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:299](https://github.com/chr33s
 
 > **getLiteral**(`obj`, `cfg?`): `LiteralArray`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:231](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L231)
+Defined in: [packages/pdf/src/core/pdf-context.ts:231](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L231)
 
 ##### Parameters
 
@@ -236,7 +236,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:231](https://github.com/chr33s
 
 > **getLiteral**(`obj`, `cfg?`): `boolean`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:232](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L232)
+Defined in: [packages/pdf/src/core/pdf-context.ts:232](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L232)
 
 ##### Parameters
 
@@ -256,7 +256,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:232](https://github.com/chr33s
 
 > **getLiteral**(`obj`, `cfg?`): `LiteralObject`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:233](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L233)
+Defined in: [packages/pdf/src/core/pdf-context.ts:233](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L233)
 
 ##### Parameters
 
@@ -276,7 +276,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:233](https://github.com/chr33s
 
 > **getLiteral**(`obj`, `cfg?`): `string` \| [`PDFHexString`](../wiki/@chr33s.pdf.Class.PDFHexString)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:234](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L234)
+Defined in: [packages/pdf/src/core/pdf-context.ts:234](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L234)
 
 ##### Parameters
 
@@ -296,7 +296,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:234](https://github.com/chr33s
 
 > **getLiteral**(`obj`, `cfg?`): `string`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:235](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L235)
+Defined in: [packages/pdf/src/core/pdf-context.ts:235](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L235)
 
 ##### Parameters
 
@@ -316,7 +316,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:235](https://github.com/chr33s
 
 > **getLiteral**(`obj`, `cfg?`): `null`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:236](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L236)
+Defined in: [packages/pdf/src/core/pdf-context.ts:236](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L236)
 
 ##### Parameters
 
@@ -336,7 +336,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:236](https://github.com/chr33s
 
 > **getLiteral**(`obj`, `cfg?`): `number`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:237](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L237)
+Defined in: [packages/pdf/src/core/pdf-context.ts:237](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L237)
 
 ##### Parameters
 
@@ -356,7 +356,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:237](https://github.com/chr33s
 
 > **getLiteral**(`obj`, `cfg?`): `number` \| [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:238](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L238)
+Defined in: [packages/pdf/src/core/pdf-context.ts:238](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L238)
 
 ##### Parameters
 
@@ -376,7 +376,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:238](https://github.com/chr33s
 
 > **getLiteral**(`obj`, `cfg?`): [`PDFStream`](../wiki/@chr33s.pdf.Class.PDFStream) \| `LiteralObject`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:239](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L239)
+Defined in: [packages/pdf/src/core/pdf-context.ts:239](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L239)
 
 ##### Parameters
 
@@ -396,7 +396,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:239](https://github.com/chr33s
 
 > **getLiteral**(`obj`, `cfg?`): `string` \| [`PDFString`](../wiki/@chr33s.pdf.Class.PDFString)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:240](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L240)
+Defined in: [packages/pdf/src/core/pdf-context.ts:240](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L240)
 
 ##### Parameters
 
@@ -416,7 +416,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:240](https://github.com/chr33s
 
 > **getLiteral**(`obj`, `cfg?`): [`PDFObject`](../wiki/@chr33s.pdf.Class.PDFObject)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:241](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L241)
+Defined in: [packages/pdf/src/core/pdf-context.ts:241](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L241)
 
 ##### Parameters
 
@@ -438,7 +438,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:241](https://github.com/chr33s
 
 > **getObjectRef**(`pdfObject`): [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef) \| `undefined`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:168](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L168)
+Defined in: [packages/pdf/src/core/pdf-context.ts:168](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L168)
 
 #### Parameters
 
@@ -456,7 +456,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:168](https://github.com/chr33s
 
 > **getPopGraphicsStateContentStream**(): [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:332](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L332)
+Defined in: [packages/pdf/src/core/pdf-context.ts:332](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L332)
 
 #### Returns
 
@@ -468,7 +468,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:332](https://github.com/chr33s
 
 > **getPushGraphicsStateContentStream**(): [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:315](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L315)
+Defined in: [packages/pdf/src/core/pdf-context.ts:315](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L315)
 
 #### Returns
 
@@ -482,7 +482,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:315](https://github.com/chr33s
 
 > **lookup**(`ref`): [`PDFObject`](../wiki/@chr33s.pdf.Class.PDFObject) \| `undefined`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:134](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L134)
+Defined in: [packages/pdf/src/core/pdf-context.ts:134](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L134)
 
 ##### Parameters
 
@@ -498,7 +498,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:134](https://github.com/chr33s
 
 > **lookup**(`ref`, `type`): [`PDFArray`](../wiki/@chr33s.pdf.Class.PDFArray)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:135](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L135)
+Defined in: [packages/pdf/src/core/pdf-context.ts:135](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L135)
 
 ##### Parameters
 
@@ -518,7 +518,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:135](https://github.com/chr33s
 
 > **lookup**(`ref`, `type`): [`PDFBool`](../wiki/@chr33s.pdf.Class.PDFBool)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:136](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L136)
+Defined in: [packages/pdf/src/core/pdf-context.ts:136](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L136)
 
 ##### Parameters
 
@@ -538,7 +538,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:136](https://github.com/chr33s
 
 > **lookup**(`ref`, `type`): [`PDFDict`](../wiki/@chr33s.pdf.Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:137](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L137)
+Defined in: [packages/pdf/src/core/pdf-context.ts:137](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L137)
 
 ##### Parameters
 
@@ -558,7 +558,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:137](https://github.com/chr33s
 
 > **lookup**(`ref`, `type`): [`PDFHexString`](../wiki/@chr33s.pdf.Class.PDFHexString)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:138](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L138)
+Defined in: [packages/pdf/src/core/pdf-context.ts:138](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L138)
 
 ##### Parameters
 
@@ -578,7 +578,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:138](https://github.com/chr33s
 
 > **lookup**(`ref`, `type`): [`PDFName`](../wiki/@chr33s.pdf.Class.PDFName)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:139](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L139)
+Defined in: [packages/pdf/src/core/pdf-context.ts:139](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L139)
 
 ##### Parameters
 
@@ -598,7 +598,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:139](https://github.com/chr33s
 
 > **lookup**(`ref`, `type`): `PDFNull`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:140](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L140)
+Defined in: [packages/pdf/src/core/pdf-context.ts:140](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L140)
 
 ##### Parameters
 
@@ -618,7 +618,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:140](https://github.com/chr33s
 
 > **lookup**(`ref`, `type`): [`PDFNumber`](../wiki/@chr33s.pdf.Class.PDFNumber)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:141](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L141)
+Defined in: [packages/pdf/src/core/pdf-context.ts:141](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L141)
 
 ##### Parameters
 
@@ -638,7 +638,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:141](https://github.com/chr33s
 
 > **lookup**(`ref`, `type`): [`PDFStream`](../wiki/@chr33s.pdf.Class.PDFStream)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:142](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L142)
+Defined in: [packages/pdf/src/core/pdf-context.ts:142](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L142)
 
 ##### Parameters
 
@@ -658,7 +658,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:142](https://github.com/chr33s
 
 > **lookup**(`ref`, `type`): [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:143](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L143)
+Defined in: [packages/pdf/src/core/pdf-context.ts:143](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L143)
 
 ##### Parameters
 
@@ -678,7 +678,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:143](https://github.com/chr33s
 
 > **lookup**(`ref`, `type`): [`PDFString`](../wiki/@chr33s.pdf.Class.PDFString)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:144](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L144)
+Defined in: [packages/pdf/src/core/pdf-context.ts:144](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L144)
 
 ##### Parameters
 
@@ -698,7 +698,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:144](https://github.com/chr33s
 
 > **lookup**(`ref`, `type1`, `type2`): [`PDFHexString`](../wiki/@chr33s.pdf.Class.PDFHexString) \| [`PDFString`](../wiki/@chr33s.pdf.Class.PDFString)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:145](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L145)
+Defined in: [packages/pdf/src/core/pdf-context.ts:145](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L145)
 
 ##### Parameters
 
@@ -726,7 +726,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:145](https://github.com/chr33s
 
 > **lookupMaybe**(`ref`, `type`): [`PDFArray`](../wiki/@chr33s.pdf.Class.PDFArray) \| `undefined`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:98](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L98)
+Defined in: [packages/pdf/src/core/pdf-context.ts:98](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L98)
 
 ##### Parameters
 
@@ -746,7 +746,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:98](https://github.com/chr33s/
 
 > **lookupMaybe**(`ref`, `type`): [`PDFBool`](../wiki/@chr33s.pdf.Class.PDFBool) \| `undefined`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:99](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L99)
+Defined in: [packages/pdf/src/core/pdf-context.ts:99](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L99)
 
 ##### Parameters
 
@@ -766,7 +766,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:99](https://github.com/chr33s/
 
 > **lookupMaybe**(`ref`, `type`): [`PDFDict`](../wiki/@chr33s.pdf.Class.PDFDict) \| `undefined`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:100](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L100)
+Defined in: [packages/pdf/src/core/pdf-context.ts:100](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L100)
 
 ##### Parameters
 
@@ -786,7 +786,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:100](https://github.com/chr33s
 
 > **lookupMaybe**(`ref`, `type`): [`PDFHexString`](../wiki/@chr33s.pdf.Class.PDFHexString) \| `undefined`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:101](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L101)
+Defined in: [packages/pdf/src/core/pdf-context.ts:101](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L101)
 
 ##### Parameters
 
@@ -806,7 +806,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:101](https://github.com/chr33s
 
 > **lookupMaybe**(`ref`, `type`): [`PDFName`](../wiki/@chr33s.pdf.Class.PDFName) \| `undefined`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:102](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L102)
+Defined in: [packages/pdf/src/core/pdf-context.ts:102](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L102)
 
 ##### Parameters
 
@@ -826,7 +826,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:102](https://github.com/chr33s
 
 > **lookupMaybe**(`ref`, `type`): `PDFNull` \| `undefined`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:103](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L103)
+Defined in: [packages/pdf/src/core/pdf-context.ts:103](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L103)
 
 ##### Parameters
 
@@ -846,7 +846,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:103](https://github.com/chr33s
 
 > **lookupMaybe**(`ref`, `type`): [`PDFNumber`](../wiki/@chr33s.pdf.Class.PDFNumber) \| `undefined`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:104](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L104)
+Defined in: [packages/pdf/src/core/pdf-context.ts:104](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L104)
 
 ##### Parameters
 
@@ -866,7 +866,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:104](https://github.com/chr33s
 
 > **lookupMaybe**(`ref`, `type`): [`PDFStream`](../wiki/@chr33s.pdf.Class.PDFStream) \| `undefined`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:105](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L105)
+Defined in: [packages/pdf/src/core/pdf-context.ts:105](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L105)
 
 ##### Parameters
 
@@ -886,7 +886,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:105](https://github.com/chr33s
 
 > **lookupMaybe**(`ref`, `type`): [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef) \| `undefined`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:106](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L106)
+Defined in: [packages/pdf/src/core/pdf-context.ts:106](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L106)
 
 ##### Parameters
 
@@ -906,7 +906,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:106](https://github.com/chr33s
 
 > **lookupMaybe**(`ref`, `type`): [`PDFString`](../wiki/@chr33s.pdf.Class.PDFString) \| `undefined`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:107](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L107)
+Defined in: [packages/pdf/src/core/pdf-context.ts:107](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L107)
 
 ##### Parameters
 
@@ -926,7 +926,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:107](https://github.com/chr33s
 
 > **lookupMaybe**(`ref`, `type1`, `type2`): [`PDFHexString`](../wiki/@chr33s.pdf.Class.PDFHexString) \| [`PDFString`](../wiki/@chr33s.pdf.Class.PDFString) \| `undefined`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:108](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L108)
+Defined in: [packages/pdf/src/core/pdf-context.ts:108](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L108)
 
 ##### Parameters
 
@@ -952,7 +952,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:108](https://github.com/chr33s
 
 > **nextRef**(): [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:83](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L83)
+Defined in: [packages/pdf/src/core/pdf-context.ts:83](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L83)
 
 #### Returns
 
@@ -966,7 +966,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:83](https://github.com/chr33s/
 
 > **obj**(`literal`): `PDFNull`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:184](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L184)
+Defined in: [packages/pdf/src/core/pdf-context.ts:184](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L184)
 
 ##### Parameters
 
@@ -982,7 +982,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:184](https://github.com/chr33s
 
 > **obj**(`literal`): [`PDFName`](../wiki/@chr33s.pdf.Class.PDFName)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:185](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L185)
+Defined in: [packages/pdf/src/core/pdf-context.ts:185](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L185)
 
 ##### Parameters
 
@@ -998,7 +998,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:185](https://github.com/chr33s
 
 > **obj**(`literal`): [`PDFNumber`](../wiki/@chr33s.pdf.Class.PDFNumber)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:186](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L186)
+Defined in: [packages/pdf/src/core/pdf-context.ts:186](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L186)
 
 ##### Parameters
 
@@ -1014,7 +1014,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:186](https://github.com/chr33s
 
 > **obj**(`literal`): [`PDFBool`](../wiki/@chr33s.pdf.Class.PDFBool)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:187](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L187)
+Defined in: [packages/pdf/src/core/pdf-context.ts:187](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L187)
 
 ##### Parameters
 
@@ -1030,7 +1030,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:187](https://github.com/chr33s
 
 > **obj**(`literal`): [`PDFDict`](../wiki/@chr33s.pdf.Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:188](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L188)
+Defined in: [packages/pdf/src/core/pdf-context.ts:188](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L188)
 
 ##### Parameters
 
@@ -1046,7 +1046,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:188](https://github.com/chr33s
 
 > **obj**(`literal`): [`PDFArray`](../wiki/@chr33s.pdf.Class.PDFArray)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:189](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L189)
+Defined in: [packages/pdf/src/core/pdf-context.ts:189](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L189)
 
 ##### Parameters
 
@@ -1064,7 +1064,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:189](https://github.com/chr33s
 
 > **register**(`object`): [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:88](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L88)
+Defined in: [packages/pdf/src/core/pdf-context.ts:88](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L88)
 
 #### Parameters
 
@@ -1082,7 +1082,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:88](https://github.com/chr33s/
 
 > **stream**(`contents`, `dict`): [`PDFRawStream`](../wiki/@chr33s.pdf.Class.PDFRawStream)
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:281](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L281)
+Defined in: [packages/pdf/src/core/pdf-context.ts:281](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L281)
 
 #### Parameters
 
@@ -1104,7 +1104,7 @@ Defined in: [packages/pdf/src/core/pdf-context.ts:281](https://github.com/chr33s
 
 > `static` **create**(): `PDFContext`
 
-Defined in: [packages/pdf/src/core/pdf-context.ts:48](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/core/pdf-context.ts#L48)
+Defined in: [packages/pdf/src/core/pdf-context.ts:48](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/pdf-context.ts#L48)
 
 #### Returns
 

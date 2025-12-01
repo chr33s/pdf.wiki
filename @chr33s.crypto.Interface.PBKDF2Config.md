@@ -2,7 +2,7 @@
 
 # Interface: PBKDF2Config
 
-Defined in: [pbkdf2.ts:11](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/pbkdf2.ts#L11)
+Defined in: [pbkdf2.ts:11](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/pbkdf2.ts#L11)
 
 Configuration options for PBKDF2.
 
@@ -12,7 +12,7 @@ Configuration options for PBKDF2.
 
 > `optional` **hasher**: [`HasherClass`](../wiki/@chr33s.crypto.TypeAlias.HasherClass)
 
-Defined in: [pbkdf2.ts:19](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/pbkdf2.ts#L19)
+Defined in: [pbkdf2.ts:19](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/pbkdf2.ts#L19)
 
 The hasher to use. Default: SHA256
 
@@ -22,7 +22,7 @@ The hasher to use. Default: SHA256
 
 > `optional` **iterations**: `number`
 
-Defined in: [pbkdf2.ts:23](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/pbkdf2.ts#L23)
+Defined in: [pbkdf2.ts:23](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/pbkdf2.ts#L23)
 
 The number of iterations to perform. Default: 250000
 
@@ -32,6 +32,6 @@ The number of iterations to perform. Default: 250000
 
 > `optional` **keySize**: `number`
 
-Defined in: [pbkdf2.ts:15](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/pbkdf2.ts#L15)
+Defined in: [pbkdf2.ts:15](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/pbkdf2.ts#L15)
 
 The key size in words to generate. Default: 4 (128 bits)

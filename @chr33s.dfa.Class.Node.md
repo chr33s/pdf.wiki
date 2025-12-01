@@ -2,7 +2,7 @@
 
 # Class: Node
 
-Defined in: [nodes.ts:19](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/dfa/src/nodes.ts#L19)
+Defined in: [nodes.ts:19](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/dfa/src/nodes.ts#L19)
 
 Base AST node
 
@@ -21,7 +21,7 @@ Base AST node
 
 > **new Node**(): `Node`
 
-Defined in: [nodes.ts:22](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/dfa/src/nodes.ts#L22)
+Defined in: [nodes.ts:22](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/dfa/src/nodes.ts#L22)
 
 #### Returns
 
@@ -33,7 +33,7 @@ Defined in: [nodes.ts:22](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > `readonly` **followpos**: `Set`\<[`PositionNode`](../wiki/@chr33s.dfa.TypeAlias.PositionNode)\>
 
-Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/dfa/src/nodes.ts#L20)
+Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/dfa/src/nodes.ts#L20)
 
 ## Methods
 
@@ -41,7 +41,7 @@ Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > **calcFollowpos**(): `void`
 
-Defined in: [nodes.ts:30](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/dfa/src/nodes.ts#L30)
+Defined in: [nodes.ts:30](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/dfa/src/nodes.ts#L30)
 
 #### Returns
 

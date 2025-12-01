@@ -2,7 +2,7 @@
 
 # Abstract Class: BlockCipherMode
 
-Defined in: [cipher-core.ts:167](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L167)
+Defined in: [cipher-core.ts:167](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L167)
 
 Abstract base block cipher mode template.
 
@@ -30,7 +30,7 @@ Abstract base block cipher mode template.
 
 > `protected` **\_cipher**: [`BlockCipher`](../wiki/@chr33s.crypto.Class.BlockCipher)
 
-Defined in: [cipher-core.ts:168](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L168)
+Defined in: [cipher-core.ts:168](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L168)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [cipher-core.ts:168](https://github.com/chr33s/pdf/blob/8d48a9aa20af
 
 > `protected` `optional` **\_iv**: `number`[]
 
-Defined in: [cipher-core.ts:169](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L169)
+Defined in: [cipher-core.ts:169](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L169)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [cipher-core.ts:169](https://github.com/chr33s/pdf/blob/8d48a9aa20af
 
 > `static` **Decryptor**: () => `BlockCipherMode`
 
-Defined in: [cipher-core.ts:172](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L172)
+Defined in: [cipher-core.ts:172](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L172)
 
 #### Returns
 
@@ -58,7 +58,7 @@ Defined in: [cipher-core.ts:172](https://github.com/chr33s/pdf/blob/8d48a9aa20af
 
 > `static` **Encryptor**: () => `BlockCipherMode`
 
-Defined in: [cipher-core.ts:171](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L171)
+Defined in: [cipher-core.ts:171](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L171)
 
 #### Returns
 
@@ -70,7 +70,7 @@ Defined in: [cipher-core.ts:171](https://github.com/chr33s/pdf/blob/8d48a9aa20af
 
 > **init**(`cipher`, `iv?`): `void`
 
-Defined in: [cipher-core.ts:186](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L186)
+Defined in: [cipher-core.ts:186](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L186)
 
 #### Parameters
 
@@ -96,7 +96,7 @@ Defined in: [cipher-core.ts:186](https://github.com/chr33s/pdf/blob/8d48a9aa20af
 
 > `abstract` **processBlock**(`words`, `offset`): `void`
 
-Defined in: [cipher-core.ts:191](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L191)
+Defined in: [cipher-core.ts:191](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L191)
 
 #### Parameters
 
@@ -122,7 +122,7 @@ Defined in: [cipher-core.ts:191](https://github.com/chr33s/pdf/blob/8d48a9aa20af
 
 > `static` **createDecryptor**(`cipher`, `iv?`): `BlockCipherMode`
 
-Defined in: [cipher-core.ts:180](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L180)
+Defined in: [cipher-core.ts:180](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L180)
 
 #### Parameters
 
@@ -144,7 +144,7 @@ Defined in: [cipher-core.ts:180](https://github.com/chr33s/pdf/blob/8d48a9aa20af
 
 > `static` **createEncryptor**(`cipher`, `iv?`): `BlockCipherMode`
 
-Defined in: [cipher-core.ts:174](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L174)
+Defined in: [cipher-core.ts:174](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L174)
 
 #### Parameters
 

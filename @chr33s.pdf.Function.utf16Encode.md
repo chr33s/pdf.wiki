@@ -4,7 +4,7 @@
 
 > **utf16Encode**(`input`, `byteOrderMark`): `Uint16Array`
 
-Defined in: [packages/pdf/src/utils/unicode.ts:203](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/utils/unicode.ts#L203)
+Defined in: [packages/pdf/src/utils/unicode.ts:203](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/utils/unicode.ts#L203)
 
 Encodes a string to UTF-16.
 

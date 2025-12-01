@@ -2,7 +2,7 @@
 
 # Class: HMAC
 
-Defined in: [hmac.ts:15](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/hmac.ts#L15)
+Defined in: [hmac.ts:15](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/hmac.ts#L15)
 
 HMAC algorithm implementation.
 
@@ -12,7 +12,7 @@ HMAC algorithm implementation.
 
 > **new HMAC**(`HasherClass`, `key`): `HMAC`
 
-Defined in: [hmac.ts:26](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/hmac.ts#L26)
+Defined in: [hmac.ts:26](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/hmac.ts#L26)
 
 Initializes a newly created HMAC.
 
@@ -40,7 +40,7 @@ The secret key.
 
 > **finalize**(`messageUpdate?`): [`WordArray`](../wiki/@chr33s.crypto.Class.WordArray)
 
-Defined in: [hmac.ts:103](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/hmac.ts#L103)
+Defined in: [hmac.ts:103](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/hmac.ts#L103)
 
 Finalizes the HMAC computation.
 Note that the finalize operation is effectively a destructive, read-once operation.
@@ -65,7 +65,7 @@ The HMAC.
 
 > **reset**(): `void`
 
-Defined in: [hmac.ts:79](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/hmac.ts#L79)
+Defined in: [hmac.ts:79](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/hmac.ts#L79)
 
 Resets this HMAC to its initial state.
 
@@ -79,7 +79,7 @@ Resets this HMAC to its initial state.
 
 > **update**(`messageUpdate`): `this`
 
-Defined in: [hmac.ts:91](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/hmac.ts#L91)
+Defined in: [hmac.ts:91](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/hmac.ts#L91)
 
 Updates this HMAC with a message.
 
@@ -103,7 +103,7 @@ This HMAC instance.
 
 > `static` **create**(`HasherClass`, `key`): `HMAC`
 
-Defined in: [hmac.ts:72](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/hmac.ts#L72)
+Defined in: [hmac.ts:72](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/hmac.ts#L72)
 
 Creates a new HMAC instance
 

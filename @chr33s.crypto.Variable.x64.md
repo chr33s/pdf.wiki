@@ -4,7 +4,7 @@
 
 > `const` **x64**: `object`
 
-Defined in: [x64-core.ts:103](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/x64-core.ts#L103)
+Defined in: [x64-core.ts:103](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/x64-core.ts#L103)
 
 ## Type Declaration
 

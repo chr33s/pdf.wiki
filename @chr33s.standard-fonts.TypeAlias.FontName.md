@@ -4,4 +4,4 @@
 
 > **FontName** = *typeof* `fontNames`\[keyof *typeof* `fontNames`\]
 
-Defined in: [font.ts:64](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/standard-fonts/src/font.ts#L64)
+Defined in: [font.ts:64](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/standard-fonts/src/font.ts#L64)

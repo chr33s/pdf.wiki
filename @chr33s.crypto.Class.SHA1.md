@@ -2,7 +2,7 @@
 
 # Class: SHA1
 
-Defined in: [sha1.ts:14](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/sha1.ts#L14)
+Defined in: [sha1.ts:14](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/sha1.ts#L14)
 
 SHA-1 hash algorithm.
 
@@ -16,7 +16,7 @@ SHA-1 hash algorithm.
 
 > **new SHA1**(`cfg?`): `SHA1`
 
-Defined in: [sha1.ts:19](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/sha1.ts#L19)
+Defined in: [sha1.ts:19](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/sha1.ts#L19)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [sha1.ts:19](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > `protected` **\_data**: [`WordArray`](../wiki/@chr33s.crypto.Class.WordArray)
 
-Defined in: [core.ts:263](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L263)
+Defined in: [core.ts:263](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L263)
 
 #### Inherited from
 
@@ -50,7 +50,7 @@ Defined in: [core.ts:263](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > `protected` **\_hash**: [`WordArray`](../wiki/@chr33s.crypto.Class.WordArray)
 
-Defined in: [sha1.ts:15](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/sha1.ts#L15)
+Defined in: [sha1.ts:15](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/sha1.ts#L15)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [sha1.ts:15](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > `protected` **\_minBufferSize**: `number` = `0`
 
-Defined in: [core.ts:353](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L353)
+Defined in: [core.ts:353](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L353)
 
 #### Inherited from
 
@@ -70,7 +70,7 @@ Defined in: [core.ts:353](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > `protected` **\_nDataBytes**: `number` = `0`
 
-Defined in: [core.ts:264](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L264)
+Defined in: [core.ts:264](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L264)
 
 #### Inherited from
 
@@ -82,7 +82,7 @@ Defined in: [core.ts:264](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > **blockSize**: `number`
 
-Defined in: [core.ts:422](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L422)
+Defined in: [core.ts:422](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L422)
 
 #### Inherited from
 
@@ -94,7 +94,7 @@ Defined in: [core.ts:422](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > **cfg**: [`HasherConfig`](../wiki/@chr33s.crypto.Interface.HasherConfig)
 
-Defined in: [core.ts:372](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L372)
+Defined in: [core.ts:372](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L372)
 
 #### Inherited from
 
@@ -106,7 +106,7 @@ Defined in: [core.ts:372](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a
 
 > `protected` **\_append**(`data`): `void`
 
-Defined in: [core.ts:281](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L281)
+Defined in: [core.ts:281](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L281)
 
 Adds new data to this block algorithm's buffer.
 
@@ -132,7 +132,7 @@ The data to append. Strings are converted to a WordArray using UTF-8.
 
 > `protected` **\_doFinalize**(): [`WordArray`](../wiki/@chr33s.crypto.Class.WordArray)
 
-Defined in: [sha1.ts:70](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/sha1.ts#L70)
+Defined in: [sha1.ts:70](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/sha1.ts#L70)
 
 Finalize hook for concrete implementations.
 
@@ -150,7 +150,7 @@ Finalize hook for concrete implementations.
 
 > `protected` **\_doProcessBlock**(`M`, `offset`): `void`
 
-Defined in: [sha1.ts:28](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/sha1.ts#L28)
+Defined in: [sha1.ts:28](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/sha1.ts#L28)
 
 Process a block of data. Must be implemented by subclass.
 
@@ -178,7 +178,7 @@ Process a block of data. Must be implemented by subclass.
 
 > `protected` **\_doReset**(): `void`
 
-Defined in: [sha1.ts:24](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/sha1.ts#L24)
+Defined in: [sha1.ts:24](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/sha1.ts#L24)
 
 Reset hook for concrete implementations.
 
@@ -196,7 +196,7 @@ Reset hook for concrete implementations.
 
 > `protected` **\_process**(`doFlush?`): [`WordArray`](../wiki/@chr33s.crypto.Class.WordArray)
 
-Defined in: [core.ts:298](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L298)
+Defined in: [core.ts:298](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L298)
 
 Processes available data blocks.
 
@@ -224,7 +224,7 @@ The processed data.
 
 > **clone**(): `SHA1`
 
-Defined in: [sha1.ts:87](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/sha1.ts#L87)
+Defined in: [sha1.ts:87](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/sha1.ts#L87)
 
 Creates a copy of this object.
 
@@ -244,7 +244,7 @@ The clone.
 
 > **finalize**(`messageUpdate?`): [`WordArray`](../wiki/@chr33s.crypto.Class.WordArray)
 
-Defined in: [core.ts:412](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L412)
+Defined in: [core.ts:412](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L412)
 
 Finalizes the hash computation.
 Note that the finalize operation is effectively a destructive, read-once operation.
@@ -273,7 +273,7 @@ The hash.
 
 > **reset**(): `void`
 
-Defined in: [core.ts:388](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L388)
+Defined in: [core.ts:388](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L388)
 
 Resets this hasher to its initial state.
 
@@ -291,7 +291,7 @@ Resets this hasher to its initial state.
 
 > **update**(`messageUpdate`): `this`
 
-Defined in: [core.ts:399](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L399)
+Defined in: [core.ts:399](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L399)
 
 Updates this hasher with a message.
 

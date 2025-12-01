@@ -4,6 +4,6 @@
 
 > `const` **Iso97971**: [`Padding`](../wiki/@chr33s.crypto.Interface.Padding)
 
-Defined in: [pad-iso97971.ts:11](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/pad-iso97971.ts#L11)
+Defined in: [pad-iso97971.ts:11](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/pad-iso97971.ts#L11)
 
 ISO/IEC 9797-1 Padding Method 2.

@@ -2,7 +2,7 @@
 
 # Abstract Interface: Subset\<TFont\>
 
-Defined in: [subset/subset.ts:7](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/subset/subset.ts#L7)
+Defined in: [subset/subset.ts:7](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/subset/subset.ts#L7)
 
 ## Type Parameters
 
@@ -16,7 +16,7 @@ Defined in: [subset/subset.ts:7](https://github.com/chr33s/pdf/blob/8d48a9aa20af
 
 > `protected` **font**: `TFont`
 
-Defined in: [subset/subset.ts:8](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/subset/subset.ts#L8)
+Defined in: [subset/subset.ts:8](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/subset/subset.ts#L8)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [subset/subset.ts:8](https://github.com/chr33s/pdf/blob/8d48a9aa20af
 
 > `protected` **glyphs**: `number`[]
 
-Defined in: [subset/subset.ts:9](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/subset/subset.ts#L9)
+Defined in: [subset/subset.ts:9](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/subset/subset.ts#L9)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [subset/subset.ts:9](https://github.com/chr33s/pdf/blob/8d48a9aa20af
 
 > `protected` **mapping**: `Record`\<`number`, `number`\>
 
-Defined in: [subset/subset.ts:10](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/subset/subset.ts#L10)
+Defined in: [subset/subset.ts:10](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/subset/subset.ts#L10)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [subset/subset.ts:10](https://github.com/chr33s/pdf/blob/8d48a9aa20a
 
 > `protected` **tables**: `string`[]
 
-Defined in: [subset/subset.ts:11](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/subset/subset.ts#L11)
+Defined in: [subset/subset.ts:11](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/subset/subset.ts#L11)
 
 ## Methods
 
@@ -48,7 +48,7 @@ Defined in: [subset/subset.ts:11](https://github.com/chr33s/pdf/blob/8d48a9aa20a
 
 > `abstract` `protected` **encode**(`stream`): `void`
 
-Defined in: [subset/subset.ts:52](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/subset/subset.ts#L52)
+Defined in: [subset/subset.ts:52](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/subset/subset.ts#L52)
 
 #### Parameters
 
@@ -66,7 +66,7 @@ Defined in: [subset/subset.ts:52](https://github.com/chr33s/pdf/blob/8d48a9aa20a
 
 > **encodeBuffer**(): `Uint8Array`
 
-Defined in: [subset/subset.ts:43](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/subset/subset.ts#L43)
+Defined in: [subset/subset.ts:43](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/subset/subset.ts#L43)
 
 Encode the subset to a Uint8Array buffer.
 
@@ -80,7 +80,7 @@ Encode the subset to a Uint8Array buffer.
 
 > **includeGlyph**(`target`): `number`
 
-Defined in: [subset/subset.ts:23](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/subset/subset.ts#L23)
+Defined in: [subset/subset.ts:23](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/subset/subset.ts#L23)
 
 #### Parameters
 
@@ -98,7 +98,7 @@ Defined in: [subset/subset.ts:23](https://github.com/chr33s/pdf/blob/8d48a9aa20a
 
 > **includeTable**(`table`): `void`
 
-Defined in: [subset/subset.ts:34](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/subset/subset.ts#L34)
+Defined in: [subset/subset.ts:34](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/subset/subset.ts#L34)
 
 #### Parameters
 

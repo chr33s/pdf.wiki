@@ -2,7 +2,7 @@
 
 # Class: X64WordArray
 
-Defined in: [x64-core.ts:44](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/x64-core.ts#L44)
+Defined in: [x64-core.ts:44](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/x64-core.ts#L44)
 
 An array of 64-bit words.
 
@@ -12,7 +12,7 @@ An array of 64-bit words.
 
 > **new X64WordArray**(`words?`, `sigBytes?`): `X64WordArray`
 
-Defined in: [x64-core.ts:54](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/x64-core.ts#L54)
+Defined in: [x64-core.ts:54](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/x64-core.ts#L54)
 
 Initializes a newly created word array.
 
@@ -40,7 +40,7 @@ The number of significant bytes in the words.
 
 > **sigBytes**: `number`
 
-Defined in: [x64-core.ts:46](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/x64-core.ts#L46)
+Defined in: [x64-core.ts:46](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/x64-core.ts#L46)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [x64-core.ts:46](https://github.com/chr33s/pdf/blob/8d48a9aa20af3363
 
 > **words**: [`X64Word`](../wiki/@chr33s.crypto.Class.X64Word)[]
 
-Defined in: [x64-core.ts:45](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/x64-core.ts#L45)
+Defined in: [x64-core.ts:45](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/x64-core.ts#L45)
 
 ## Methods
 
@@ -56,7 +56,7 @@ Defined in: [x64-core.ts:45](https://github.com/chr33s/pdf/blob/8d48a9aa20af3363
 
 > **clone**(): `X64WordArray`
 
-Defined in: [x64-core.ts:90](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/x64-core.ts#L90)
+Defined in: [x64-core.ts:90](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/x64-core.ts#L90)
 
 Creates a copy of this word array.
 
@@ -72,7 +72,7 @@ The clone.
 
 > **toX32**(): [`WordArray`](../wiki/@chr33s.crypto.Class.WordArray)
 
-Defined in: [x64-core.ts:71](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/x64-core.ts#L71)
+Defined in: [x64-core.ts:71](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/x64-core.ts#L71)
 
 Converts this 64-bit word array to a 32-bit word array.
 
@@ -88,7 +88,7 @@ This word array as a 32-bit word array.
 
 > `static` **create**(`words?`, `sigBytes?`): `X64WordArray`
 
-Defined in: [x64-core.ts:62](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/x64-core.ts#L62)
+Defined in: [x64-core.ts:62](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/x64-core.ts#L62)
 
 Creates a new X64WordArray instance
 

@@ -2,7 +2,7 @@
 
 # Interface: MultilineTextLayout
 
-Defined in: [packages/pdf/src/api/text/layout.ts:110](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/api/text/layout.ts#L110)
+Defined in: [packages/pdf/src/api/text/layout.ts:110](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/text/layout.ts#L110)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/api/text/layout.ts:110](https://github.com/chr33s/
 
 > **bounds**: [`LayoutBounds`](../wiki/@chr33s.pdf.Interface.LayoutBounds)
 
-Defined in: [packages/pdf/src/api/text/layout.ts:111](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/api/text/layout.ts#L111)
+Defined in: [packages/pdf/src/api/text/layout.ts:111](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/text/layout.ts#L111)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [packages/pdf/src/api/text/layout.ts:111](https://github.com/chr33s/
 
 > **fontSize**: `number`
 
-Defined in: [packages/pdf/src/api/text/layout.ts:113](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/api/text/layout.ts#L113)
+Defined in: [packages/pdf/src/api/text/layout.ts:113](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/text/layout.ts#L113)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [packages/pdf/src/api/text/layout.ts:113](https://github.com/chr33s/
 
 > **lineHeight**: `number`
 
-Defined in: [packages/pdf/src/api/text/layout.ts:114](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/api/text/layout.ts#L114)
+Defined in: [packages/pdf/src/api/text/layout.ts:114](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/text/layout.ts#L114)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [packages/pdf/src/api/text/layout.ts:114](https://github.com/chr33s/
 
 > **lines**: [`TextPosition`](../wiki/@chr33s.pdf.Interface.TextPosition)[]
 
-Defined in: [packages/pdf/src/api/text/layout.ts:112](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/api/text/layout.ts#L112)
+Defined in: [packages/pdf/src/api/text/layout.ts:112](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/text/layout.ts#L112)

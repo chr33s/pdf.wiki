@@ -2,7 +2,7 @@
 
 # Interface: Embeddable
 
-Defined in: [packages/pdf/src/api/embeddable.ts:5](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/api/embeddable.ts#L5)
+Defined in: [packages/pdf/src/api/embeddable.ts:5](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/embeddable.ts#L5)
 
 A PDF entity, like images or fonts, which needs to be embedded into the
 document before saving.
@@ -13,7 +13,7 @@ document before saving.
 
 > **embed**: () => `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/embeddable.ts:6](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/api/embeddable.ts#L6)
+Defined in: [packages/pdf/src/api/embeddable.ts:6](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/embeddable.ts#L6)
 
 #### Returns
 

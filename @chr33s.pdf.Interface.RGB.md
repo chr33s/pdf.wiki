@@ -2,7 +2,7 @@
 
 # Interface: RGB
 
-Defined in: [packages/pdf/src/api/colors.ts:25](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/api/colors.ts#L25)
+Defined in: [packages/pdf/src/api/colors.ts:25](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/colors.ts#L25)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/api/colors.ts:25](https://github.com/chr33s/pdf/bl
 
 > **blue**: `number`
 
-Defined in: [packages/pdf/src/api/colors.ts:29](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/api/colors.ts#L29)
+Defined in: [packages/pdf/src/api/colors.ts:29](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/colors.ts#L29)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [packages/pdf/src/api/colors.ts:29](https://github.com/chr33s/pdf/bl
 
 > **green**: `number`
 
-Defined in: [packages/pdf/src/api/colors.ts:28](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/api/colors.ts#L28)
+Defined in: [packages/pdf/src/api/colors.ts:28](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/colors.ts#L28)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [packages/pdf/src/api/colors.ts:28](https://github.com/chr33s/pdf/bl
 
 > **red**: `number`
 
-Defined in: [packages/pdf/src/api/colors.ts:27](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/api/colors.ts#L27)
+Defined in: [packages/pdf/src/api/colors.ts:27](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/colors.ts#L27)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [packages/pdf/src/api/colors.ts:27](https://github.com/chr33s/pdf/bl
 
 > **type**: `"RGB"`
 
-Defined in: [packages/pdf/src/api/colors.ts:26](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/api/colors.ts#L26)
+Defined in: [packages/pdf/src/api/colors.ts:26](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/colors.ts#L26)

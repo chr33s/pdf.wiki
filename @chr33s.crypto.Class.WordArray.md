@@ -2,7 +2,7 @@
 
 # Class: WordArray
 
-Defined in: [core.ts:44](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L44)
+Defined in: [core.ts:44](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L44)
 
 An array of 32-bit words.
 
@@ -12,7 +12,7 @@ An array of 32-bit words.
 
 > **new WordArray**(`words?`, `sigBytes?`): `WordArray`
 
-Defined in: [core.ts:54](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L54)
+Defined in: [core.ts:54](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L54)
 
 Initializes a newly created word array.
 
@@ -40,7 +40,7 @@ The number of significant bytes in the words.
 
 > **sigBytes**: `number`
 
-Defined in: [core.ts:46](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L46)
+Defined in: [core.ts:46](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L46)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [core.ts:46](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **words**: `number`[]
 
-Defined in: [core.ts:45](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L45)
+Defined in: [core.ts:45](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L45)
 
 ## Methods
 
@@ -56,7 +56,7 @@ Defined in: [core.ts:45](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5
 
 > **clamp**(): `void`
 
-Defined in: [core.ts:112](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L112)
+Defined in: [core.ts:112](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L112)
 
 Removes insignificant bits.
 
@@ -70,7 +70,7 @@ Removes insignificant bits.
 
 > **clone**(): `WordArray`
 
-Defined in: [core.ts:125](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L125)
+Defined in: [core.ts:125](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L125)
 
 Creates a copy of this word array.
 
@@ -86,7 +86,7 @@ The clone.
 
 > **concat**(`wordArray`): `WordArray`
 
-Defined in: [core.ts:82](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L82)
+Defined in: [core.ts:82](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L82)
 
 Concatenates a word array to this word array.
 
@@ -110,7 +110,7 @@ This word array.
 
 > **toString**(`encoder?`): `string`
 
-Defined in: [core.ts:72](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L72)
+Defined in: [core.ts:72](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L72)
 
 Converts this word array to a string.
 
@@ -134,7 +134,7 @@ The stringified word array.
 
 > `static` **create**(`words?`, `sigBytes?`): `WordArray`
 
-Defined in: [core.ts:62](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L62)
+Defined in: [core.ts:62](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L62)
 
 Creates a new WordArray instance
 
@@ -158,7 +158,7 @@ Creates a new WordArray instance
 
 > `static` **random**(`nBytes`): `WordArray`
 
-Defined in: [core.ts:136](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/core.ts#L136)
+Defined in: [core.ts:136](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/core.ts#L136)
 
 Creates a word array filled with random bytes.
 

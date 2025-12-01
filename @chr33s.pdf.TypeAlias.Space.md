@@ -4,7 +4,7 @@
 
 > **Space** = `object`
 
-Defined in: [packages/pdf/src/types/index.ts:23](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/types/index.ts#L23)
+Defined in: [packages/pdf/src/types/index.ts:23](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/types/index.ts#L23)
 
 ## Properties
 
@@ -12,7 +12,7 @@ Defined in: [packages/pdf/src/types/index.ts:23](https://github.com/chr33s/pdf/b
 
 > **bottomLeft**: [`Coordinates`](../wiki/@chr33s.pdf.TypeAlias.Coordinates)
 
-Defined in: [packages/pdf/src/types/index.ts:27](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/types/index.ts#L27)
+Defined in: [packages/pdf/src/types/index.ts:27](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/types/index.ts#L27)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [packages/pdf/src/types/index.ts:27](https://github.com/chr33s/pdf/b
 
 > **bottomRight**: [`Coordinates`](../wiki/@chr33s.pdf.TypeAlias.Coordinates)
 
-Defined in: [packages/pdf/src/types/index.ts:26](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/types/index.ts#L26)
+Defined in: [packages/pdf/src/types/index.ts:26](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/types/index.ts#L26)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [packages/pdf/src/types/index.ts:26](https://github.com/chr33s/pdf/b
 
 > **topLeft**: [`Coordinates`](../wiki/@chr33s.pdf.TypeAlias.Coordinates)
 
-Defined in: [packages/pdf/src/types/index.ts:24](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/types/index.ts#L24)
+Defined in: [packages/pdf/src/types/index.ts:24](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/types/index.ts#L24)
 
 ***
 
@@ -36,4 +36,4 @@ Defined in: [packages/pdf/src/types/index.ts:24](https://github.com/chr33s/pdf/b
 
 > **topRight**: [`Coordinates`](../wiki/@chr33s.pdf.TypeAlias.Coordinates)
 
-Defined in: [packages/pdf/src/types/index.ts:25](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/types/index.ts#L25)
+Defined in: [packages/pdf/src/types/index.ts:25](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/types/index.ts#L25)

@@ -2,7 +2,7 @@
 
 # Interface: Padding
 
-Defined in: [cipher-core.ts:35](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L35)
+Defined in: [cipher-core.ts:35](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L35)
 
 Padding interface
 
@@ -12,7 +12,7 @@ Padding interface
 
 > **pad**(`data`, `blockSize`): `void`
 
-Defined in: [cipher-core.ts:36](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L36)
+Defined in: [cipher-core.ts:36](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L36)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [cipher-core.ts:36](https://github.com/chr33s/pdf/blob/8d48a9aa20af3
 
 > **unpad**(`data`): `void`
 
-Defined in: [cipher-core.ts:37](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/crypto/src/cipher-core.ts#L37)
+Defined in: [cipher-core.ts:37](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/crypto/src/cipher-core.ts#L37)
 
 #### Parameters
 

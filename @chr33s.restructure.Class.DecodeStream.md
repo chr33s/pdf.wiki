@@ -2,7 +2,7 @@
 
 # Class: DecodeStream
 
-Defined in: [decode-stream.ts:8](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/decode-stream.ts#L8)
+Defined in: [decode-stream.ts:8](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/decode-stream.ts#L8)
 
 ## Indexable
 
@@ -14,7 +14,7 @@ Defined in: [decode-stream.ts:8](https://github.com/chr33s/pdf/blob/8d48a9aa20af
 
 > **new DecodeStream**(`buffer`): `DecodeStream`
 
-Defined in: [decode-stream.ts:28](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/decode-stream.ts#L28)
+Defined in: [decode-stream.ts:28](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/decode-stream.ts#L28)
 
 #### Parameters
 
@@ -32,7 +32,7 @@ Defined in: [decode-stream.ts:28](https://github.com/chr33s/pdf/blob/8d48a9aa20a
 
 > **buffer**: `Uint8Array`
 
-Defined in: [decode-stream.ts:24](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/decode-stream.ts#L24)
+Defined in: [decode-stream.ts:24](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/decode-stream.ts#L24)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [decode-stream.ts:24](https://github.com/chr33s/pdf/blob/8d48a9aa20a
 
 > **length**: `number`
 
-Defined in: [decode-stream.ts:23](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/decode-stream.ts#L23)
+Defined in: [decode-stream.ts:23](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/decode-stream.ts#L23)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [decode-stream.ts:23](https://github.com/chr33s/pdf/blob/8d48a9aa20a
 
 > **pos**: `number` = `0`
 
-Defined in: [decode-stream.ts:22](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/decode-stream.ts#L22)
+Defined in: [decode-stream.ts:22](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/decode-stream.ts#L22)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [decode-stream.ts:22](https://github.com/chr33s/pdf/blob/8d48a9aa20a
 
 > **view**: `DataView`
 
-Defined in: [decode-stream.ts:25](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/decode-stream.ts#L25)
+Defined in: [decode-stream.ts:25](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/decode-stream.ts#L25)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [decode-stream.ts:25](https://github.com/chr33s/pdf/blob/8d48a9aa20a
 
 > `readonly` `static` **TYPES**: `object`
 
-Defined in: [decode-stream.ts:9](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/decode-stream.ts#L9)
+Defined in: [decode-stream.ts:9](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/decode-stream.ts#L9)
 
 #### Double
 
@@ -112,7 +112,7 @@ Defined in: [decode-stream.ts:9](https://github.com/chr33s/pdf/blob/8d48a9aa20af
 
 > **readBuffer**(`length`): `Uint8Array`
 
-Defined in: [decode-stream.ts:46](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/decode-stream.ts#L46)
+Defined in: [decode-stream.ts:46](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/decode-stream.ts#L46)
 
 #### Parameters
 
@@ -130,7 +130,7 @@ Defined in: [decode-stream.ts:46](https://github.com/chr33s/pdf/blob/8d48a9aa20a
 
 > **readInt24BE**(): `number`
 
-Defined in: [decode-stream.ts:58](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/decode-stream.ts#L58)
+Defined in: [decode-stream.ts:58](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/decode-stream.ts#L58)
 
 #### Returns
 
@@ -142,7 +142,7 @@ Defined in: [decode-stream.ts:58](https://github.com/chr33s/pdf/blob/8d48a9aa20a
 
 > **readInt24LE**(): `number`
 
-Defined in: [decode-stream.ts:62](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/decode-stream.ts#L62)
+Defined in: [decode-stream.ts:62](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/decode-stream.ts#L62)
 
 #### Returns
 
@@ -154,7 +154,7 @@ Defined in: [decode-stream.ts:62](https://github.com/chr33s/pdf/blob/8d48a9aa20a
 
 > **readString**(`length`, `encoding`): `string` \| `Uint8Array`\<`ArrayBufferLike`\>
 
-Defined in: [decode-stream.ts:34](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/decode-stream.ts#L34)
+Defined in: [decode-stream.ts:34](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/decode-stream.ts#L34)
 
 #### Parameters
 
@@ -176,7 +176,7 @@ Defined in: [decode-stream.ts:34](https://github.com/chr33s/pdf/blob/8d48a9aa20a
 
 > **readUInt24BE**(): `number`
 
-Defined in: [decode-stream.ts:50](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/decode-stream.ts#L50)
+Defined in: [decode-stream.ts:50](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/decode-stream.ts#L50)
 
 #### Returns
 
@@ -188,7 +188,7 @@ Defined in: [decode-stream.ts:50](https://github.com/chr33s/pdf/blob/8d48a9aa20a
 
 > **readUInt24LE**(): `number`
 
-Defined in: [decode-stream.ts:54](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/restructure/src/decode-stream.ts#L54)
+Defined in: [decode-stream.ts:54](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/restructure/src/decode-stream.ts#L54)
 
 #### Returns
 

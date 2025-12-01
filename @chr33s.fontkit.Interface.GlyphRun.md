@@ -2,7 +2,7 @@
 
 # Interface: GlyphRun
 
-Defined in: [layout/glyph-run.ts:10](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/layout/glyph-run.ts#L10)
+Defined in: [layout/glyph-run.ts:10](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/layout/glyph-run.ts#L10)
 
 Represents a run of Glyph and GlyphPosition objects.
 Returned by the font layout method.
@@ -13,7 +13,7 @@ Returned by the font layout method.
 
 > **direction**: `string`
 
-Defined in: [layout/glyph-run.ts:15](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/layout/glyph-run.ts#L15)
+Defined in: [layout/glyph-run.ts:15](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/layout/glyph-run.ts#L15)
 
 ***
 
@@ -21,7 +21,7 @@ Defined in: [layout/glyph-run.ts:15](https://github.com/chr33s/pdf/blob/8d48a9aa
 
 > **features**: `Record`\<`string`, `boolean`\>
 
-Defined in: [layout/glyph-run.ts:16](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/layout/glyph-run.ts#L16)
+Defined in: [layout/glyph-run.ts:16](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/layout/glyph-run.ts#L16)
 
 ***
 
@@ -29,7 +29,7 @@ Defined in: [layout/glyph-run.ts:16](https://github.com/chr33s/pdf/blob/8d48a9aa
 
 > **glyphs**: [`Glyph`](../wiki/@chr33s.fontkit.Interface.Glyph)[]
 
-Defined in: [layout/glyph-run.ts:11](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/layout/glyph-run.ts#L11)
+Defined in: [layout/glyph-run.ts:11](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/layout/glyph-run.ts#L11)
 
 ***
 
@@ -37,7 +37,7 @@ Defined in: [layout/glyph-run.ts:11](https://github.com/chr33s/pdf/blob/8d48a9aa
 
 > **language**: `string` \| `null`
 
-Defined in: [layout/glyph-run.ts:14](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/layout/glyph-run.ts#L14)
+Defined in: [layout/glyph-run.ts:14](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/layout/glyph-run.ts#L14)
 
 ***
 
@@ -45,7 +45,7 @@ Defined in: [layout/glyph-run.ts:14](https://github.com/chr33s/pdf/blob/8d48a9aa
 
 > **positions**: `GlyphPosition`[] \| `null`
 
-Defined in: [layout/glyph-run.ts:12](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/layout/glyph-run.ts#L12)
+Defined in: [layout/glyph-run.ts:12](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/layout/glyph-run.ts#L12)
 
 ***
 
@@ -53,7 +53,7 @@ Defined in: [layout/glyph-run.ts:12](https://github.com/chr33s/pdf/blob/8d48a9aa
 
 > **script**: `string` \| `string`[]
 
-Defined in: [layout/glyph-run.ts:13](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/layout/glyph-run.ts#L13)
+Defined in: [layout/glyph-run.ts:13](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/layout/glyph-run.ts#L13)
 
 ## Accessors
 
@@ -63,7 +63,7 @@ Defined in: [layout/glyph-run.ts:13](https://github.com/chr33s/pdf/blob/8d48a9aa
 
 > **get** **advanceHeight**(): `number`
 
-Defined in: [layout/glyph-run.ts:96](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/layout/glyph-run.ts#L96)
+Defined in: [layout/glyph-run.ts:96](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/layout/glyph-run.ts#L96)
 
 The total advance height of the run.
 
@@ -79,7 +79,7 @@ The total advance height of the run.
 
 > **get** **advanceWidth**(): `number`
 
-Defined in: [layout/glyph-run.ts:79](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/layout/glyph-run.ts#L79)
+Defined in: [layout/glyph-run.ts:79](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/layout/glyph-run.ts#L79)
 
 The total advance width of the run.
 
@@ -95,7 +95,7 @@ The total advance width of the run.
 
 > **get** **bbox**(): `BBox`
 
-Defined in: [layout/glyph-run.ts:113](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/fontkit/src/layout/glyph-run.ts#L113)
+Defined in: [layout/glyph-run.ts:113](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/fontkit/src/layout/glyph-run.ts#L113)
 
 The bounding box containing all glyphs in the run.
 
