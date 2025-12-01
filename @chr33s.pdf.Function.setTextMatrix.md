@@ -1,0 +1,37 @@
+[@chr33s/pdf](../wiki/Home) / [@chr33s/pdf](../wiki/@chr33s.pdf) / setTextMatrix
+
+# Function: setTextMatrix()
+
+> **setTextMatrix**(`a`, `b`, `c`, `d`, `e`, `f`): [`PDFOperator`](../wiki/@chr33s.pdf.Class.PDFOperator)
+
+Defined in: [packages/pdf/src/api/operators.ts:247](https://github.com/chr33s/pdf/blob/8d48a9aa20af336395a5025b79ede4dcaa8b2d12/packages/pdf/src/api/operators.ts#L247)
+
+## Parameters
+
+### a
+
+`number` | [`PDFNumber`](../wiki/@chr33s.pdf.Class.PDFNumber)
+
+### b
+
+`number` | [`PDFNumber`](../wiki/@chr33s.pdf.Class.PDFNumber)
+
+### c
+
+`number` | [`PDFNumber`](../wiki/@chr33s.pdf.Class.PDFNumber)
+
+### d
+
+`number` | [`PDFNumber`](../wiki/@chr33s.pdf.Class.PDFNumber)
+
+### e
+
+`number` | [`PDFNumber`](../wiki/@chr33s.pdf.Class.PDFNumber)
+
+### f
+
+`number` | [`PDFNumber`](../wiki/@chr33s.pdf.Class.PDFNumber)
+
+## Returns
+
+[`PDFOperator`](../wiki/@chr33s.pdf.Class.PDFOperator)
