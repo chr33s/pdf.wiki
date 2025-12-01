@@ -1,0 +1,39 @@
+[@chr33s/pdf](../wiki/Home) / [@chr33s/pdf](../wiki/Pdf) / Space
+
+# Type Alias: Space
+
+> **Space** = `object`
+
+Defined in: [packages/pdf/src/types/index.ts:23](https://github.com/chr33s/pdf/blob/7f3fb4056e54a46f74bde194ec7d24a23a788402/packages/pdf/src/types/index.ts#L23)
+
+## Properties
+
+### bottomLeft
+
+> **bottomLeft**: [`Coordinates`](../wiki/Pdf.TypeAlias.Coordinates)
+
+Defined in: [packages/pdf/src/types/index.ts:27](https://github.com/chr33s/pdf/blob/7f3fb4056e54a46f74bde194ec7d24a23a788402/packages/pdf/src/types/index.ts#L27)
+
+***
+
+### bottomRight
+
+> **bottomRight**: [`Coordinates`](../wiki/Pdf.TypeAlias.Coordinates)
+
+Defined in: [packages/pdf/src/types/index.ts:26](https://github.com/chr33s/pdf/blob/7f3fb4056e54a46f74bde194ec7d24a23a788402/packages/pdf/src/types/index.ts#L26)
+
+***
+
+### topLeft
+
+> **topLeft**: [`Coordinates`](../wiki/Pdf.TypeAlias.Coordinates)
+
+Defined in: [packages/pdf/src/types/index.ts:24](https://github.com/chr33s/pdf/blob/7f3fb4056e54a46f74bde194ec7d24a23a788402/packages/pdf/src/types/index.ts#L24)
+
+***
+
+### topRight
+
+> **topRight**: [`Coordinates`](../wiki/Pdf.TypeAlias.Coordinates)
+
+Defined in: [packages/pdf/src/types/index.ts:25](https://github.com/chr33s/pdf/blob/7f3fb4056e54a46f74bde194ec7d24a23a788402/packages/pdf/src/types/index.ts#L25)

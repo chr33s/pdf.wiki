@@ -1,0 +1,195 @@
+[@chr33s/pdf](../wiki/Home) / [@chr33s/restructure](../wiki/Restructure) / Array
+
+# Class: Array\<T, TResult\>
+
+Defined in: [array.ts:9](https://github.com/chr33s/pdf/blob/7f3fb4056e54a46f74bde194ec7d24a23a788402/packages/restructure/src/array.ts#L9)
+
+## Extends
+
+- [`Base`](../wiki/Restructure.Class.Base)\<`TResult`\>
+
+## Extended by
+
+- [`LazyArray`](../wiki/Restructure.Class.LazyArray)
+
+## Type Parameters
+
+### T
+
+`T` = `unknown`
+
+### TResult
+
+`TResult` = `T`[]
+
+## Constructors
+
+### Constructor
+
+> **new Array**\<`T`, `TResult`\>(`type`, `length?`, `lengthType?`): `ArrayT`\<`T`, `TResult`\>
+
+Defined in: [array.ts:14](https://github.com/chr33s/pdf/blob/7f3fb4056e54a46f74bde194ec7d24a23a788402/packages/restructure/src/array.ts#L14)
+
+#### Parameters
+
+##### type
+
+`any`
+
+##### length?
+
+[`LengthLike`](../wiki/Restructure.TypeAlias.LengthLike)
+
+##### lengthType?
+
+`LengthType` = `"count"`
+
+#### Returns
+
+`ArrayT`\<`T`, `TResult`\>
+
+#### Overrides
+
+[`Base`](../wiki/Restructure.Class.Base).[`constructor`](../wiki/Restructure.Class.Base#constructor)
+
+## Properties
+
+### length?
+
+> `optional` **length**: [`LengthLike`](../wiki/Restructure.TypeAlias.LengthLike)
+
+Defined in: [array.ts:11](https://github.com/chr33s/pdf/blob/7f3fb4056e54a46f74bde194ec7d24a23a788402/packages/restructure/src/array.ts#L11)
+
+***
+
+### lengthType
+
+> **lengthType**: `LengthType`
+
+Defined in: [array.ts:12](https://github.com/chr33s/pdf/blob/7f3fb4056e54a46f74bde194ec7d24a23a788402/packages/restructure/src/array.ts#L12)
+
+***
+
+### type
+
+> **type**: `any`
+
+Defined in: [array.ts:10](https://github.com/chr33s/pdf/blob/7f3fb4056e54a46f74bde194ec7d24a23a788402/packages/restructure/src/array.ts#L10)
+
+## Methods
+
+### decode()
+
+> **decode**(`stream`, `parent?`): `TResult`
+
+Defined in: [array.ts:21](https://github.com/chr33s/pdf/blob/7f3fb4056e54a46f74bde194ec7d24a23a788402/packages/restructure/src/array.ts#L21)
+
+#### Parameters
+
+##### stream
+
+[`DecodeStream`](../wiki/Restructure.Class.DecodeStream)
+
+##### parent?
+
+`any`
+
+#### Returns
+
+`TResult`
+
+***
+
+### encode()
+
+> **encode**(`stream`, `array`, `parent?`): `void`
+
+Defined in: [array.ts:87](https://github.com/chr33s/pdf/blob/7f3fb4056e54a46f74bde194ec7d24a23a788402/packages/restructure/src/array.ts#L87)
+
+#### Parameters
+
+##### stream
+
+[`EncodeStream`](../wiki/Restructure.Class.EncodeStream)
+
+##### array
+
+`T`[]
+
+##### parent?
+
+`any`
+
+#### Returns
+
+`void`
+
+***
+
+### fromBuffer()
+
+> **fromBuffer**(`buffer`): `TResult`
+
+Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/7f3fb4056e54a46f74bde194ec7d24a23a788402/packages/restructure/src/base.ts#L5)
+
+#### Parameters
+
+##### buffer
+
+`Uint8Array`
+
+#### Returns
+
+`TResult`
+
+#### Inherited from
+
+[`Base`](../wiki/Restructure.Class.Base).[`fromBuffer`](../wiki/Restructure.Class.Base#frombuffer)
+
+***
+
+### size()
+
+> **size**(`array?`, `ctx?`, `includePointers?`): `number`
+
+Defined in: [array.ts:63](https://github.com/chr33s/pdf/blob/7f3fb4056e54a46f74bde194ec7d24a23a788402/packages/restructure/src/array.ts#L63)
+
+#### Parameters
+
+##### array?
+
+`T`[]
+
+##### ctx?
+
+`any`
+
+##### includePointers?
+
+`boolean` = `true`
+
+#### Returns
+
+`number`
+
+***
+
+### toBuffer()
+
+> **toBuffer**(`value`): `Uint8Array`
+
+Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/7f3fb4056e54a46f74bde194ec7d24a23a788402/packages/restructure/src/base.ts#L10)
+
+#### Parameters
+
+##### value
+
+`TResult`
+
+#### Returns
+
+`Uint8Array`
+
+#### Inherited from
+
+[`Base`](../wiki/Restructure.Class.Base).[`toBuffer`](../wiki/Restructure.Class.Base#tobuffer)
