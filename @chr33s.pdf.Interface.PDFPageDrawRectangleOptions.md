@@ -2,7 +2,7 @@
 
 # Interface: PDFPageDrawRectangleOptions
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:105](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L105)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:105](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L105)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:105](https://github.com/ch
 
 > `optional` **blendMode**: [`BlendMode`](../wiki/@chr33s.pdf.TypeAlias.BlendMode)
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:123](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L123)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:123](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L123)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:123](https://github.com/ch
 
 > `optional` **borderColor**: [`Color`](../wiki/@chr33s.pdf.TypeAlias.Color)
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:118](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L118)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:118](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L118)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:118](https://github.com/ch
 
 > `optional` **borderDashArray**: `number`[]
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:120](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L120)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:120](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L120)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:120](https://github.com/ch
 
 > `optional` **borderDashPhase**: `number`
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:121](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L121)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:121](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L121)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:121](https://github.com/ch
 
 > `optional` **borderLineCap**: [`LineCapStyle`](../wiki/@chr33s.pdf.TypeAlias.LineCapStyle)
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:122](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L122)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:122](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L122)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:122](https://github.com/ch
 
 > `optional` **borderOpacity**: `number`
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:119](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L119)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:119](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L119)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:119](https://github.com/ch
 
 > `optional` **borderWidth**: `number`
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:115](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L115)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:115](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L115)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:115](https://github.com/ch
 
 > `optional` **clipSpaces**: [`Space`](../wiki/@chr33s.pdf.TypeAlias.Space)[]
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:9](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L9)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:9](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L9)
 
 #### Inherited from
 
@@ -82,7 +82,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:9](https://github.com/chr3
 
 > `optional` **color**: [`Color`](../wiki/@chr33s.pdf.TypeAlias.Color)
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:116](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L116)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:116](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L116)
 
 ***
 
@@ -90,7 +90,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:116](https://github.com/ch
 
 > `optional` **height**: `number`
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:111](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L111)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:111](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L111)
 
 ***
 
@@ -98,7 +98,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:111](https://github.com/ch
 
 > `optional` **matrix**: [`TransformationMatrix`](../wiki/@chr33s.pdf.TypeAlias.TransformationMatrix)
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:8](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L8)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:8](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L8)
 
 #### Inherited from
 
@@ -110,7 +110,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:8](https://github.com/chr3
 
 > `optional` **opacity**: `number`
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:117](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L117)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:117](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L117)
 
 ***
 
@@ -118,7 +118,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:117](https://github.com/ch
 
 > `optional` **rotate**: [`Rotation`](../wiki/@chr33s.pdf.TypeAlias.Rotation)
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:112](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L112)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:112](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L112)
 
 ***
 
@@ -126,7 +126,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:112](https://github.com/ch
 
 > `optional` **rx**: `number`
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:108](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L108)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:108](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L108)
 
 ***
 
@@ -134,7 +134,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:108](https://github.com/ch
 
 > `optional` **ry**: `number`
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:109](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L109)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:109](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L109)
 
 ***
 
@@ -142,7 +142,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:109](https://github.com/ch
 
 > `optional` **width**: `number`
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:110](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L110)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:110](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L110)
 
 ***
 
@@ -150,7 +150,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:110](https://github.com/ch
 
 > `optional` **x**: `number`
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:106](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L106)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:106](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L106)
 
 ***
 
@@ -158,7 +158,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:106](https://github.com/ch
 
 > `optional` **xSkew**: [`Rotation`](../wiki/@chr33s.pdf.TypeAlias.Rotation)
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:113](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L113)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:113](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L113)
 
 ***
 
@@ -166,7 +166,7 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:113](https://github.com/ch
 
 > `optional` **y**: `number`
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:107](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L107)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:107](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L107)
 
 ***
 
@@ -174,4 +174,4 @@ Defined in: [packages/pdf/src/api/pdf-page-options.ts:107](https://github.com/ch
 
 > `optional` **ySkew**: [`Rotation`](../wiki/@chr33s.pdf.TypeAlias.Rotation)
 
-Defined in: [packages/pdf/src/api/pdf-page-options.ts:114](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-page-options.ts#L114)
+Defined in: [packages/pdf/src/api/pdf-page-options.ts:114](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-page-options.ts#L114)

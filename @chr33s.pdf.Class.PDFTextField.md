@@ -2,7 +2,7 @@
 
 # Class: PDFTextField
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:46](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L46)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:46](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L46)
 
 Represents a text field of a [[PDFForm]].
 
@@ -22,7 +22,7 @@ to be entered (see [[PDFTextField.isMultiline]]).
 
 > `readonly` **acroField**: [`PDFAcroText`](../wiki/@chr33s.pdf.Class.PDFAcroText)
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:62](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L62)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:62](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L62)
 
 The low-level PDFAcroText wrapped by this text field.
 
@@ -36,7 +36,7 @@ The low-level PDFAcroText wrapped by this text field.
 
 > `readonly` **doc**: [`PDFDocument`](../wiki/@chr33s.pdf.Class.PDFDocument)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:84](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L84)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:84](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L84)
 
 The document to which this field belongs.
 
@@ -50,7 +50,7 @@ The document to which this field belongs.
 
 > `readonly` **ref**: [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:81](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L81)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:81](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L81)
 
 The unique reference assigned to this field within the document.
 
@@ -62,9 +62,9 @@ The unique reference assigned to this field within the document.
 
 ### addToPage()
 
-> **addToPage**(`page`, `options?`): `void`
+> **addToPage**(`page`, `options?`): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:703](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L703)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:703](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L703)
 
 Show this text field on the specified page. For example:
 ```js
@@ -106,7 +106,7 @@ The options to be used when adding this text field widget.
 
 #### Returns
 
-`void`
+`Promise`\<`void`\>
 
 ***
 
@@ -114,7 +114,7 @@ The options to be used when adding this text field widget.
 
 > `protected` **createImageAppearanceStream**(`widget`, `image`, `alignment`): [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:417](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L417)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:417](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L417)
 
 Create a FormXObject of the supplied image and add it to context.
 The FormXObject size is calculated based on the widget (including
@@ -156,7 +156,7 @@ The ref for the FormXObject that was added to the context.
 
 > `protected` **createWidget**(`options`): [`PDFWidgetAnnotation`](../wiki/@chr33s.pdf.Class.PDFWidgetAnnotation)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:261](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L261)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:261](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L261)
 
 #### Parameters
 
@@ -222,9 +222,9 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:261](https://github.com/chr3
 
 ### defaultUpdateAppearances()
 
-> **defaultUpdateAppearances**(`font`): `void`
+> **defaultUpdateAppearances**(`font`): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:773](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L773)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:773](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L773)
 
 Update the appearance streams for each of this text field's widgets using
 the default appearance provider for text fields. For example:
@@ -244,7 +244,7 @@ The font to be used for creating the appearance streams.
 
 #### Returns
 
-`void`
+`Promise`\<`void`\>
 
 #### Overrides
 
@@ -256,7 +256,7 @@ The font to be used for creating the appearance streams.
 
 > **disableCombing**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:627](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L627)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:627](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L627)
 
 Turn off combing for this text field. For example:
 ```js
@@ -279,7 +279,7 @@ This method will mark this text field as dirty. See
 
 > **disableExporting**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:235](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L235)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:235](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L235)
 
 Indicate that this field's value should **not** be exported when the form
 is submitted in a PDF reader. For example:
@@ -302,7 +302,7 @@ field.disableExporting()
 
 > **disableFileSelection**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:467](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L467)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:467](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L467)
 
 Indicate that this text field is **not** intended to store a file path.
 For example:
@@ -321,7 +321,7 @@ textField.disableFileSelection()
 
 > **disableMultiline**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:379](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L379)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:379](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L379)
 
 Display each line of text on the same line when this field is displayed
 in a PDF reader. For example:
@@ -342,7 +342,7 @@ This method will mark this text field as dirty. See
 
 > **disablePassword**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:428](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L428)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:428](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L428)
 
 Indicate that this text field is **not** intended for storing a secure
 password. For example:
@@ -361,7 +361,7 @@ textField.disablePassword()
 
 > **disableReadOnly**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:158](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L158)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:158](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L158)
 
 Allow users to interact with this field and change its value in PDF
 readers via mouse and keyboard input. For example:
@@ -384,7 +384,7 @@ field.disableReadOnly()
 
 > **disableRequired**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:196](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L196)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:196](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L196)
 
 Do not require this field to have a value when the form is submitted.
 For example:
@@ -407,7 +407,7 @@ field.disableRequired()
 
 > **disableRichFormatting**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:672](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L672)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:672](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L672)
 
 Indicate that this is a standard text field that does not XFA data (rich
 text). For example:
@@ -426,7 +426,7 @@ textField.disableRichFormatting()
 
 > **disableScrolling**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:546](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L546)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:546](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L546)
 
 Do not allow PDF readers to present a scroll bar to the user when the
 contents of this text field do not fit within its view bounds. For example:
@@ -445,7 +445,7 @@ textField.disableScrolling()
 
 > **disableSpellChecking**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:505](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L505)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:505](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L505)
 
 Do not allow PDF readers to spell check the text entered in this field.
 For example:
@@ -464,7 +464,7 @@ textField.disableSpellChecking()
 
 > **enableCombing**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:600](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L600)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:600](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L600)
 
 Split this field into `n` equal size cells with one character in each
 (where `n` is equal to the max length of the text field). This will cause
@@ -496,7 +496,7 @@ This method will mark this text field as dirty. See
 
 > **enableExporting**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:223](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L223)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:223](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L223)
 
 Indicate that this field's value should be exported when the form is
 submitted in a PDF reader. For example:
@@ -519,7 +519,7 @@ field.enableExporting()
 
 > **enableFileSelection**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:455](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L455)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:455](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L455)
 
 Indicate that this text field is intended to store a file path. The
 contents of the file stored at that path should be submitted as the value
@@ -539,7 +539,7 @@ textField.enableFileSelection()
 
 > **enableMultiline**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:364](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L364)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:364](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L364)
 
 Display each line of text on a new line when this field is displayed in a
 PDF reader. For example:
@@ -560,7 +560,7 @@ This method will mark this text field as dirty. See
 
 > **enablePassword**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:416](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L416)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:416](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L416)
 
 Indicate that this text field is intended for storing a secure password.
 For example:
@@ -588,7 +588,7 @@ and readers can access to determine the _purpose_ of this field.**
 
 > **enableReadOnly**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:146](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L146)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:146](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L146)
 
 Prevent PDF readers from allowing users to interact with this field or
 change its value. The field will not respond to mouse or keyboard input.
@@ -614,7 +614,7 @@ prefilled by software before being displayed to the user.
 
 > **enableRequired**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:184](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L184)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:184](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L184)
 
 Require this field to have a value when the form is submitted.
 For example:
@@ -637,7 +637,7 @@ field.enableRequired()
 
 > **enableRichFormatting**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:660](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L660)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:660](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L660)
 
 Indicate that this field contains XFA data - or rich text. For example:
 ```js
@@ -662,7 +662,7 @@ PDF 2.0:
 
 > **enableScrolling**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:534](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L534)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:534](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L534)
 
 Allow PDF readers to present a scroll bar to the user when the contents
 of this text field do not fit within its view bounds. For example:
@@ -683,7 +683,7 @@ scroll bar should be shown for multiline fields.
 
 > **enableSpellChecking**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:493](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L493)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:493](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L493)
 
 Allow PDF readers to spell check the text entered in this field.
 For example:
@@ -702,7 +702,7 @@ textField.enableSpellChecking()
 
 > **getAlignment**(): [`TextAlignment`](../wiki/@chr33s.pdf.TypeAlias.TextAlignment)
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:177](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L177)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:177](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L177)
 
 Get the alignment for this text field. This value represents the
 justification of the text when it is displayed to the user in PDF readers.
@@ -727,7 +727,7 @@ The alignment of this text field.
 
 > **getMaxLength**(): `number` \| `undefined`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:229](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L229)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:229](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L229)
 
 Get the maximum length of this field. This value represents the maximum
 number of characters that can be typed into this field by the user. If
@@ -753,7 +753,7 @@ The maximum number of characters allowed in this field, or
 
 > **getName**(): `string`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:116](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L116)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:116](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L116)
 
 Get the fully qualified name of this field. For example:
 ```js
@@ -789,7 +789,7 @@ The fully qualified name of this field.
 
 > **getText**(): `string` \| `undefined`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:100](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L100)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:100](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L100)
 
 Get the text that this field contains. This text is visible to users who
 view this field in a PDF reader.
@@ -828,7 +828,7 @@ The text contained in this text field.
 
 > **isCombed**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:569](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L569)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:569](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L569)
 
 Returns `true` if this is a combed text field. This means that the field
 is split into `n` equal size cells with one character in each (where `n`
@@ -859,7 +859,7 @@ Whether or not this field is combed.
 
 > `protected` **isDirty**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:257](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L257)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:257](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L257)
 
 #### Returns
 
@@ -875,7 +875,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:257](https://github.com/chr3
 
 > **isExported**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:211](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L211)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:211](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L211)
 
 Returns `true` if this field's value should be exported when the form is
 submitted. See [[PDFField.enableExporting]] and
@@ -902,7 +902,7 @@ Whether or not this field's value should be exported.
 
 > **isFileSelector**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:442](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L442)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:442](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L442)
 
 Returns `true` if the contents of this text field represent a file path.
 See [[PDFTextField.enableFileSelection]] and
@@ -924,7 +924,7 @@ Whether or not this field should contain file paths.
 
 > **isMultiline**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:350](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L350)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:350](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L350)
 
 Returns `true` if each line of text is shown on a new line when this
 field is displayed in a PDF reader. The alternative is that all lines of
@@ -948,7 +948,7 @@ Whether or not this is a multiline text field.
 
 > **isPassword**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:395](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L395)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:395](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L395)
 
 Returns `true` if this is a password text field. This means that the field
 is intended for storing a secure password. See
@@ -971,7 +971,7 @@ Whether or not this is a password text field.
 
 > **isReadOnly**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:131](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L131)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:131](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L131)
 
 Returns `true` if this field is read only. This means that PDF readers
 will not allow users to interact with the field or change its value. See
@@ -998,7 +998,7 @@ Whether or not this is a read only field.
 
 > **isRequired**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:172](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L172)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:172](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L172)
 
 Returns `true` if this field must have a value when the form is submitted.
 See [[PDFField.enableRequired]] and [[PDFField.disableRequired]].
@@ -1024,7 +1024,7 @@ Whether or not this field is required.
 
 > **isRichFormatted**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:642](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L642)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:642](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L642)
 
 Returns `true` if this text field contains rich text. See
 [[PDFTextField.enableRichFormatting]] and
@@ -1046,7 +1046,7 @@ Whether or not this field contains rich text.
 
 > **isScrollable**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:520](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L520)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:520](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L520)
 
 Returns `true` if PDF readers should allow the user to scroll the text
 field when its contents do not fit within the field's view bounds. See
@@ -1069,7 +1069,7 @@ Whether or not the field is scrollable in PDF readers.
 
 > **isSpellChecked**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:481](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L481)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:481](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L481)
 
 Returns `true` if the text entered in this field should be spell checked
 by PDF readers. See [[PDFTextField.enableSpellChecking]] and
@@ -1091,7 +1091,7 @@ Whether or not this field should be spell checked.
 
 > `protected` **markAsClean**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:253](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L253)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:253](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L253)
 
 #### Returns
 
@@ -1107,7 +1107,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:253](https://github.com/chr3
 
 > `protected` **markAsDirty**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:249](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L249)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:249](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L249)
 
 #### Returns
 
@@ -1123,7 +1123,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:249](https://github.com/chr3
 
 > **needsAppearancesUpdate**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:750](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L750)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:750](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L750)
 
 Returns `true` if this text field has been marked as dirty, or if any of
 this text field's widgets do not have an appearance stream. For example:
@@ -1148,7 +1148,7 @@ Whether or not this text field needs an appearance update.
 
 > **removeMaxLength**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:278](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L278)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:278](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L278)
 
 Remove the maximum length for this text field. This allows any number of
 characters to be typed into this field by the user. For example:
@@ -1169,7 +1169,7 @@ Calling this method is equivalent to passing `undefined` to
 
 > **setAlignment**(`alignment`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:209](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L209)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:209](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L209)
 
 Set the alignment for this text field. This will determine the
 justification of the text when it is displayed to the user in PDF readers.
@@ -1207,7 +1207,7 @@ The alignment for this text field.
 
 > **setFontSize**(`fontSize`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:332](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L332)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:332](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L332)
 
 Set the font size for this field. Larger font sizes will result in larger
 text being displayed when PDF readers render this text field. Font sizes
@@ -1244,7 +1244,7 @@ The font size to be used when rendering text in this field.
 
 > **setImage**(`image`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:293](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L293)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:293](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L293)
 
 Display an image inside the bounds of this text field's widgets. For example:
 ```js
@@ -1272,7 +1272,7 @@ The image that should be displayed.
 
 > **setMaxLength**(`maxLength?`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:252](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L252)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:252](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L252)
 
 Set the maximum length of this field. This limits the number of characters
 that can be typed into this field by the user. This also limits the length
@@ -1309,7 +1309,7 @@ The maximum number of characters allowed in this field, or
 
 > **setText**(`text`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:146](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L146)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:146](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L146)
 
 Set the text for this field. This operation is analogous to a human user
 clicking on the text field in a PDF reader and typing in text via their
@@ -1362,9 +1362,9 @@ The text this field should contain.
 
 ### updateAppearances()
 
-> **updateAppearances**(`font`, `provider?`): `void`
+> **updateAppearances**(`font`, `provider?`): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:794](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L794)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:794](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L794)
 
 Update the appearance streams for each of this text field's widgets using
 the given appearance provider. If no `provider` is passed, the default
@@ -1395,7 +1395,7 @@ Optionally, the appearance provider to be used for
 
 #### Returns
 
-`void`
+`Promise`\<`void`\>
 
 ***
 
@@ -1403,7 +1403,7 @@ Optionally, the appearance provider to be used for
 
 > `protected` **updateOnOffWidgetAppearance**(`widget`, `onValue`, `__namedParameters`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:336](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L336)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:336](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L336)
 
 #### Parameters
 
@@ -1433,7 +1433,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:336](https://github.com/chr3
 
 > `protected` **updateWidgetAppearances**(`widget`, `__namedParameters`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:348](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L348)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:348](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L348)
 
 #### Parameters
 
@@ -1459,7 +1459,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:348](https://github.com/chr3
 
 > `protected` **updateWidgetAppearanceWithFont**(`widget`, `font`, `__namedParameters`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:324](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-field.ts#L324)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:324](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-field.ts#L324)
 
 #### Parameters
 
@@ -1489,7 +1489,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:324](https://github.com/chr3
 
 > `static` **of**(`acroText`, `ref`, `doc`): `PDFTextField`
 
-Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:58](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-text-field.ts#L58)
+Defined in: [packages/pdf/src/api/form/pdf-text-field.ts:58](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-text-field.ts#L58)
 
 > **NOTE:** You probably don't want to call this method directly. Instead,
 > consider using the [[PDFForm.getTextField]] method, which will create an

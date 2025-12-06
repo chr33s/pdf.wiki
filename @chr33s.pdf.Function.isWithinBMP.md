@@ -4,7 +4,7 @@
 
 > **isWithinBMP**(`codePoint`): `boolean`
 
-Defined in: [packages/pdf/src/utils/unicode.ts:238](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/utils/unicode.ts#L238)
+Defined in: [packages/pdf/src/utils/unicode.ts:238](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/utils/unicode.ts#L238)
 
 Returns `true` if the `codePoint` is within the
 Basic Multilingual Plane (BMP). Code points inside the BMP are not encoded

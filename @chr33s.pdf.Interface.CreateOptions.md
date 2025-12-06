@@ -2,7 +2,7 @@
 
 # Interface: CreateOptions
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:38](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-document-options.ts#L38)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:38](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-document-options.ts#L38)
 
 ## Properties
 
@@ -10,4 +10,4 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:38](https://github.com
 
 > `optional` **updateMetadata**: `boolean`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:39](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-document-options.ts#L39)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:39](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-document-options.ts#L39)

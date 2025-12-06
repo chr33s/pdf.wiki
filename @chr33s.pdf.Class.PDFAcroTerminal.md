@@ -2,7 +2,7 @@
 
 # Class: PDFAcroTerminal
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:8](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L8)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:8](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L8)
 
 ## Extends
 
@@ -21,7 +21,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:8](https://gith
 
 > `protected` **new PDFAcroTerminal**(`dict`, `ref`): `PDFAcroTerminal`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:24](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L24)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:24](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L24)
 
 #### Parameters
 
@@ -47,7 +47,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:24](https://github
 
 > `readonly` **dict**: [`PDFDict`](../wiki/@chr33s.pdf.Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:21](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L21)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:21](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L21)
 
 #### Inherited from
 
@@ -59,7 +59,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:21](https://github
 
 > `readonly` **ref**: [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:22](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L22)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:22](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L22)
 
 #### Inherited from
 
@@ -71,7 +71,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:22](https://github
 
 > **addWidget**(`ref`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:29](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L29)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:29](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L29)
 
 #### Parameters
 
@@ -89,7 +89,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:29](https://git
 
 > **ascend**(`visitor`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:162](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L162)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:162](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L162)
 
 #### Parameters
 
@@ -111,7 +111,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:162](https://githu
 
 > **clearFlag**(`flag`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:144](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L144)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:144](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L144)
 
 #### Parameters
 
@@ -133,7 +133,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:144](https://githu
 
 > **DA**(): [`PDFHexString`](../wiki/@chr33s.pdf.Class.PDFHexString) \| [`PDFString`](../wiki/@chr33s.pdf.Class.PDFString) \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:51](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L51)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:51](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L51)
 
 #### Returns
 
@@ -149,7 +149,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:51](https://github
 
 > **Ff**(): [`PDFNumber`](../wiki/@chr33s.pdf.Class.PDFNumber) \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:33](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L33)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:33](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L33)
 
 #### Returns
 
@@ -165,7 +165,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:33](https://github
 
 > **FT**(): [`PDFName`](../wiki/@chr33s.pdf.Class.PDFName)
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:11](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L11)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:11](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L11)
 
 #### Returns
 
@@ -177,7 +177,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:11](https://git
 
 > **getDefaultAppearance**(): `string` \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:99](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L99)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:99](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L99)
 
 #### Returns
 
@@ -193,7 +193,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:99](https://github
 
 > **getFlags**(): `number`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:126](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L126)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:126](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L126)
 
 #### Returns
 
@@ -209,7 +209,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:126](https://githu
 
 > **getFullyQualifiedName**(): `string` \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:80](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L80)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:80](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L80)
 
 #### Returns
 
@@ -225,7 +225,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:80](https://github
 
 > **getInheritableAttribute**(`name`): [`PDFObject`](../wiki/@chr33s.pdf.Class.PDFObject) \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:154](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L154)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:154](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L154)
 
 #### Parameters
 
@@ -247,7 +247,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:154](https://githu
 
 > **getParent**(): [`PDFAcroField`](../wiki/@chr33s.pdf.Class.PDFAcroField) \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:61](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L61)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:61](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L61)
 
 #### Returns
 
@@ -263,7 +263,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:61](https://github
 
 > **getPartialName**(): `string` \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:86](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L86)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:86](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L86)
 
 #### Returns
 
@@ -279,7 +279,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:86](https://github
 
 > **getWidgets**(): [`PDFWidgetAnnotation`](../wiki/@chr33s.pdf.Class.PDFWidgetAnnotation)[]
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:16](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L16)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:16](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L16)
 
 #### Returns
 
@@ -291,7 +291,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:16](https://git
 
 > **hasFlag**(`flag`): `boolean`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:134](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L134)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:134](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L134)
 
 #### Parameters
 
@@ -313,7 +313,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:134](https://githu
 
 > **Kids**(): [`PDFArray`](../wiki/@chr33s.pdf.Class.PDFArray) \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:43](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L43)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:43](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L43)
 
 #### Returns
 
@@ -329,7 +329,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:43](https://github
 
 > **normalizedEntries**(): `object`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:50](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L50)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:50](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L50)
 
 #### Returns
 
@@ -345,7 +345,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:50](https://git
 
 > **removeWidget**(`idx`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:34](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L34)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:34](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L34)
 
 #### Parameters
 
@@ -363,7 +363,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:34](https://git
 
 > **setDefaultAppearance**(`appearance`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:95](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L95)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:95](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L95)
 
 #### Parameters
 
@@ -385,7 +385,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:95](https://github
 
 > **setFlag**(`flag`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:139](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L139)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:139](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L139)
 
 #### Parameters
 
@@ -407,7 +407,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:139](https://githu
 
 > **setFlags**(`flags`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:130](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L130)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:130](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L130)
 
 #### Parameters
 
@@ -429,7 +429,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:130](https://githu
 
 > **setFlagTo**(`flag`, `enable`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:149](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L149)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:149](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L149)
 
 #### Parameters
 
@@ -455,7 +455,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:149](https://githu
 
 > **setFontSize**(`fontSize`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:109](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L109)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:109](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L109)
 
 #### Parameters
 
@@ -477,7 +477,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:109](https://githu
 
 > **setKids**(`kids`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:57](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L57)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:57](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L57)
 
 #### Parameters
 
@@ -499,7 +499,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:57](https://github
 
 > **setParent**(`parent`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:75](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L75)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:75](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L75)
 
 #### Parameters
 
@@ -521,7 +521,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:75](https://github
 
 > **setPartialName**(`partialName`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:90](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L90)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:90](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L90)
 
 #### Parameters
 
@@ -543,7 +543,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:90](https://github
 
 > **T**(): [`PDFHexString`](../wiki/@chr33s.pdf.Class.PDFHexString) \| [`PDFString`](../wiki/@chr33s.pdf.Class.PDFString) \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:29](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L29)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:29](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L29)
 
 #### Returns
 
@@ -559,7 +559,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:29](https://github
 
 > **V**(): [`PDFObject`](../wiki/@chr33s.pdf.Class.PDFObject) \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:38](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-field.ts#L38)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:38](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-field.ts#L38)
 
 #### Returns
 
@@ -575,7 +575,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:38](https://github
 
 > `static` **fromDict**(`dict`, `ref`): `PDFAcroTerminal`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:9](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L9)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:9](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L9)
 
 #### Parameters
 

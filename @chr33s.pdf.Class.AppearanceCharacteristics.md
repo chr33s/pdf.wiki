@@ -2,7 +2,7 @@
 
 # Class: AppearanceCharacteristics
 
-Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:8](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/annotation/appearance-characteristics.ts#L8)
+Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:8](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/annotation/appearance-characteristics.ts#L8)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:8](h
 
 > `protected` **new AppearanceCharacteristics**(`dict`): `AppearanceCharacteristics`
 
-Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:14](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/annotation/appearance-characteristics.ts#L14)
+Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:14](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/annotation/appearance-characteristics.ts#L14)
 
 #### Parameters
 
@@ -28,7 +28,7 @@ Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:14](
 
 > `readonly` **dict**: [`PDFDict`](../wiki/@chr33s.pdf.Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:9](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/annotation/appearance-characteristics.ts#L9)
+Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:9](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/annotation/appearance-characteristics.ts#L9)
 
 ## Methods
 
@@ -36,7 +36,7 @@ Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:9](h
 
 > **AC**(): [`PDFHexString`](../wiki/@chr33s.pdf.Class.PDFHexString) \| [`PDFString`](../wiki/@chr33s.pdf.Class.PDFString) \| `undefined`
 
-Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:48](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/annotation/appearance-characteristics.ts#L48)
+Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:48](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/annotation/appearance-characteristics.ts#L48)
 
 #### Returns
 
@@ -48,7 +48,7 @@ Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:48](
 
 > **BC**(): [`PDFArray`](../wiki/@chr33s.pdf.Class.PDFArray) \| `undefined`
 
-Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:24](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/annotation/appearance-characteristics.ts#L24)
+Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:24](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/annotation/appearance-characteristics.ts#L24)
 
 #### Returns
 
@@ -60,7 +60,7 @@ Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:24](
 
 > **BG**(): [`PDFArray`](../wiki/@chr33s.pdf.Class.PDFArray) \| `undefined`
 
-Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:30](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/annotation/appearance-characteristics.ts#L30)
+Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:30](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/annotation/appearance-characteristics.ts#L30)
 
 #### Returns
 
@@ -72,7 +72,7 @@ Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:30](
 
 > **CA**(): [`PDFHexString`](../wiki/@chr33s.pdf.Class.PDFHexString) \| [`PDFString`](../wiki/@chr33s.pdf.Class.PDFString) \| `undefined`
 
-Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:36](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/annotation/appearance-characteristics.ts#L36)
+Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:36](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/annotation/appearance-characteristics.ts#L36)
 
 #### Returns
 
@@ -84,7 +84,7 @@ Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:36](
 
 > **getBackgroundColor**(): `number`[] \| `undefined`
 
-Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:72](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/annotation/appearance-characteristics.ts#L72)
+Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:72](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/annotation/appearance-characteristics.ts#L72)
 
 #### Returns
 
@@ -96,7 +96,7 @@ Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:72](
 
 > **getBorderColor**(): `number`[] \| `undefined`
 
-Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:58](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/annotation/appearance-characteristics.ts#L58)
+Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:58](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/annotation/appearance-characteristics.ts#L58)
 
 #### Returns
 
@@ -108,7 +108,7 @@ Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:58](
 
 > **getCaptions**(): `object`
 
-Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:86](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/annotation/appearance-characteristics.ts#L86)
+Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:86](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/annotation/appearance-characteristics.ts#L86)
 
 #### Returns
 
@@ -132,7 +132,7 @@ Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:86](
 
 > **getRotation**(): `number` \| `undefined`
 
-Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:54](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/annotation/appearance-characteristics.ts#L54)
+Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:54](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/annotation/appearance-characteristics.ts#L54)
 
 #### Returns
 
@@ -144,7 +144,7 @@ Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:54](
 
 > **R**(): [`PDFNumber`](../wiki/@chr33s.pdf.Class.PDFNumber) \| `undefined`
 
-Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:18](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/annotation/appearance-characteristics.ts#L18)
+Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:18](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/annotation/appearance-characteristics.ts#L18)
 
 #### Returns
 
@@ -156,7 +156,7 @@ Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:18](
 
 > **RC**(): [`PDFHexString`](../wiki/@chr33s.pdf.Class.PDFHexString) \| [`PDFString`](../wiki/@chr33s.pdf.Class.PDFString) \| `undefined`
 
-Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:42](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/annotation/appearance-characteristics.ts#L42)
+Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:42](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/annotation/appearance-characteristics.ts#L42)
 
 #### Returns
 
@@ -168,7 +168,7 @@ Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:42](
 
 > **setBackgroundColor**(`color`): `void`
 
-Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:108](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/annotation/appearance-characteristics.ts#L108)
+Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:108](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/annotation/appearance-characteristics.ts#L108)
 
 #### Parameters
 
@@ -186,7 +186,7 @@ Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:108]
 
 > **setBorderColor**(`color`): `void`
 
-Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:103](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/annotation/appearance-characteristics.ts#L103)
+Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:103](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/annotation/appearance-characteristics.ts#L103)
 
 #### Parameters
 
@@ -204,7 +204,7 @@ Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:103]
 
 > **setCaptions**(`captions`): `void`
 
-Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:113](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/annotation/appearance-characteristics.ts#L113)
+Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:113](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/annotation/appearance-characteristics.ts#L113)
 
 #### Parameters
 
@@ -232,7 +232,7 @@ Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:113]
 
 > **setRotation**(`rotation`): `void`
 
-Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:98](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/annotation/appearance-characteristics.ts#L98)
+Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:98](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/annotation/appearance-characteristics.ts#L98)
 
 #### Parameters
 
@@ -250,7 +250,7 @@ Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:98](
 
 > `static` **fromDict**(`dict`): `AppearanceCharacteristics`
 
-Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:11](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/annotation/appearance-characteristics.ts#L11)
+Defined in: [packages/pdf/src/core/annotation/appearance-characteristics.ts:11](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/annotation/appearance-characteristics.ts#L11)
 
 #### Parameters
 

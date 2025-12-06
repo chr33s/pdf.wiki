@@ -2,7 +2,7 @@
 
 # Interface: AttachmentOptions
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:15](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/pdf-document-options.ts#L15)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:15](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-document-options.ts#L15)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:15](https://github.com
 
 > `optional` **afRelationship**: [`AFRelationship`](../wiki/@chr33s.pdf.TypeAlias.AFRelationship)
 
-Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:31](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/embedders/file-embedder.ts#L31)
+Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:31](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/file-embedder.ts#L31)
 
 #### Inherited from
 
@@ -26,7 +26,7 @@ Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:31](https://github
 
 > `optional` **creationDate**: `Date`
 
-Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:29](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/embedders/file-embedder.ts#L29)
+Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:29](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/file-embedder.ts#L29)
 
 #### Inherited from
 
@@ -38,7 +38,7 @@ Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:29](https://github
 
 > `optional` **description**: `string`
 
-Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:28](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/embedders/file-embedder.ts#L28)
+Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:28](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/file-embedder.ts#L28)
 
 #### Inherited from
 
@@ -50,7 +50,7 @@ Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:28](https://github
 
 > `optional` **mimeType**: `string`
 
-Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:27](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/embedders/file-embedder.ts#L27)
+Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:27](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/file-embedder.ts#L27)
 
 #### Inherited from
 
@@ -62,7 +62,7 @@ Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:27](https://github
 
 > `optional` **modificationDate**: `Date`
 
-Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:30](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/embedders/file-embedder.ts#L30)
+Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:30](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/file-embedder.ts#L30)
 
 #### Inherited from
 

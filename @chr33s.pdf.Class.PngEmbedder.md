@@ -2,7 +2,7 @@
 
 # Class: PngEmbedder
 
-Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:10](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/embedders/png-embedder.ts#L10)
+Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:10](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/png-embedder.ts#L10)
 
 A note of thanks to the developers of https://github.com/foliojs/pdfkit, as
 this class borrows from:
@@ -14,7 +14,7 @@ this class borrows from:
 
 > `readonly` **bitsPerComponent**: `number`
 
-Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:16](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/embedders/png-embedder.ts#L16)
+Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:16](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/png-embedder.ts#L16)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:16](https://github.
 
 > `readonly` **colorSpace**: `"DeviceRGB"`
 
-Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:19](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/embedders/png-embedder.ts#L19)
+Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:19](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/png-embedder.ts#L19)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:19](https://github.
 
 > `readonly` **height**: `number`
 
-Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:17](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/embedders/png-embedder.ts#L17)
+Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:17](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/png-embedder.ts#L17)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:17](https://github.
 
 > `readonly` **width**: `number`
 
-Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:18](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/embedders/png-embedder.ts#L18)
+Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:18](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/png-embedder.ts#L18)
 
 ## Methods
 
@@ -46,7 +46,7 @@ Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:18](https://github.
 
 > **embedIntoContext**(`context`, `ref?`): `Promise`\<[`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)\>
 
-Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:31](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/embedders/png-embedder.ts#L31)
+Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:31](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/png-embedder.ts#L31)
 
 #### Parameters
 
@@ -68,7 +68,7 @@ Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:31](https://github.
 
 > `static` **for**(`imageData`): `Promise`\<`PngEmbedder`\>
 
-Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:11](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/embedders/png-embedder.ts#L11)
+Defined in: [packages/pdf/src/core/embedders/png-embedder.ts:11](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/png-embedder.ts#L11)
 
 #### Parameters
 

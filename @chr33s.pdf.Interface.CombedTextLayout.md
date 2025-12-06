@@ -2,7 +2,7 @@
 
 # Interface: CombedTextLayout
 
-Defined in: [packages/pdf/src/api/text/layout.ts:220](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/text/layout.ts#L220)
+Defined in: [packages/pdf/src/api/text/layout.ts:230](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/text/layout.ts#L230)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/api/text/layout.ts:220](https://github.com/chr33s/
 
 > **bounds**: [`LayoutBounds`](../wiki/@chr33s.pdf.Interface.LayoutBounds)
 
-Defined in: [packages/pdf/src/api/text/layout.ts:221](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/text/layout.ts#L221)
+Defined in: [packages/pdf/src/api/text/layout.ts:231](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/text/layout.ts#L231)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [packages/pdf/src/api/text/layout.ts:221](https://github.com/chr33s/
 
 > **cells**: [`TextPosition`](../wiki/@chr33s.pdf.Interface.TextPosition)[]
 
-Defined in: [packages/pdf/src/api/text/layout.ts:222](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/text/layout.ts#L222)
+Defined in: [packages/pdf/src/api/text/layout.ts:232](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/text/layout.ts#L232)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [packages/pdf/src/api/text/layout.ts:222](https://github.com/chr33s/
 
 > **fontSize**: `number`
 
-Defined in: [packages/pdf/src/api/text/layout.ts:223](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/text/layout.ts#L223)
+Defined in: [packages/pdf/src/api/text/layout.ts:233](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/text/layout.ts#L233)

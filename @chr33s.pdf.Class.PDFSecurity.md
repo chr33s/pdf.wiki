@@ -2,7 +2,7 @@
 
 # Class: PDFSecurity
 
-Defined in: [packages/pdf/src/core/security/pdf-security.ts:93](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/security/pdf-security.ts#L93)
+Defined in: [packages/pdf/src/core/security/pdf-security.ts:91](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/security/pdf-security.ts#L91)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/core/security/pdf-security.ts:93](https://github.c
 
 > **new PDFSecurity**(`context`, `options`): `PDFSecurity`
 
-Defined in: [packages/pdf/src/core/security/pdf-security.ts:106](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/security/pdf-security.ts#L106)
+Defined in: [packages/pdf/src/core/security/pdf-security.ts:104](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/security/pdf-security.ts#L104)
 
 #### Parameters
 
@@ -32,7 +32,7 @@ Defined in: [packages/pdf/src/core/security/pdf-security.ts:106](https://github.
 
 > **context**: [`PDFContext`](../wiki/@chr33s.pdf.Class.PDFContext)
 
-Defined in: [packages/pdf/src/core/security/pdf-security.ts:94](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/security/pdf-security.ts#L94)
+Defined in: [packages/pdf/src/core/security/pdf-security.ts:92](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/security/pdf-security.ts#L92)
 
 ## Methods
 
@@ -40,7 +40,7 @@ Defined in: [packages/pdf/src/core/security/pdf-security.ts:94](https://github.c
 
 > **encrypt**(): `PDFSecurity`
 
-Defined in: [packages/pdf/src/core/security/pdf-security.ts:354](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/security/pdf-security.ts#L354)
+Defined in: [packages/pdf/src/core/security/pdf-security.ts:347](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/security/pdf-security.ts#L347)
 
 #### Returns
 
@@ -52,7 +52,7 @@ Defined in: [packages/pdf/src/core/security/pdf-security.ts:354](https://github.
 
 > **getEncryptFn**(`obj`, `gen`): (`buffer`) => `Uint8Array`\<`ArrayBufferLike`\>
 
-Defined in: [packages/pdf/src/core/security/pdf-security.ts:296](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/security/pdf-security.ts#L296)
+Defined in: [packages/pdf/src/core/security/pdf-security.ts:294](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/security/pdf-security.ts#L294)
 
 #### Parameters
 
@@ -84,7 +84,7 @@ Defined in: [packages/pdf/src/core/security/pdf-security.ts:296](https://github.
 
 > `static` **create**(`context`, `options`): `PDFSecurity`
 
-Defined in: [packages/pdf/src/core/security/pdf-security.ts:102](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/security/pdf-security.ts#L102)
+Defined in: [packages/pdf/src/core/security/pdf-security.ts:100](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/security/pdf-security.ts#L100)
 
 #### Parameters
 

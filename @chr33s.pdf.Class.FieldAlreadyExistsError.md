@@ -2,7 +2,7 @@
 
 # Class: FieldAlreadyExistsError
 
-Defined in: [packages/pdf/src/api/errors.ts:61](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/errors.ts#L61)
+Defined in: [packages/pdf/src/api/errors.ts:58](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/errors.ts#L58)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/api/errors.ts:61](https://github.com/chr33s/pdf/bl
 
 > **new FieldAlreadyExistsError**(`name`): `FieldAlreadyExistsError`
 
-Defined in: [packages/pdf/src/api/errors.ts:62](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/errors.ts#L62)
+Defined in: [packages/pdf/src/api/errors.ts:59](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/errors.ts#L59)
 
 #### Parameters
 

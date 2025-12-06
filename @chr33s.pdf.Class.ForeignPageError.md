@@ -2,7 +2,7 @@
 
 # Class: ForeignPageError
 
-Defined in: [packages/pdf/src/api/errors.ts:20](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/errors.ts#L20)
+Defined in: [packages/pdf/src/api/errors.ts:17](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/errors.ts#L17)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/api/errors.ts:20](https://github.com/chr33s/pdf/bl
 
 > **new ForeignPageError**(): `ForeignPageError`
 
-Defined in: [packages/pdf/src/api/errors.ts:21](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/errors.ts#L21)
+Defined in: [packages/pdf/src/api/errors.ts:18](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/errors.ts#L18)
 
 #### Returns
 

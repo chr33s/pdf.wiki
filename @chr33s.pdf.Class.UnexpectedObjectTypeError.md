@@ -2,7 +2,7 @@
 
 # Class: UnexpectedObjectTypeError
 
-Defined in: [packages/pdf/src/core/errors.ts:18](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/errors.ts#L18)
+Defined in: [packages/pdf/src/core/errors.ts:18](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/errors.ts#L18)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/errors.ts:18](https://github.com/chr33s/pdf/b
 
 > **new UnexpectedObjectTypeError**(`expected`, `actual`): `UnexpectedObjectTypeError`
 
-Defined in: [packages/pdf/src/core/errors.ts:19](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/errors.ts#L19)
+Defined in: [packages/pdf/src/core/errors.ts:19](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/errors.ts#L19)
 
 #### Parameters
 

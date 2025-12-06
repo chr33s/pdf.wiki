@@ -2,7 +2,7 @@
 
 # Class: PDFForm
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:56](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L56)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:56](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L56)
 
 Represents the interactive form of a [[PDFDocument]].
 
@@ -20,7 +20,7 @@ The fields of an interactive form are represented by [[PDFField]] instances.
 
 > `readonly` **acroForm**: [`PDFAcroForm`](../wiki/@chr33s.pdf.Class.PDFAcroForm)
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:70](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L70)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:70](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L70)
 
 The low-level PDFAcroForm wrapped by this form.
 
@@ -30,7 +30,7 @@ The low-level PDFAcroForm wrapped by this form.
 
 > `readonly` **doc**: [`PDFDocument`](../wiki/@chr33s.pdf.Class.PDFDocument)
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:73](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L73)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:73](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L73)
 
 The document to which this form belongs.
 
@@ -40,7 +40,7 @@ The document to which this form belongs.
 
 > **createButton**(`name`): [`PDFButton`](../wiki/@chr33s.pdf.Class.PDFButton)
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:341](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L341)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:341](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L341)
 
 Create a new button field in this [[PDFForm]] with the given name.
 For example:
@@ -75,7 +75,7 @@ The new button field.
 
 > **createCheckBox**(`name`): [`PDFCheckBox`](../wiki/@chr33s.pdf.Class.PDFCheckBox)
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:371](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L371)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:371](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L371)
 
 Create a new check box field in this [[PDFForm]] with the given name.
 For example:
@@ -110,7 +110,7 @@ The new check box field.
 
 > **createDropdown**(`name`): [`PDFDropdown`](../wiki/@chr33s.pdf.Class.PDFDropdown)
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:401](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L401)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:401](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L401)
 
 Create a new dropdown field in this [[PDFForm]] with the given name.
 For example:
@@ -145,7 +145,7 @@ The new dropdown field.
 
 > **createOptionList**(`name`): [`PDFOptionList`](../wiki/@chr33s.pdf.Class.PDFOptionList)
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:431](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L431)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:431](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L431)
 
 Create a new option list field in this [[PDFForm]] with the given name.
 For example:
@@ -180,7 +180,7 @@ The new option list field.
 
 > **createRadioGroup**(`name`): [`PDFRadioGroup`](../wiki/@chr33s.pdf.Class.PDFRadioGroup)
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:462](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L462)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:462](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L462)
 
 Create a new radio group field in this [[PDFForm]] with the given name.
 For example:
@@ -216,7 +216,7 @@ The new radio group field.
 
 > **createTextField**(`name`): [`PDFTextField`](../wiki/@chr33s.pdf.Class.PDFTextField)
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:492](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L492)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:492](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L492)
 
 Create a new text field in this [[PDFForm]] with the given name.
 For example:
@@ -251,7 +251,7 @@ The new radio group field.
 
 > **deleteXFA**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:118](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L118)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:118](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L118)
 
 Disconnect the XFA data from this [[PDFForm]] (if any exists). This will
 force readers to fallback to standard fields if the [[PDFDocument]]
@@ -273,7 +273,7 @@ form.deleteXFA()
 
 > **fieldIsDirty**(`fieldRef`): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:692](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L692)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:692](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L692)
 
 Returns `true` is the specified field has been marked as dirty.
 ```js
@@ -300,9 +300,9 @@ Whether or not the specified field is dirty.
 
 ### flatten()
 
-> **flatten**(`options`): `void`
+> **flatten**(`options`): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:527](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L527)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:527](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L527)
 
 Flatten all fields in this [[PDFForm]].
 
@@ -332,7 +332,7 @@ form.flatten();
 
 #### Returns
 
-`void`
+`Promise`\<`void`\>
 
 ***
 
@@ -340,7 +340,7 @@ form.flatten();
 
 > **getButton**(`name`): [`PDFButton`](../wiki/@chr33s.pdf.Class.PDFButton)
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:196](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L196)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:196](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L196)
 
 Get the button field in this [[PDFForm]] with the given name. For example:
 ```js
@@ -370,7 +370,7 @@ The button with the specified name.
 
 > **getCheckBox**(`name`): [`PDFCheckBox`](../wiki/@chr33s.pdf.Class.PDFCheckBox)
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:216](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L216)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:216](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L216)
 
 Get the check box field in this [[PDFForm]] with the given name.
 For example:
@@ -400,13 +400,13 @@ The check box with the specified name.
 
 ### getDefaultFont()
 
-> **getDefaultFont**(): [`PDFFont`](../wiki/@chr33s.pdf.Class.PDFFont)
+> **getDefaultFont**(): `Promise`\<[`PDFFont`](../wiki/@chr33s.pdf.Class.PDFFont)\>
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:697](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L697)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:697](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L697)
 
 #### Returns
 
-[`PDFFont`](../wiki/@chr33s.pdf.Class.PDFFont)
+`Promise`\<[`PDFFont`](../wiki/@chr33s.pdf.Class.PDFFont)\>
 
 ***
 
@@ -414,7 +414,7 @@ Defined in: [packages/pdf/src/api/form/pdf-form.ts:697](https://github.com/chr33
 
 > **getDropdown**(`name`): [`PDFDropdown`](../wiki/@chr33s.pdf.Class.PDFDropdown)
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:237](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L237)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:237](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L237)
 
 Get the dropdown field in this [[PDFForm]] with the given name.
 For example:
@@ -447,7 +447,7 @@ The dropdown with the specified name.
 
 > **getField**(`name`): [`PDFField`](../wiki/@chr33s.pdf.Class.PDFField)
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:178](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L178)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:178](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L178)
 
 Get the field in this [[PDFForm]] with the given name. For example:
 ```js
@@ -476,7 +476,7 @@ The field with the specified name.
 
 > **getFieldMaybe**(`name`): [`PDFField`](../wiki/@chr33s.pdf.Class.PDFField) \| `undefined`
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:158](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L158)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:158](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L158)
 
 Get the field in this [[PDFForm]] with the given name. For example:
 ```js
@@ -505,7 +505,7 @@ The field with the specified name, if one exists.
 
 > **getFields**(): [`PDFField`](../wiki/@chr33s.pdf.Class.PDFField)[]
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:135](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L135)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:135](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L135)
 
 Get all fields contained in this [[PDFForm]]. For example:
 ```js
@@ -530,7 +530,7 @@ An array of all fields in this form.
 
 > **getOptionList**(`name`): [`PDFOptionList`](../wiki/@chr33s.pdf.Class.PDFOptionList)
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:258](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L258)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:258](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L258)
 
 Get the option list field in this [[PDFForm]] with the given name.
 For example:
@@ -563,7 +563,7 @@ The option list with the specified name.
 
 > **getRadioGroup**(`name`): [`PDFRadioGroup`](../wiki/@chr33s.pdf.Class.PDFRadioGroup)
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:279](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L279)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:279](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L279)
 
 Get the radio group field in this [[PDFForm]] with the given name.
 For example:
@@ -596,7 +596,7 @@ The radio group with the specified name.
 
 > **getSignature**(`name`): [`PDFSignature`](../wiki/@chr33s.pdf.Class.PDFSignature)
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:298](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L298)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:298](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L298)
 
 Get the signature field in this [[PDFForm]] with the given name.
 For example:
@@ -627,7 +627,7 @@ The signature with the specified name.
 
 > **getTextField**(`name`): [`PDFTextField`](../wiki/@chr33s.pdf.Class.PDFTextField)
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:318](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L318)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:318](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L318)
 
 Get the text field in this [[PDFForm]] with the given name.
 For example:
@@ -659,7 +659,7 @@ The text field with the specified name.
 
 > **hasXFA**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:103](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L103)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:103](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L103)
 
 Returns `true` if this [[PDFForm]] has XFA data. Most PDFs with form
 fields do not use XFA as it is not widely supported by PDF readers.
@@ -685,7 +685,7 @@ Whether or not this form has XFA data.
 
 > **markFieldAsClean**(`fieldRef`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:677](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L677)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:677](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L677)
 
 Mark a field as dirty. This will cause its appearance streams to not be
 updated by [[PDFForm.updateFieldAppearances]].
@@ -713,7 +713,7 @@ The reference to the field that should be marked.
 
 > **markFieldAsDirty**(`fieldRef`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:662](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L662)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:662](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L662)
 
 Mark a field as dirty. This will cause its appearance streams to be
 updated by [[PDFForm.updateFieldAppearances]].
@@ -741,7 +741,7 @@ The reference to the field that should be marked.
 
 > **removeField**(`field`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:575](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L575)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:575](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L575)
 
 Remove a field from this [[PDFForm]].
 
@@ -766,9 +766,9 @@ form.removeField(ageField);
 
 ### updateFieldAppearances()
 
-> **updateFieldAppearances**(`font?`): `void`
+> **updateFieldAppearances**(`font?`): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:637](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L637)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:637](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L637)
 
 Update the appearance streams for all widgets of all fields in this
 [[PDFForm]]. Appearance streams will only be created for a widget if it
@@ -806,7 +806,7 @@ Optionally, the font to use when creating new appearances.
 
 #### Returns
 
-`void`
+`Promise`\<`void`\>
 
 ***
 
@@ -814,7 +814,7 @@ Optionally, the font to use when creating new appearances.
 
 > `static` **of**(`acroForm`, `doc`): `PDFForm`
 
-Defined in: [packages/pdf/src/api/form/pdf-form.ts:67](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/form/pdf-form.ts#L67)
+Defined in: [packages/pdf/src/api/form/pdf-form.ts:67](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/form/pdf-form.ts#L67)
 
 > **NOTE:** You probably don't want to call this method directly. Instead,
 > consider using the [[PDFDocument.getForm]] method, which will create an

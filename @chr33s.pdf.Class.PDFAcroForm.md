@@ -2,7 +2,7 @@
 
 # Class: PDFAcroForm
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:10](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-form.ts#L10)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:10](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-form.ts#L10)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:10](https://github.
 
 > `readonly` **dict**: [`PDFDict`](../wiki/@chr33s.pdf.Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:11](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-form.ts#L11)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:11](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-form.ts#L11)
 
 ## Methods
 
@@ -18,7 +18,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:11](https://github.
 
 > **addField**(`field`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:60](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-form.ts#L60)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:60](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-form.ts#L60)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:60](https://github.
 
 > **Fields**(): [`PDFArray`](../wiki/@chr33s.pdf.Class.PDFArray) \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:24](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-form.ts#L24)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:24](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-form.ts#L24)
 
 #### Returns
 
@@ -48,7 +48,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:24](https://github.
 
 > **getAllFields**(): \[[`PDFAcroField`](../wiki/@chr33s.pdf.Class.PDFAcroField), [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)\][]
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:40](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-form.ts#L40)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:40](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-form.ts#L40)
 
 #### Returns
 
@@ -60,7 +60,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:40](https://github.
 
 > **getFields**(): \[[`PDFAcroField`](../wiki/@chr33s.pdf.Class.PDFAcroField), [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)\][]
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:30](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-form.ts#L30)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:30](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-form.ts#L30)
 
 #### Returns
 
@@ -72,7 +72,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:30](https://github.
 
 > **normalizedEntries**(): `object`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:81](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-form.ts#L81)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:81](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-form.ts#L81)
 
 #### Returns
 
@@ -88,7 +88,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:81](https://github.
 
 > **removeField**(`field`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:65](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-form.ts#L65)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:65](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-form.ts#L65)
 
 #### Parameters
 
@@ -106,7 +106,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:65](https://github.
 
 > `static` **create**(`context`): `PDFAcroForm`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:15](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-form.ts#L15)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:15](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-form.ts#L15)
 
 #### Parameters
 
@@ -124,7 +124,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:15](https://github.
 
 > `static` **fromDict**(`dict`): `PDFAcroForm`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:13](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/acroform/pdf-acro-form.ts#L13)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-form.ts:13](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/acroform/pdf-acro-form.ts#L13)
 
 #### Parameters
 

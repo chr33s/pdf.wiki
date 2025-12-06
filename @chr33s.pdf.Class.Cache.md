@@ -2,7 +2,7 @@
 
 # Class: Cache\<T\>
 
-Defined in: [packages/pdf/src/utils/cache.ts:1](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/utils/cache.ts#L1)
+Defined in: [packages/pdf/src/utils/cache.ts:1](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/utils/cache.ts#L1)
 
 ## Type Parameters
 
@@ -16,7 +16,7 @@ Defined in: [packages/pdf/src/utils/cache.ts:1](https://github.com/chr33s/pdf/bl
 
 > **access**(): `T`
 
-Defined in: [packages/pdf/src/utils/cache.ts:16](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/utils/cache.ts#L16)
+Defined in: [packages/pdf/src/utils/cache.ts:18](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/utils/cache.ts#L18)
 
 #### Returns
 
@@ -24,11 +24,23 @@ Defined in: [packages/pdf/src/utils/cache.ts:16](https://github.com/chr33s/pdf/b
 
 ***
 
+### accessAsync()
+
+> **accessAsync**(): `Promise`\<`T`\>
+
+Defined in: [packages/pdf/src/utils/cache.ts:31](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/utils/cache.ts#L31)
+
+#### Returns
+
+`Promise`\<`T`\>
+
+***
+
 ### getValue()
 
 > **getValue**(): `T` \| `undefined`
 
-Defined in: [packages/pdf/src/utils/cache.ts:12](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/utils/cache.ts#L12)
+Defined in: [packages/pdf/src/utils/cache.ts:14](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/utils/cache.ts#L14)
 
 #### Returns
 
@@ -40,7 +52,7 @@ Defined in: [packages/pdf/src/utils/cache.ts:12](https://github.com/chr33s/pdf/b
 
 > **invalidate**(): `void`
 
-Defined in: [packages/pdf/src/utils/cache.ts:21](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/utils/cache.ts#L21)
+Defined in: [packages/pdf/src/utils/cache.ts:46](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/utils/cache.ts#L46)
 
 #### Returns
 
@@ -52,7 +64,7 @@ Defined in: [packages/pdf/src/utils/cache.ts:21](https://github.com/chr33s/pdf/b
 
 > `readonly` `static` **populatedBy**\<`T`\>(`populate`): `Cache`\<`T`\>
 
-Defined in: [packages/pdf/src/utils/cache.ts:2](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/utils/cache.ts#L2)
+Defined in: [packages/pdf/src/utils/cache.ts:2](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/utils/cache.ts#L2)
 
 #### Type Parameters
 
@@ -64,7 +76,7 @@ Defined in: [packages/pdf/src/utils/cache.ts:2](https://github.com/chr33s/pdf/bl
 
 ##### populate
 
-() => `T`
+() => `T` \| `Promise`\<`T`\>
 
 #### Returns
 

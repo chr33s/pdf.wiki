@@ -2,7 +2,7 @@
 
 # Class: InvalidFieldNamePartError
 
-Defined in: [packages/pdf/src/api/errors.ts:68](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/errors.ts#L68)
+Defined in: [packages/pdf/src/api/errors.ts:65](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/errors.ts#L65)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/api/errors.ts:68](https://github.com/chr33s/pdf/bl
 
 > **new InvalidFieldNamePartError**(`namePart`): `InvalidFieldNamePartError`
 
-Defined in: [packages/pdf/src/api/errors.ts:69](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/errors.ts#L69)
+Defined in: [packages/pdf/src/api/errors.ts:66](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/errors.ts#L66)
 
 #### Parameters
 

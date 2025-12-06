@@ -2,7 +2,7 @@
 
 # Class: UnexpectedFieldTypeError
 
-Defined in: [packages/pdf/src/api/errors.ts:43](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/errors.ts#L43)
+Defined in: [packages/pdf/src/api/errors.ts:40](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/errors.ts#L40)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/api/errors.ts:43](https://github.com/chr33s/pdf/bl
 
 > **new UnexpectedFieldTypeError**(`name`, `expected`, `actual`): `UnexpectedFieldTypeError`
 
-Defined in: [packages/pdf/src/api/errors.ts:44](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/api/errors.ts#L44)
+Defined in: [packages/pdf/src/api/errors.ts:41](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/errors.ts#L41)
 
 #### Parameters
 

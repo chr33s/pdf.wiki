@@ -2,7 +2,7 @@
 
 # Class: PDFRawStream
 
-Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:7](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-raw-stream.ts#L7)
+Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:7](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-raw-stream.ts#L7)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:7](https://github.c
 
 > **contents**: `Uint8Array`
 
-Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:11](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-raw-stream.ts#L11)
+Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:11](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-raw-stream.ts#L11)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:11](https://github.
 
 > `readonly` **dict**: [`PDFDict`](../wiki/@chr33s.pdf.Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:10](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-stream.ts#L10)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:10](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-stream.ts#L10)
 
 #### Inherited from
 
@@ -34,7 +34,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:10](https://github.com/
 
 > `readonly` `optional` **transform**: `CipherTransform`
 
-Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:12](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-raw-stream.ts#L12)
+Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:12](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-raw-stream.ts#L12)
 
 ## Methods
 
@@ -42,7 +42,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:12](https://github.
 
 > **asUint8Array**(): `Uint8Array`
 
-Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:20](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-raw-stream.ts#L20)
+Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:20](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-raw-stream.ts#L20)
 
 #### Returns
 
@@ -54,7 +54,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:20](https://github.
 
 > **clone**(`context?`): `PDFRawStream`
 
-Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:24](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-raw-stream.ts#L24)
+Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:24](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-raw-stream.ts#L24)
 
 #### Parameters
 
@@ -76,7 +76,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:24](https://github.
 
 > **copyBytesInto**(`buffer`, `offset`): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:56](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-stream.ts#L56)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:56](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-stream.ts#L56)
 
 #### Parameters
 
@@ -102,7 +102,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:56](https://github.com/
 
 > **getContents**(): `Uint8Array`
 
-Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:32](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-raw-stream.ts#L32)
+Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:32](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-raw-stream.ts#L32)
 
 #### Returns
 
@@ -118,7 +118,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:32](https://github.
 
 > **getContentsSize**(): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:36](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-raw-stream.ts#L36)
+Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:36](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-raw-stream.ts#L36)
 
 #### Returns
 
@@ -134,7 +134,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:36](https://github.
 
 > **getContentsString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:28](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-raw-stream.ts#L28)
+Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:28](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-raw-stream.ts#L28)
 
 #### Returns
 
@@ -150,7 +150,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:28](https://github.
 
 > **sizeInBytes**(): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:42](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-stream.ts#L42)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:42](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-stream.ts#L42)
 
 #### Returns
 
@@ -166,7 +166,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:42](https://github.com/
 
 > **toString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:47](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-stream.ts#L47)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:47](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-stream.ts#L47)
 
 #### Returns
 
@@ -182,7 +182,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:47](https://github.com/
 
 > **updateContents**(`contents`): `void`
 
-Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:40](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-raw-stream.ts#L40)
+Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:40](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-raw-stream.ts#L40)
 
 #### Parameters
 
@@ -204,7 +204,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:40](https://github.
 
 > **updateDict**(): `void`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:37](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-stream.ts#L37)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:37](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-stream.ts#L37)
 
 #### Returns
 
@@ -220,7 +220,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:37](https://github.com/
 
 > `static` **of**(`dict`, `contents`, `transform?`): `PDFRawStream`
 
-Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:8](https://github.com/chr33s/pdf/blob/da9025ae37699a66d0b14b90a4e85a0a14cd4820/packages/pdf/src/core/objects/pdf-raw-stream.ts#L8)
+Defined in: [packages/pdf/src/core/objects/pdf-raw-stream.ts:8](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-raw-stream.ts#L8)
 
 #### Parameters
 
