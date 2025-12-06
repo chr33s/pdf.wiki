@@ -2,7 +2,7 @@
 
 # Class: PDFPageEmbedder
 
-Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:64](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L64)
+Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:64](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L64)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:64](https://gi
 
 > `readonly` **boundingBox**: [`PageBoundingBox`](../wiki/@chr33s.pdf.Interface.PageBoundingBox)
 
-Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:75](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L75)
+Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:75](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L75)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:75](https://gi
 
 > `readonly` **height**: `number`
 
-Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:74](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L74)
+Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:74](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L74)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:74](https://gi
 
 > `readonly` **transformationMatrix**: [`TransformationMatrix`](../wiki/@chr33s.pdf.TypeAlias.TransformationMatrix)
 
-Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:76](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L76)
+Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:76](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L76)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:76](https://gi
 
 > `readonly` **width**: `number`
 
-Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:73](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L73)
+Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:73](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L73)
 
 ## Methods
 
@@ -42,7 +42,7 @@ Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:73](https://gi
 
 > **embedIntoContext**(`context`, `ref?`): `Promise`\<[`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)\>
 
-Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:95](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L95)
+Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:95](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L95)
 
 #### Parameters
 
@@ -64,7 +64,7 @@ Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:95](https://gi
 
 > `static` **for**(`page`, `boundingBox?`, `transformationMatrix?`): `Promise`\<`PDFPageEmbedder`\>
 
-Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:65](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L65)
+Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:65](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L65)
 
 #### Parameters
 

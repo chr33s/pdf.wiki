@@ -4,7 +4,7 @@
 
 > **Size** = `object`
 
-Defined in: [packages/pdf/src/types/index.ts:11](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/types/index.ts#L11)
+Defined in: [packages/pdf/src/types/index.ts:11](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/types/index.ts#L11)
 
 ## Properties
 
@@ -12,7 +12,7 @@ Defined in: [packages/pdf/src/types/index.ts:11](https://github.com/chr33s/pdf/b
 
 > **height**: `number`
 
-Defined in: [packages/pdf/src/types/index.ts:13](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/types/index.ts#L13)
+Defined in: [packages/pdf/src/types/index.ts:13](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/types/index.ts#L13)
 
 ***
 
@@ -20,4 +20,4 @@ Defined in: [packages/pdf/src/types/index.ts:13](https://github.com/chr33s/pdf/b
 
 > **width**: `number`
 
-Defined in: [packages/pdf/src/types/index.ts:12](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/types/index.ts#L12)
+Defined in: [packages/pdf/src/types/index.ts:12](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/types/index.ts#L12)

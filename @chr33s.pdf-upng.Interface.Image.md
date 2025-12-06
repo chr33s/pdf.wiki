@@ -2,7 +2,7 @@
 
 # Interface: Image
 
-Defined in: [upng.ts:1556](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/upng/src/upng.ts#L1556)
+Defined in: [upng.ts:1556](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/upng/src/upng.ts#L1556)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [upng.ts:1556](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > `optional` **compress**: `number`
 
-Defined in: [upng.ts:1565](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/upng/src/upng.ts#L1565)
+Defined in: [upng.ts:1565](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/upng/src/upng.ts#L1565)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [upng.ts:1565](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > **ctype**: `number`
 
-Defined in: [upng.ts:1560](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/upng/src/upng.ts#L1560)
+Defined in: [upng.ts:1560](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/upng/src/upng.ts#L1560)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [upng.ts:1560](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > **data**: `Uint8Array`
 
-Defined in: [upng.ts:1563](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/upng/src/upng.ts#L1563)
+Defined in: [upng.ts:1563](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/upng/src/upng.ts#L1563)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [upng.ts:1563](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > **depth**: `number`
 
-Defined in: [upng.ts:1559](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/upng/src/upng.ts#L1559)
+Defined in: [upng.ts:1559](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/upng/src/upng.ts#L1559)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [upng.ts:1559](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > `optional` **filter**: `number`
 
-Defined in: [upng.ts:1566](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/upng/src/upng.ts#L1566)
+Defined in: [upng.ts:1566](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/upng/src/upng.ts#L1566)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [upng.ts:1566](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > **frames**: [`ImageFrame`](../wiki/@chr33s.pdf-upng.Interface.ImageFrame)[]
 
-Defined in: [upng.ts:1561](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/upng/src/upng.ts#L1561)
+Defined in: [upng.ts:1561](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/upng/src/upng.ts#L1561)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [upng.ts:1561](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > **height**: `number`
 
-Defined in: [upng.ts:1558](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/upng/src/upng.ts#L1558)
+Defined in: [upng.ts:1558](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/upng/src/upng.ts#L1558)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [upng.ts:1558](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > `optional` **interlace**: `number`
 
-Defined in: [upng.ts:1564](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/upng/src/upng.ts#L1564)
+Defined in: [upng.ts:1564](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/upng/src/upng.ts#L1564)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [upng.ts:1564](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > **tabs**: [`ImageTabs`](../wiki/@chr33s.pdf-upng.Interface.ImageTabs)
 
-Defined in: [upng.ts:1562](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/upng/src/upng.ts#L1562)
+Defined in: [upng.ts:1562](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/upng/src/upng.ts#L1562)
 
 ***
 
@@ -82,4 +82,4 @@ Defined in: [upng.ts:1562](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > **width**: `number`
 
-Defined in: [upng.ts:1557](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/upng/src/upng.ts#L1557)
+Defined in: [upng.ts:1557](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/upng/src/upng.ts#L1557)

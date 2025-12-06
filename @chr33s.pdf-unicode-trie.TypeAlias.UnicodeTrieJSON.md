@@ -4,7 +4,7 @@
 
 > **UnicodeTrieJSON** = `object`
 
-Defined in: [unicode-trie.ts:4](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/unicode-trie/src/unicode-trie.ts#L4)
+Defined in: [unicode-trie.ts:4](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/unicode-trie/src/unicode-trie.ts#L4)
 
 ## Properties
 
@@ -12,7 +12,7 @@ Defined in: [unicode-trie.ts:4](https://github.com/chr33s/pdf/blob/d04d3a2f384c5
 
 > **data**: `Uint32Array` \| `Int32Array`
 
-Defined in: [unicode-trie.ts:5](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/unicode-trie/src/unicode-trie.ts#L5)
+Defined in: [unicode-trie.ts:5](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/unicode-trie/src/unicode-trie.ts#L5)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [unicode-trie.ts:5](https://github.com/chr33s/pdf/blob/d04d3a2f384c5
 
 > **errorValue**: `number`
 
-Defined in: [unicode-trie.ts:7](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/unicode-trie/src/unicode-trie.ts#L7)
+Defined in: [unicode-trie.ts:7](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/unicode-trie/src/unicode-trie.ts#L7)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [unicode-trie.ts:7](https://github.com/chr33s/pdf/blob/d04d3a2f384c5
 
 > **highStart**: `number`
 
-Defined in: [unicode-trie.ts:6](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/unicode-trie/src/unicode-trie.ts#L6)
+Defined in: [unicode-trie.ts:6](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/unicode-trie/src/unicode-trie.ts#L6)

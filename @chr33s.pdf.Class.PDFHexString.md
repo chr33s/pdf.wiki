@@ -2,7 +2,7 @@
 
 # Class: PDFHexString
 
-Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:15](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-hex-string.ts#L15)
+Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:15](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-hex-string.ts#L15)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:15](https://github.
 
 > **new PDFHexString**(`value`): `PDFHexString`
 
-Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:33](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-hex-string.ts#L33)
+Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:33](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-hex-string.ts#L33)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:33](https://github.
 
 > **asBytes**(): `Uint8Array`
 
-Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:38](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-hex-string.ts#L38)
+Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:38](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-hex-string.ts#L38)
 
 #### Returns
 
@@ -48,7 +48,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:38](https://github.
 
 > **asString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:73](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-hex-string.ts#L73)
+Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:73](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-hex-string.ts#L73)
 
 #### Returns
 
@@ -60,7 +60,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:73](https://github.
 
 > **clone**(): `PDFHexString`
 
-Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:77](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-hex-string.ts#L77)
+Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:77](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-hex-string.ts#L77)
 
 #### Returns
 
@@ -76,7 +76,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:77](https://github.
 
 > **copyBytesInto**(`buffer`, `offset`): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:89](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-hex-string.ts#L89)
+Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:89](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-hex-string.ts#L89)
 
 #### Parameters
 
@@ -102,7 +102,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:89](https://github.
 
 > **decodeDate**(): `Date`
 
-Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:66](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-hex-string.ts#L66)
+Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:66](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-hex-string.ts#L66)
 
 #### Returns
 
@@ -114,7 +114,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:66](https://github.
 
 > **decodeText**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:60](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-hex-string.ts#L60)
+Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:60](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-hex-string.ts#L60)
 
 #### Returns
 
@@ -126,7 +126,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:60](https://github.
 
 > **sizeInBytes**(): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:85](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-hex-string.ts#L85)
+Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:85](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-hex-string.ts#L85)
 
 #### Returns
 
@@ -142,7 +142,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:85](https://github.
 
 > **toString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:81](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-hex-string.ts#L81)
+Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:81](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-hex-string.ts#L81)
 
 #### Returns
 
@@ -158,7 +158,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:81](https://github.
 
 > `static` **fromBytes**(`bytes`): `PDFHexString`
 
-Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:29](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-hex-string.ts#L29)
+Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:29](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-hex-string.ts#L29)
 
 #### Parameters
 
@@ -176,7 +176,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:29](https://github.
 
 > `static` **fromText**(`value`): `PDFHexString`
 
-Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:18](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-hex-string.ts#L18)
+Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:18](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-hex-string.ts#L18)
 
 #### Parameters
 
@@ -194,7 +194,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:18](https://github.
 
 > `static` **of**(`value`): `PDFHexString`
 
-Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:16](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-hex-string.ts#L16)
+Defined in: [packages/pdf/src/core/objects/pdf-hex-string.ts:16](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-hex-string.ts#L16)
 
 #### Parameters
 

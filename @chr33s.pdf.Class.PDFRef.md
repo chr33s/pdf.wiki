@@ -2,7 +2,7 @@
 
 # Class: PDFRef
 
-Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:8](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-ref.ts#L8)
+Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:8](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-ref.ts#L8)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:8](https://github.com/chr3
 
 > `readonly` **generationNumber**: `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:22](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-ref.ts#L22)
+Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:22](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-ref.ts#L22)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:22](https://github.com/chr
 
 > `readonly` **objectNumber**: `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:21](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-ref.ts#L21)
+Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:21](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-ref.ts#L21)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:21](https://github.com/chr
 
 > `readonly` **tag**: `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:23](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-ref.ts#L23)
+Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:23](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-ref.ts#L23)
 
 ## Methods
 
@@ -38,7 +38,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:23](https://github.com/chr
 
 > **clone**(): `PDFRef`
 
-Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:33](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-ref.ts#L33)
+Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:33](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-ref.ts#L33)
 
 #### Returns
 
@@ -54,7 +54,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:33](https://github.com/chr
 
 > **copyBytesInto**(`buffer`, `offset`): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:45](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-ref.ts#L45)
+Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:45](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-ref.ts#L45)
 
 #### Parameters
 
@@ -80,7 +80,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:45](https://github.com/chr
 
 > **sizeInBytes**(): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:41](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-ref.ts#L41)
+Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:41](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-ref.ts#L41)
 
 #### Returns
 
@@ -96,7 +96,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:41](https://github.com/chr
 
 > **toString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:37](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-ref.ts#L37)
+Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:37](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-ref.ts#L37)
 
 #### Returns
 
@@ -112,7 +112,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:37](https://github.com/chr
 
 > `static` **of**(`objectNumber`, `generationNumber`): `PDFRef`
 
-Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:9](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/objects/pdf-ref.ts#L9)
+Defined in: [packages/pdf/src/core/objects/pdf-ref.ts:9](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/objects/pdf-ref.ts#L9)
 
 #### Parameters
 

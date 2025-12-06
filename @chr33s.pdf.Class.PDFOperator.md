@@ -2,7 +2,7 @@
 
 # Class: PDFOperator
 
-Defined in: [packages/pdf/src/core/operators/pdf-operator.ts:14](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/operators/pdf-operator.ts#L14)
+Defined in: [packages/pdf/src/core/operators/pdf-operator.ts:14](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/operators/pdf-operator.ts#L14)
 
 ## Methods
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/core/operators/pdf-operator.ts:14](https://github.
 
 > **clone**(`context?`): `PDFOperator`
 
-Defined in: [packages/pdf/src/core/operators/pdf-operator.ts:25](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/operators/pdf-operator.ts#L25)
+Defined in: [packages/pdf/src/core/operators/pdf-operator.ts:25](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/operators/pdf-operator.ts#L25)
 
 #### Parameters
 
@@ -28,7 +28,7 @@ Defined in: [packages/pdf/src/core/operators/pdf-operator.ts:25](https://github.
 
 > **copyBytesInto**(`buffer`, `offset`): `number`
 
-Defined in: [packages/pdf/src/core/operators/pdf-operator.ts:53](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/operators/pdf-operator.ts#L53)
+Defined in: [packages/pdf/src/core/operators/pdf-operator.ts:53](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/operators/pdf-operator.ts#L53)
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [packages/pdf/src/core/operators/pdf-operator.ts:53](https://github.
 
 > **sizeInBytes**(): `number`
 
-Defined in: [packages/pdf/src/core/operators/pdf-operator.ts:43](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/operators/pdf-operator.ts#L43)
+Defined in: [packages/pdf/src/core/operators/pdf-operator.ts:43](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/operators/pdf-operator.ts#L43)
 
 #### Returns
 
@@ -62,7 +62,7 @@ Defined in: [packages/pdf/src/core/operators/pdf-operator.ts:43](https://github.
 
 > **toString**(): `string`
 
-Defined in: [packages/pdf/src/core/operators/pdf-operator.ts:34](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/operators/pdf-operator.ts#L34)
+Defined in: [packages/pdf/src/core/operators/pdf-operator.ts:34](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/operators/pdf-operator.ts#L34)
 
 #### Returns
 
@@ -74,7 +74,7 @@ Defined in: [packages/pdf/src/core/operators/pdf-operator.ts:34](https://github.
 
 > `static` **of**(`name`, `args?`): `PDFOperator`
 
-Defined in: [packages/pdf/src/core/operators/pdf-operator.ts:15](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/core/operators/pdf-operator.ts#L15)
+Defined in: [packages/pdf/src/core/operators/pdf-operator.ts:15](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/operators/pdf-operator.ts#L15)
 
 #### Parameters
 

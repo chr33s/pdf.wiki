@@ -2,7 +2,7 @@
 
 # Interface: FontkitRegistry
 
-Defined in: [base.ts:80](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/fontkit/src/base.ts#L80)
+Defined in: [base.ts:80](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/base.ts#L80)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [base.ts:80](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc0
 
 > **logErrors**: `boolean`
 
-Defined in: [base.ts:81](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/fontkit/src/base.ts#L81)
+Defined in: [base.ts:81](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/base.ts#L81)
 
 ## Methods
 
@@ -18,7 +18,7 @@ Defined in: [base.ts:81](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc0
 
 > **create**(`data`, `postscriptName?`): `Promise`\<[`FontInstance`](../wiki/@chr33s.pdf-fontkit.Interface.FontInstance)\>
 
-Defined in: [base.ts:83](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/fontkit/src/base.ts#L83)
+Defined in: [base.ts:83](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/base.ts#L83)
 
 #### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [base.ts:83](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc0
 
 > **registerFormat**(`format`): `void`
 
-Defined in: [base.ts:82](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/fontkit/src/base.ts#L82)
+Defined in: [base.ts:82](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/base.ts#L82)
 
 #### Parameters
 

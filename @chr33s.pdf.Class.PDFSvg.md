@@ -2,7 +2,7 @@
 
 # Class: PDFSvg
 
-Defined in: [packages/pdf/src/api/pdf-svg.ts:3](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-svg.ts#L3)
+Defined in: [packages/pdf/src/api/pdf-svg.ts:3](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-svg.ts#L3)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/api/pdf-svg.ts:3](https://github.com/chr33s/pdf/bl
 
 > **new PDFSvg**(`svg`, `images`): `PDFSvg`
 
-Defined in: [packages/pdf/src/api/pdf-svg.ts:6](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-svg.ts#L6)
+Defined in: [packages/pdf/src/api/pdf-svg.ts:6](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-svg.ts#L6)
 
 #### Parameters
 
@@ -32,7 +32,7 @@ Defined in: [packages/pdf/src/api/pdf-svg.ts:6](https://github.com/chr33s/pdf/bl
 
 > **images**: `Record`\<`string`, [`PDFImage`](../wiki/@chr33s.pdf.Class.PDFImage)\>
 
-Defined in: [packages/pdf/src/api/pdf-svg.ts:5](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-svg.ts#L5)
+Defined in: [packages/pdf/src/api/pdf-svg.ts:5](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-svg.ts#L5)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [packages/pdf/src/api/pdf-svg.ts:5](https://github.com/chr33s/pdf/bl
 
 > **svg**: `string`
 
-Defined in: [packages/pdf/src/api/pdf-svg.ts:4](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-svg.ts#L4)
+Defined in: [packages/pdf/src/api/pdf-svg.ts:4](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-svg.ts#L4)

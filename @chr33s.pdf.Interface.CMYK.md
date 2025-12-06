@@ -2,7 +2,7 @@
 
 # Interface: CMYK
 
-Defined in: [packages/pdf/src/api/colors.ts:32](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/colors.ts#L32)
+Defined in: [packages/pdf/src/api/colors.ts:32](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/colors.ts#L32)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/api/colors.ts:32](https://github.com/chr33s/pdf/bl
 
 > **cyan**: `number`
 
-Defined in: [packages/pdf/src/api/colors.ts:34](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/colors.ts#L34)
+Defined in: [packages/pdf/src/api/colors.ts:34](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/colors.ts#L34)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [packages/pdf/src/api/colors.ts:34](https://github.com/chr33s/pdf/bl
 
 > **key**: `number`
 
-Defined in: [packages/pdf/src/api/colors.ts:37](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/colors.ts#L37)
+Defined in: [packages/pdf/src/api/colors.ts:37](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/colors.ts#L37)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [packages/pdf/src/api/colors.ts:37](https://github.com/chr33s/pdf/bl
 
 > **magenta**: `number`
 
-Defined in: [packages/pdf/src/api/colors.ts:35](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/colors.ts#L35)
+Defined in: [packages/pdf/src/api/colors.ts:35](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/colors.ts#L35)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [packages/pdf/src/api/colors.ts:35](https://github.com/chr33s/pdf/bl
 
 > **type**: `"CMYK"`
 
-Defined in: [packages/pdf/src/api/colors.ts:33](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/colors.ts#L33)
+Defined in: [packages/pdf/src/api/colors.ts:33](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/colors.ts#L33)
 
 ***
 
@@ -42,4 +42,4 @@ Defined in: [packages/pdf/src/api/colors.ts:33](https://github.com/chr33s/pdf/bl
 
 > **yellow**: `number`
 
-Defined in: [packages/pdf/src/api/colors.ts:36](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/colors.ts#L36)
+Defined in: [packages/pdf/src/api/colors.ts:36](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/colors.ts#L36)

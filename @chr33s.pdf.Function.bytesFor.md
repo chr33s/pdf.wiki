@@ -4,7 +4,7 @@
 
 > **bytesFor**(`n`): `Uint8Array`\<`ArrayBuffer`\>
 
-Defined in: [packages/pdf/src/utils/numbers.ts:47](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/utils/numbers.ts#L47)
+Defined in: [packages/pdf/src/utils/numbers.ts:47](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/utils/numbers.ts#L47)
 
 Converts a number into its constituent bytes and returns them as
 a number[].

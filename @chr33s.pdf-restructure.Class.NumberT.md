@@ -2,7 +2,7 @@
 
 # Class: NumberT
 
-Defined in: [number.ts:5](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/number.ts#L5)
+Defined in: [number.ts:5](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/number.ts#L5)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [number.ts:5](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc
 
 > **new NumberT**(`type`, `endian`): `NumberT`
 
-Defined in: [number.ts:10](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/number.ts#L10)
+Defined in: [number.ts:10](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/number.ts#L10)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [number.ts:10](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > **endian**: `"BE"` \| `"LE"`
 
-Defined in: [number.ts:8](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/number.ts#L8)
+Defined in: [number.ts:8](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/number.ts#L8)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [number.ts:8](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc
 
 > **type**: `string`
 
-Defined in: [number.ts:7](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/number.ts#L7)
+Defined in: [number.ts:7](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/number.ts#L7)
 
 ## Methods
 
@@ -60,7 +60,7 @@ Defined in: [number.ts:7](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc
 
 > **decode**(`stream`): `number`
 
-Defined in: [number.ts:28](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/number.ts#L28)
+Defined in: [number.ts:28](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/number.ts#L28)
 
 #### Parameters
 
@@ -78,7 +78,7 @@ Defined in: [number.ts:28](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > **encode**(`stream`, `value`): `void`
 
-Defined in: [number.ts:32](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/number.ts#L32)
+Defined in: [number.ts:32](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/number.ts#L32)
 
 #### Parameters
 
@@ -100,7 +100,7 @@ Defined in: [number.ts:32](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > **fromBuffer**(`buffer`): `number`
 
-Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/base.ts#L5)
+Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/base.ts#L5)
 
 #### Parameters
 
@@ -122,7 +122,7 @@ Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02
 
 > **size**(): `number`
 
-Defined in: [number.ts:20](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/number.ts#L20)
+Defined in: [number.ts:20](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/number.ts#L20)
 
 #### Returns
 
@@ -134,7 +134,7 @@ Defined in: [number.ts:20](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > **toBuffer**(`value`): `Uint8Array`
 
-Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/base.ts#L10)
+Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/base.ts#L10)
 
 #### Parameters
 

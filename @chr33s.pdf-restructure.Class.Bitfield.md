@@ -2,7 +2,7 @@
 
 # Class: Bitfield
 
-Defined in: [bitfield.ts:5](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/bitfield.ts#L5)
+Defined in: [bitfield.ts:5](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/bitfield.ts#L5)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [bitfield.ts:5](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2d
 
 > **new Bitfield**(`type`, `flags`): `Bitfield`
 
-Defined in: [bitfield.ts:9](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/bitfield.ts#L9)
+Defined in: [bitfield.ts:9](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/bitfield.ts#L9)
 
 #### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [bitfield.ts:9](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2d
 
 > **flags**: (`string` \| `null` \| `undefined`)[]
 
-Defined in: [bitfield.ts:7](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/bitfield.ts#L7)
+Defined in: [bitfield.ts:7](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/bitfield.ts#L7)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [bitfield.ts:7](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2d
 
 > **type**: `any`
 
-Defined in: [bitfield.ts:6](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/bitfield.ts#L6)
+Defined in: [bitfield.ts:6](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/bitfield.ts#L6)
 
 ## Methods
 
@@ -56,7 +56,7 @@ Defined in: [bitfield.ts:6](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2d
 
 > **decode**(`stream`): `Record`\<`string`, `boolean`\>
 
-Defined in: [bitfield.ts:15](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/bitfield.ts#L15)
+Defined in: [bitfield.ts:15](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/bitfield.ts#L15)
 
 #### Parameters
 
@@ -74,7 +74,7 @@ Defined in: [bitfield.ts:15](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2
 
 > **encode**(`stream`, `keys`): `void`
 
-Defined in: [bitfield.ts:33](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/bitfield.ts#L33)
+Defined in: [bitfield.ts:33](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/bitfield.ts#L33)
 
 #### Parameters
 
@@ -96,7 +96,7 @@ Defined in: [bitfield.ts:33](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2
 
 > **fromBuffer**(`buffer`): `T`
 
-Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/base.ts#L5)
+Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/base.ts#L5)
 
 #### Parameters
 
@@ -118,7 +118,7 @@ Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02
 
 > **size**(): `number`
 
-Defined in: [bitfield.ts:29](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/bitfield.ts#L29)
+Defined in: [bitfield.ts:29](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/bitfield.ts#L29)
 
 #### Returns
 
@@ -130,7 +130,7 @@ Defined in: [bitfield.ts:29](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2
 
 > **toBuffer**(`value`): `Uint8Array`
 
-Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/base.ts#L10)
+Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/base.ts#L10)
 
 #### Parameters
 

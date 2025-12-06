@@ -4,7 +4,7 @@
 
 > **resolveLength**(`length`, `stream?`, `parent?`): `number`
 
-Defined in: [utils.ts:6](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/utils.ts#L6)
+Defined in: [utils.ts:6](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/utils.ts#L6)
 
 ## Parameters
 

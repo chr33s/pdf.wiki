@@ -2,7 +2,7 @@
 
 # Interface: Radians
 
-Defined in: [packages/pdf/src/api/rotations.ts:10](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/rotations.ts#L10)
+Defined in: [packages/pdf/src/api/rotations.ts:10](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/rotations.ts#L10)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/api/rotations.ts:10](https://github.com/chr33s/pdf
 
 > **angle**: `number`
 
-Defined in: [packages/pdf/src/api/rotations.ts:12](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/rotations.ts#L12)
+Defined in: [packages/pdf/src/api/rotations.ts:12](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/rotations.ts#L12)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [packages/pdf/src/api/rotations.ts:12](https://github.com/chr33s/pdf
 
 > **type**: `"radians"`
 
-Defined in: [packages/pdf/src/api/rotations.ts:11](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/rotations.ts#L11)
+Defined in: [packages/pdf/src/api/rotations.ts:11](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/rotations.ts#L11)

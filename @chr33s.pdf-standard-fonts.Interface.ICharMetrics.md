@@ -2,7 +2,7 @@
 
 # Interface: ICharMetrics
 
-Defined in: [font.ts:70](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/standard-fonts/src/font.ts#L70)
+Defined in: [font.ts:70](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/standard-fonts/src/font.ts#L70)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [font.ts:70](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc0
 
 > **N**: `string`
 
-Defined in: [font.ts:76](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/standard-fonts/src/font.ts#L76)
+Defined in: [font.ts:76](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/standard-fonts/src/font.ts#L76)
 
 Character name (aka Glyph name)
 
@@ -20,6 +20,6 @@ Character name (aka Glyph name)
 
 > **WX**: `number`
 
-Defined in: [font.ts:74](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/standard-fonts/src/font.ts#L74)
+Defined in: [font.ts:74](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/standard-fonts/src/font.ts#L74)
 
 Width of character

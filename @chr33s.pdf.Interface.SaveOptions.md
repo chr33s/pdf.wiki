@@ -2,7 +2,7 @@
 
 # Interface: SaveOptions
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:17](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-document-options.ts#L17)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:17](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-document-options.ts#L17)
 
 ## Extended by
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:17](https://github.com
 
 > `optional` **addDefaultPage**: `boolean`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:19](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-document-options.ts#L19)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:19](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-document-options.ts#L19)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:19](https://github.com
 
 > `optional` **objectsPerTick**: `number`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:20](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-document-options.ts#L20)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:20](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-document-options.ts#L20)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:20](https://github.com
 
 > `optional` **updateFieldAppearances**: `boolean`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:21](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-document-options.ts#L21)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:21](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-document-options.ts#L21)
 
 ***
 
@@ -38,4 +38,4 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:21](https://github.com
 
 > `optional` **useObjectStreams**: `boolean`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:18](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/pdf-document-options.ts#L18)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:18](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-document-options.ts#L18)

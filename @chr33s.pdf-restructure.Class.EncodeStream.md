@@ -2,7 +2,7 @@
 
 # Class: EncodeStream
 
-Defined in: [encode-stream.ts:6](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/encode-stream.ts#L6)
+Defined in: [encode-stream.ts:6](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/encode-stream.ts#L6)
 
 ## Indexable
 
@@ -14,7 +14,7 @@ Defined in: [encode-stream.ts:6](https://github.com/chr33s/pdf/blob/d04d3a2f384c
 
 > **new EncodeStream**(`buffer`): `EncodeStream`
 
-Defined in: [encode-stream.ts:12](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/encode-stream.ts#L12)
+Defined in: [encode-stream.ts:12](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/encode-stream.ts#L12)
 
 #### Parameters
 
@@ -32,7 +32,7 @@ Defined in: [encode-stream.ts:12](https://github.com/chr33s/pdf/blob/d04d3a2f384
 
 > **buffer**: `Uint8Array`
 
-Defined in: [encode-stream.ts:7](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/encode-stream.ts#L7)
+Defined in: [encode-stream.ts:7](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/encode-stream.ts#L7)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [encode-stream.ts:7](https://github.com/chr33s/pdf/blob/d04d3a2f384c
 
 > **pos**: `number` = `0`
 
-Defined in: [encode-stream.ts:9](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/encode-stream.ts#L9)
+Defined in: [encode-stream.ts:9](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/encode-stream.ts#L9)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [encode-stream.ts:9](https://github.com/chr33s/pdf/blob/d04d3a2f384c
 
 > **view**: `DataView`
 
-Defined in: [encode-stream.ts:8](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/encode-stream.ts#L8)
+Defined in: [encode-stream.ts:8](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/encode-stream.ts#L8)
 
 ## Methods
 
@@ -56,7 +56,7 @@ Defined in: [encode-stream.ts:8](https://github.com/chr33s/pdf/blob/d04d3a2f384c
 
 > **ensureCapacity**(`bytes`): `void`
 
-Defined in: [encode-stream.ts:21](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/encode-stream.ts#L21)
+Defined in: [encode-stream.ts:21](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/encode-stream.ts#L21)
 
 Ensure the buffer has enough space for the given number of bytes.
 If not, grow the buffer.
@@ -77,7 +77,7 @@ If not, grow the buffer.
 
 > **fill**(`val`, `length`): `void`
 
-Defined in: [encode-stream.ts:99](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/encode-stream.ts#L99)
+Defined in: [encode-stream.ts:99](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/encode-stream.ts#L99)
 
 #### Parameters
 
@@ -99,7 +99,7 @@ Defined in: [encode-stream.ts:99](https://github.com/chr33s/pdf/blob/d04d3a2f384
 
 > **writeBuffer**(`buffer`): `void`
 
-Defined in: [encode-stream.ts:34](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/encode-stream.ts#L34)
+Defined in: [encode-stream.ts:34](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/encode-stream.ts#L34)
 
 #### Parameters
 
@@ -117,7 +117,7 @@ Defined in: [encode-stream.ts:34](https://github.com/chr33s/pdf/blob/d04d3a2f384
 
 > **writeInt24BE**(`val`): `void`
 
-Defined in: [encode-stream.ts:83](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/encode-stream.ts#L83)
+Defined in: [encode-stream.ts:83](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/encode-stream.ts#L83)
 
 #### Parameters
 
@@ -135,7 +135,7 @@ Defined in: [encode-stream.ts:83](https://github.com/chr33s/pdf/blob/d04d3a2f384
 
 > **writeInt24LE**(`val`): `void`
 
-Defined in: [encode-stream.ts:91](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/encode-stream.ts#L91)
+Defined in: [encode-stream.ts:91](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/encode-stream.ts#L91)
 
 #### Parameters
 
@@ -153,7 +153,7 @@ Defined in: [encode-stream.ts:91](https://github.com/chr33s/pdf/blob/d04d3a2f384
 
 > **writeString**(`string`, `encoding`): `void`
 
-Defined in: [encode-stream.ts:40](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/encode-stream.ts#L40)
+Defined in: [encode-stream.ts:40](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/encode-stream.ts#L40)
 
 #### Parameters
 
@@ -175,7 +175,7 @@ Defined in: [encode-stream.ts:40](https://github.com/chr33s/pdf/blob/d04d3a2f384
 
 > **writeUInt24BE**(`val`): `void`
 
-Defined in: [encode-stream.ts:69](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/encode-stream.ts#L69)
+Defined in: [encode-stream.ts:69](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/encode-stream.ts#L69)
 
 #### Parameters
 
@@ -193,7 +193,7 @@ Defined in: [encode-stream.ts:69](https://github.com/chr33s/pdf/blob/d04d3a2f384
 
 > **writeUInt24LE**(`val`): `void`
 
-Defined in: [encode-stream.ts:76](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/encode-stream.ts#L76)
+Defined in: [encode-stream.ts:76](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/encode-stream.ts#L76)
 
 #### Parameters
 

@@ -2,7 +2,7 @@
 
 # Class: Struct\<T\>
 
-Defined in: [struct.ts:16](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/struct.ts#L16)
+Defined in: [struct.ts:16](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/struct.ts#L16)
 
 ## Extended by
 
@@ -20,7 +20,7 @@ Defined in: [struct.ts:16](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > **new Struct**\<`T`\>(`fields`): `Struct`\<`T`\>
 
-Defined in: [struct.ts:21](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/struct.ts#L21)
+Defined in: [struct.ts:21](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/struct.ts#L21)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [struct.ts:21](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > **fields**: `FieldMap`
 
-Defined in: [struct.ts:19](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/struct.ts#L19)
+Defined in: [struct.ts:19](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/struct.ts#L19)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [struct.ts:19](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > `optional` **preEncode**: (`this`, `stream?`) => `void`
 
-Defined in: [struct.ts:18](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/struct.ts#L18)
+Defined in: [struct.ts:18](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/struct.ts#L18)
 
 #### Parameters
 
@@ -68,7 +68,7 @@ Defined in: [struct.ts:18](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > `optional` **process**: (`this`, `stream`) => `void`
 
-Defined in: [struct.ts:17](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/struct.ts#L17)
+Defined in: [struct.ts:17](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/struct.ts#L17)
 
 #### Parameters
 
@@ -90,7 +90,7 @@ Defined in: [struct.ts:17](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > `protected` **\_parseFields**(`stream`, `target`, `fields`): `void`
 
-Defined in: [struct.ts:47](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/struct.ts#L47)
+Defined in: [struct.ts:47](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/struct.ts#L47)
 
 #### Parameters
 
@@ -116,7 +116,7 @@ Defined in: [struct.ts:47](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > `protected` **\_setup**(`stream`, `parent`, `length`): `Record`\<`string`, `any`\>
 
-Defined in: [struct.ts:34](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/struct.ts#L34)
+Defined in: [struct.ts:34](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/struct.ts#L34)
 
 #### Parameters
 
@@ -142,7 +142,7 @@ Defined in: [struct.ts:34](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > **decode**(`stream`, `parent?`, `length?`): `T`
 
-Defined in: [struct.ts:25](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/struct.ts#L25)
+Defined in: [struct.ts:25](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/struct.ts#L25)
 
 #### Parameters
 
@@ -168,7 +168,7 @@ Defined in: [struct.ts:25](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > **encode**(`stream`, `val`, `parent?`): `void`
 
-Defined in: [struct.ts:99](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/struct.ts#L99)
+Defined in: [struct.ts:99](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/struct.ts#L99)
 
 #### Parameters
 
@@ -194,7 +194,7 @@ Defined in: [struct.ts:99](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2db
 
 > **size**(`val`, `parent?`, `includePointers?`): `number`
 
-Defined in: [struct.ts:73](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/restructure/src/struct.ts#L73)
+Defined in: [struct.ts:73](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/struct.ts#L73)
 
 #### Parameters
 

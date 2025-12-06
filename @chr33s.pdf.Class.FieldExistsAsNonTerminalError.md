@@ -2,7 +2,7 @@
 
 # Class: FieldExistsAsNonTerminalError
 
-Defined in: [packages/pdf/src/api/errors.ts:72](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/errors.ts#L72)
+Defined in: [packages/pdf/src/api/errors.ts:72](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/errors.ts#L72)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/api/errors.ts:72](https://github.com/chr33s/pdf/bl
 
 > **new FieldExistsAsNonTerminalError**(`name`): `FieldExistsAsNonTerminalError`
 
-Defined in: [packages/pdf/src/api/errors.ts:73](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/pdf/src/api/errors.ts#L73)
+Defined in: [packages/pdf/src/api/errors.ts:73](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/errors.ts#L73)
 
 #### Parameters
 

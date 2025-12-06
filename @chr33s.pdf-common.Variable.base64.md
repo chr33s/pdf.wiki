@@ -4,7 +4,7 @@
 
 > `const` **base64**: `object`
 
-Defined in: [base64.ts:34](https://github.com/chr33s/pdf/blob/d04d3a2f384c56c2dbc02398f02249b37aae4ecf/packages/common/src/base64.ts#L34)
+Defined in: [base64.ts:34](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/common/src/base64.ts#L34)
 
 ## Type Declaration
 
