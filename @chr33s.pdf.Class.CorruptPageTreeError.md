@@ -2,7 +2,7 @@
 
 # Class: CorruptPageTreeError
 
-Defined in: [packages/pdf/src/core/errors.ts:99](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/errors.ts#L99)
+Defined in: [packages/pdf/src/core/errors.ts:99](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/errors.ts#L99)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/errors.ts:99](https://github.com/chr33s/pdf/b
 
 > **new CorruptPageTreeError**(`targetIndex`, `operation`): `CorruptPageTreeError`
 
-Defined in: [packages/pdf/src/core/errors.ts:100](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/errors.ts#L100)
+Defined in: [packages/pdf/src/core/errors.ts:100](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/errors.ts#L100)
 
 #### Parameters
 

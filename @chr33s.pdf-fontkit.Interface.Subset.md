@@ -2,7 +2,7 @@
 
 # Abstract Interface: Subset\<TFont\>
 
-Defined in: [subset/subset.ts:7](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/subset/subset.ts#L7)
+Defined in: [subset/subset.ts:7](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/subset/subset.ts#L7)
 
 ## Type Parameters
 
@@ -16,7 +16,7 @@ Defined in: [subset/subset.ts:7](https://github.com/chr33s/pdf/blob/a3f95d1bde26
 
 > `protected` **font**: `TFont`
 
-Defined in: [subset/subset.ts:8](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/subset/subset.ts#L8)
+Defined in: [subset/subset.ts:8](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/subset/subset.ts#L8)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [subset/subset.ts:8](https://github.com/chr33s/pdf/blob/a3f95d1bde26
 
 > `protected` **glyphs**: `number`[]
 
-Defined in: [subset/subset.ts:9](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/subset/subset.ts#L9)
+Defined in: [subset/subset.ts:9](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/subset/subset.ts#L9)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [subset/subset.ts:9](https://github.com/chr33s/pdf/blob/a3f95d1bde26
 
 > `protected` **mapping**: `Record`\<`number`, `number`\>
 
-Defined in: [subset/subset.ts:10](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/subset/subset.ts#L10)
+Defined in: [subset/subset.ts:10](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/subset/subset.ts#L10)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [subset/subset.ts:10](https://github.com/chr33s/pdf/blob/a3f95d1bde2
 
 > `protected` **tables**: `string`[]
 
-Defined in: [subset/subset.ts:11](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/subset/subset.ts#L11)
+Defined in: [subset/subset.ts:11](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/subset/subset.ts#L11)
 
 ## Methods
 
@@ -48,7 +48,7 @@ Defined in: [subset/subset.ts:11](https://github.com/chr33s/pdf/blob/a3f95d1bde2
 
 > `abstract` `protected` **encode**(`stream`): `Promise`\<`void`\>
 
-Defined in: [subset/subset.ts:52](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/subset/subset.ts#L52)
+Defined in: [subset/subset.ts:52](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/subset/subset.ts#L52)
 
 #### Parameters
 
@@ -66,7 +66,7 @@ Defined in: [subset/subset.ts:52](https://github.com/chr33s/pdf/blob/a3f95d1bde2
 
 > **encodeBuffer**(): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [subset/subset.ts:43](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/subset/subset.ts#L43)
+Defined in: [subset/subset.ts:43](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/subset/subset.ts#L43)
 
 Encode the subset to a Uint8Array buffer.
 
@@ -80,7 +80,7 @@ Encode the subset to a Uint8Array buffer.
 
 > **includeGlyph**(`target`): `number`
 
-Defined in: [subset/subset.ts:23](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/subset/subset.ts#L23)
+Defined in: [subset/subset.ts:23](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/subset/subset.ts#L23)
 
 #### Parameters
 
@@ -98,7 +98,7 @@ Defined in: [subset/subset.ts:23](https://github.com/chr33s/pdf/blob/a3f95d1bde2
 
 > **includeTable**(`table`): `void`
 
-Defined in: [subset/subset.ts:34](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/subset/subset.ts#L34)
+Defined in: [subset/subset.ts:34](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/subset/subset.ts#L34)
 
 #### Parameters
 

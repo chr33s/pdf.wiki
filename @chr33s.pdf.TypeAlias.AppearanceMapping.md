@@ -4,7 +4,7 @@
 
 > **AppearanceMapping**\<`T`\> = `object`
 
-Defined in: [packages/pdf/src/api/form/appearances.ts:81](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/form/appearances.ts#L81)
+Defined in: [packages/pdf/src/api/form/appearances.ts:81](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/form/appearances.ts#L81)
 
 ***************** Appearance Provider Utility Types ***********************
 
@@ -20,7 +20,7 @@ Defined in: [packages/pdf/src/api/form/appearances.ts:81](https://github.com/chr
 
 > `optional` **down**: `T`
 
-Defined in: [packages/pdf/src/api/form/appearances.ts:81](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/form/appearances.ts#L81)
+Defined in: [packages/pdf/src/api/form/appearances.ts:81](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/form/appearances.ts#L81)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [packages/pdf/src/api/form/appearances.ts:81](https://github.com/chr
 
 > **normal**: `T`
 
-Defined in: [packages/pdf/src/api/form/appearances.ts:81](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/form/appearances.ts#L81)
+Defined in: [packages/pdf/src/api/form/appearances.ts:81](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/form/appearances.ts#L81)
 
 ***
 
@@ -36,4 +36,4 @@ Defined in: [packages/pdf/src/api/form/appearances.ts:81](https://github.com/chr
 
 > `optional` **rollover**: `T`
 
-Defined in: [packages/pdf/src/api/form/appearances.ts:81](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/form/appearances.ts#L81)
+Defined in: [packages/pdf/src/api/form/appearances.ts:81](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/form/appearances.ts#L81)

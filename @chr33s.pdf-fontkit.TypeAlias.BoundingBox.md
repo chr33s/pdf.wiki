@@ -4,6 +4,6 @@
 
 > **BoundingBox** = `BBox`
 
-Defined in: [types.ts:14](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/types.ts#L14)
+Defined in: [types.ts:14](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/types.ts#L14)
 
 Represents a glyph bounding box

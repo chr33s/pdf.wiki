@@ -4,7 +4,7 @@
 
 > **decode**(`bytes`, `options?`): `Int8Array`
 
-Defined in: [brotli.ts:2121](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/common/src/brotli.ts#L2121)
+Defined in: [brotli.ts:2121](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/common/src/brotli.ts#L2121)
 
 Decodes brotli stream.
 

@@ -2,7 +2,7 @@
 
 # Class: PDFXRefStreamParser
 
-Defined in: [packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts:18](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts#L18)
+Defined in: [packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts:18](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts#L18)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts:18](https://
 
 > **new PDFXRefStreamParser**(`rawStream`): `PDFXRefStreamParser`
 
-Defined in: [packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts:32](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts#L32)
+Defined in: [packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts:32](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts#L32)
 
 #### Parameters
 
@@ -28,7 +28,7 @@ Defined in: [packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts:32](https://
 
 > **parseIntoContext**(): `Entry`[]
 
-Defined in: [packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts:60](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts#L60)
+Defined in: [packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts:60](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts#L60)
 
 #### Returns
 
@@ -40,7 +40,7 @@ Defined in: [packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts:60](https://
 
 > `static` **forStream**(`rawStream`): `PDFXRefStreamParser`
 
-Defined in: [packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts:19](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts#L19)
+Defined in: [packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts:19](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/pdfx-ref-stream-parser.ts#L19)
 
 #### Parameters
 

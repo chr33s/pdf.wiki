@@ -4,7 +4,7 @@
 
 > **utf8Encode**(`input`, `byteOrderMark`): `Uint8Array`
 
-Defined in: [packages/pdf/src/utils/unicode.ts:90](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/utils/unicode.ts#L90)
+Defined in: [packages/pdf/src/utils/unicode.ts:90](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/utils/unicode.ts#L90)
 
 Encodes a string to UTF-8.
 

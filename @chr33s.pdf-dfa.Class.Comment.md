@@ -2,7 +2,7 @@
 
 # Class: Comment
 
-Defined in: [nodes.ts:71](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/dfa/src/nodes.ts#L71)
+Defined in: [nodes.ts:71](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/dfa/src/nodes.ts#L71)
 
 Represents a comment
 
@@ -16,7 +16,7 @@ Represents a comment
 
 > **new Comment**(`value`): `Comment`
 
-Defined in: [nodes.ts:74](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/dfa/src/nodes.ts#L74)
+Defined in: [nodes.ts:74](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/dfa/src/nodes.ts#L74)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [nodes.ts:74](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e1
 
 > `readonly` **followpos**: `Set`\<[`PositionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.PositionNode)\>
 
-Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/dfa/src/nodes.ts#L20)
+Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/dfa/src/nodes.ts#L20)
 
 #### Inherited from
 
@@ -50,7 +50,7 @@ Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e1
 
 > `readonly` **value**: `string`
 
-Defined in: [nodes.ts:72](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/dfa/src/nodes.ts#L72)
+Defined in: [nodes.ts:72](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/dfa/src/nodes.ts#L72)
 
 ## Methods
 
@@ -58,7 +58,7 @@ Defined in: [nodes.ts:72](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e1
 
 > **calcFollowpos**(): `void`
 
-Defined in: [nodes.ts:30](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/dfa/src/nodes.ts#L30)
+Defined in: [nodes.ts:30](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/dfa/src/nodes.ts#L30)
 
 #### Returns
 

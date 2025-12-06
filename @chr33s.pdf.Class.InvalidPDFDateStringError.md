@@ -2,7 +2,7 @@
 
 # Class: InvalidPDFDateStringError
 
-Defined in: [packages/pdf/src/core/errors.ts:85](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/errors.ts#L85)
+Defined in: [packages/pdf/src/core/errors.ts:85](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/errors.ts#L85)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/errors.ts:85](https://github.com/chr33s/pdf/b
 
 > **new InvalidPDFDateStringError**(`value`): `InvalidPDFDateStringError`
 
-Defined in: [packages/pdf/src/core/errors.ts:86](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/errors.ts#L86)
+Defined in: [packages/pdf/src/core/errors.ts:86](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/errors.ts#L86)
 
 #### Parameters
 

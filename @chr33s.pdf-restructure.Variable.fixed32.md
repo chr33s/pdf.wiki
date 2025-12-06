@@ -4,4 +4,4 @@
 
 > `const` **fixed32**: [`Fixed`](../wiki/@chr33s.pdf-restructure.Class.Fixed) = `fixed32be`
 
-Defined in: [number.ts:88](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/restructure/src/number.ts#L88)
+Defined in: [number.ts:88](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/number.ts#L88)

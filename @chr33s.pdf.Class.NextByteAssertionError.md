@@ -2,7 +2,7 @@
 
 # Class: NextByteAssertionError
 
-Defined in: [packages/pdf/src/core/errors.ts:167](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/errors.ts#L167)
+Defined in: [packages/pdf/src/core/errors.ts:167](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/errors.ts#L167)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/errors.ts:167](https://github.com/chr33s/pdf/
 
 > **new NextByteAssertionError**(`pos`, `expectedByte`, `actualByte`): `NextByteAssertionError`
 
-Defined in: [packages/pdf/src/core/errors.ts:168](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/core/errors.ts#L168)
+Defined in: [packages/pdf/src/core/errors.ts:168](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/errors.ts#L168)
 
 #### Parameters
 

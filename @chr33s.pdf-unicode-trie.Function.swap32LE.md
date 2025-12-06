@@ -4,7 +4,7 @@
 
 > **swap32LE**(`array`): `void`
 
-Defined in: [swap.ts:17](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/unicode-trie/src/swap.ts#L17)
+Defined in: [swap.ts:17](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/unicode-trie/src/swap.ts#L17)
 
 ## Parameters
 

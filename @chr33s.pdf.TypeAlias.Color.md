@@ -4,4 +4,4 @@
 
 > **Color** = [`Grayscale`](../wiki/@chr33s.pdf.Interface.Grayscale) \| [`RGB`](../wiki/@chr33s.pdf.Interface.RGB) \| [`CMYK`](../wiki/@chr33s.pdf.Interface.CMYK)
 
-Defined in: [packages/pdf/src/api/colors.ts:40](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/colors.ts#L40)
+Defined in: [packages/pdf/src/api/colors.ts:40](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/colors.ts#L40)

@@ -2,7 +2,7 @@
 
 # Interface: CodePoint
 
-Defined in: [parser.ts:10](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L10)
+Defined in: [parser.ts:10](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L10)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [parser.ts:10](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **bidiClass**: `string`
 
-Defined in: [parser.ts:21](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L21)
+Defined in: [parser.ts:21](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L21)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [parser.ts:21](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **bidiMirrored**: `boolean`
 
-Defined in: [parser.ts:22](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L22)
+Defined in: [parser.ts:22](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L22)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [parser.ts:22](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **block**: `string` \| `null`
 
-Defined in: [parser.ts:16](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L16)
+Defined in: [parser.ts:16](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L16)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [parser.ts:16](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **caseConditions**: `string`[] \| `null`
 
-Defined in: [parser.ts:28](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L28)
+Defined in: [parser.ts:28](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L28)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [parser.ts:28](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **category**: `string`
 
-Defined in: [parser.ts:15](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L15)
+Defined in: [parser.ts:15](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L15)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [parser.ts:15](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **code**: `number`
 
-Defined in: [parser.ts:11](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L11)
+Defined in: [parser.ts:11](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L11)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [parser.ts:11](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **combiningClass**: `number`
 
-Defined in: [parser.ts:19](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L19)
+Defined in: [parser.ts:19](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L19)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [parser.ts:19](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **combiningClassName**: `string` \| `null`
 
-Defined in: [parser.ts:20](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L20)
+Defined in: [parser.ts:20](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L20)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [parser.ts:20](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **compositions**: `Record`\<`number`, `number`\>
 
-Defined in: [parser.ts:30](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L30)
+Defined in: [parser.ts:30](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L30)
 
 ***
 
@@ -82,7 +82,7 @@ Defined in: [parser.ts:30](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **decomposition**: `number`[]
 
-Defined in: [parser.ts:29](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L29)
+Defined in: [parser.ts:29](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L29)
 
 ***
 
@@ -90,7 +90,7 @@ Defined in: [parser.ts:29](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **eastAsianWidth**: `string` \| `null`
 
-Defined in: [parser.ts:18](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L18)
+Defined in: [parser.ts:18](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L18)
 
 ***
 
@@ -98,7 +98,7 @@ Defined in: [parser.ts:18](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **folded**: `number`[] \| `null`
 
-Defined in: [parser.ts:27](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L27)
+Defined in: [parser.ts:27](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L27)
 
 ***
 
@@ -106,7 +106,7 @@ Defined in: [parser.ts:27](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **indicPositionalCategory**: `string` \| `null`
 
-Defined in: [parser.ts:36](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L36)
+Defined in: [parser.ts:36](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L36)
 
 ***
 
@@ -114,7 +114,7 @@ Defined in: [parser.ts:36](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **indicSyllabicCategory**: `string` \| `null`
 
-Defined in: [parser.ts:35](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L35)
+Defined in: [parser.ts:35](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L35)
 
 ***
 
@@ -122,7 +122,7 @@ Defined in: [parser.ts:35](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **isCompat**: `boolean`
 
-Defined in: [parser.ts:31](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L31)
+Defined in: [parser.ts:31](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L31)
 
 ***
 
@@ -130,7 +130,7 @@ Defined in: [parser.ts:31](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **isExcluded**: `boolean`
 
-Defined in: [parser.ts:32](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L32)
+Defined in: [parser.ts:32](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L32)
 
 ***
 
@@ -138,7 +138,7 @@ Defined in: [parser.ts:32](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **isoComment**: `string` \| `null`
 
-Defined in: [parser.ts:14](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L14)
+Defined in: [parser.ts:14](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L14)
 
 ***
 
@@ -146,7 +146,7 @@ Defined in: [parser.ts:14](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **joiningGroup**: `string` \| `null`
 
-Defined in: [parser.ts:34](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L34)
+Defined in: [parser.ts:34](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L34)
 
 ***
 
@@ -154,7 +154,7 @@ Defined in: [parser.ts:34](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **joiningType**: `string` \| `null`
 
-Defined in: [parser.ts:33](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L33)
+Defined in: [parser.ts:33](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L33)
 
 ***
 
@@ -162,7 +162,7 @@ Defined in: [parser.ts:33](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **lowercase**: `number`[] \| `null`
 
-Defined in: [parser.ts:25](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L25)
+Defined in: [parser.ts:25](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L25)
 
 ***
 
@@ -170,7 +170,7 @@ Defined in: [parser.ts:25](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **name**: `string`
 
-Defined in: [parser.ts:12](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L12)
+Defined in: [parser.ts:12](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L12)
 
 ***
 
@@ -178,7 +178,7 @@ Defined in: [parser.ts:12](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **NFC\_QC**: `number`
 
-Defined in: [parser.ts:39](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L39)
+Defined in: [parser.ts:39](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L39)
 
 ***
 
@@ -186,7 +186,7 @@ Defined in: [parser.ts:39](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **NFD\_QC**: `number`
 
-Defined in: [parser.ts:37](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L37)
+Defined in: [parser.ts:37](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L37)
 
 ***
 
@@ -194,7 +194,7 @@ Defined in: [parser.ts:37](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **NFKC\_QC**: `number`
 
-Defined in: [parser.ts:40](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L40)
+Defined in: [parser.ts:40](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L40)
 
 ***
 
@@ -202,7 +202,7 @@ Defined in: [parser.ts:40](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **NFKD\_QC**: `number`
 
-Defined in: [parser.ts:38](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L38)
+Defined in: [parser.ts:38](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L38)
 
 ***
 
@@ -210,7 +210,7 @@ Defined in: [parser.ts:38](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **numeric**: `string` \| `null`
 
-Defined in: [parser.ts:23](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L23)
+Defined in: [parser.ts:23](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L23)
 
 ***
 
@@ -218,7 +218,7 @@ Defined in: [parser.ts:23](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **script**: `string` \| `null`
 
-Defined in: [parser.ts:17](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L17)
+Defined in: [parser.ts:17](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L17)
 
 ***
 
@@ -226,7 +226,7 @@ Defined in: [parser.ts:17](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **titlecase**: `number`[] \| `null`
 
-Defined in: [parser.ts:26](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L26)
+Defined in: [parser.ts:26](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L26)
 
 ***
 
@@ -234,7 +234,7 @@ Defined in: [parser.ts:26](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **unicode1Name**: `string` \| `null`
 
-Defined in: [parser.ts:13](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L13)
+Defined in: [parser.ts:13](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L13)
 
 ***
 
@@ -242,4 +242,4 @@ Defined in: [parser.ts:13](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e
 
 > **uppercase**: `number`[] \| `null`
 
-Defined in: [parser.ts:24](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/codepoints/src/parser.ts#L24)
+Defined in: [parser.ts:24](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/codepoints/src/parser.ts#L24)

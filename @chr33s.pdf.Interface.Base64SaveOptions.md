@@ -2,7 +2,7 @@
 
 # Interface: Base64SaveOptions
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:24](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-document-options.ts#L24)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:24](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-document-options.ts#L24)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:24](https://github.com
 
 > `optional` **addDefaultPage**: `boolean`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:19](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-document-options.ts#L19)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:19](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-document-options.ts#L19)
 
 #### Inherited from
 
@@ -26,7 +26,7 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:19](https://github.com
 
 > `optional` **dataUri**: `boolean`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:25](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-document-options.ts#L25)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:25](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-document-options.ts#L25)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:25](https://github.com
 
 > `optional` **objectsPerTick**: `number`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:20](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-document-options.ts#L20)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:20](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-document-options.ts#L20)
 
 #### Inherited from
 
@@ -46,7 +46,7 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:20](https://github.com
 
 > `optional` **updateFieldAppearances**: `boolean`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:21](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-document-options.ts#L21)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:21](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-document-options.ts#L21)
 
 #### Inherited from
 
@@ -58,7 +58,7 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:21](https://github.com
 
 > `optional` **useObjectStreams**: `boolean`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:18](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-document-options.ts#L18)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:18](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-document-options.ts#L18)
 
 #### Inherited from
 

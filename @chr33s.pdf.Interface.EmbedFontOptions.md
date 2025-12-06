@@ -2,7 +2,7 @@
 
 # Interface: EmbedFontOptions
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:42](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-document-options.ts#L42)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:42](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-document-options.ts#L42)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:42](https://github.com
 
 > `optional` **customName**: `string`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:44](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-document-options.ts#L44)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:44](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-document-options.ts#L44)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:44](https://github.com
 
 > `optional` **features**: [`TypeFeatures`](../wiki/@chr33s.pdf-fontkit.Interface.TypeFeatures)
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:45](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-document-options.ts#L45)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:45](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-document-options.ts#L45)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:45](https://github.com
 
 > `optional` **subset**: `boolean`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:43](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/pdf/src/api/pdf-document-options.ts#L43)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:43](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-document-options.ts#L43)

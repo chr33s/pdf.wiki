@@ -2,7 +2,7 @@
 
 # Interface: Glyph
 
-Defined in: [glyph/glyph.ts:98](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L98)
+Defined in: [glyph/glyph.ts:98](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L98)
 
 Glyph objects represent a glyph in the font. They have various properties for accessing metrics and
 the actual vector path the glyph represents, and methods for rendering the glyph to a graphics context.
@@ -21,7 +21,7 @@ on the font format, but they all inherit from this class.
 
 > `protected` **\_font**: `FontLike`
 
-Defined in: [glyph/glyph.ts:102](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L102)
+Defined in: [glyph/glyph.ts:102](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L102)
 
 ***
 
@@ -29,7 +29,7 @@ Defined in: [glyph/glyph.ts:102](https://github.com/chr33s/pdf/blob/a3f95d1bde26
 
 > `protected` **\_metrics**: `GlyphMetrics` \| `null`
 
-Defined in: [glyph/glyph.ts:103](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L103)
+Defined in: [glyph/glyph.ts:103](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L103)
 
 ***
 
@@ -37,7 +37,7 @@ Defined in: [glyph/glyph.ts:103](https://github.com/chr33s/pdf/blob/a3f95d1bde26
 
 > **codePoints**: `number`[]
 
-Defined in: [glyph/glyph.ts:101](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L101)
+Defined in: [glyph/glyph.ts:101](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L101)
 
 ***
 
@@ -45,7 +45,7 @@ Defined in: [glyph/glyph.ts:101](https://github.com/chr33s/pdf/blob/a3f95d1bde26
 
 > **id**: `number`
 
-Defined in: [glyph/glyph.ts:100](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L100)
+Defined in: [glyph/glyph.ts:100](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L100)
 
 ***
 
@@ -53,7 +53,7 @@ Defined in: [glyph/glyph.ts:100](https://github.com/chr33s/pdf/blob/a3f95d1bde26
 
 > **isLigature**: `boolean`
 
-Defined in: [glyph/glyph.ts:105](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L105)
+Defined in: [glyph/glyph.ts:105](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L105)
 
 ***
 
@@ -61,7 +61,7 @@ Defined in: [glyph/glyph.ts:105](https://github.com/chr33s/pdf/blob/a3f95d1bde26
 
 > **isMark**: `boolean`
 
-Defined in: [glyph/glyph.ts:104](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L104)
+Defined in: [glyph/glyph.ts:104](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L104)
 
 ## Accessors
 
@@ -71,7 +71,7 @@ Defined in: [glyph/glyph.ts:104](https://github.com/chr33s/pdf/blob/a3f95d1bde26
 
 > **get** **advanceWidth**(): `number`
 
-Defined in: [glyph/glyph.ts:248](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L248)
+Defined in: [glyph/glyph.ts:248](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L248)
 
 The glyph's advance width computed synchronously from font tables.
 This does not include variation adjustments which may require async operations.
@@ -89,7 +89,7 @@ For variation-aware advance width, use getAdvanceWidth() instead.
 
 > **get** **layers**(): `unknown`[]
 
-Defined in: [glyph/glyph.ts:316](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L316)
+Defined in: [glyph/glyph.ts:316](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L316)
 
 ##### Returns
 
@@ -103,7 +103,7 @@ Defined in: [glyph/glyph.ts:316](https://github.com/chr33s/pdf/blob/a3f95d1bde26
 
 > **get** **ligatureCaretPositions**(): `number`[] \| `null`
 
-Defined in: [glyph/glyph.ts:312](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L312)
+Defined in: [glyph/glyph.ts:312](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L312)
 
 ##### Returns
 
@@ -117,7 +117,7 @@ Defined in: [glyph/glyph.ts:312](https://github.com/chr33s/pdf/blob/a3f95d1bde26
 
 > **get** **name**(): `any`
 
-Defined in: [glyph/glyph.ts:354](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L354)
+Defined in: [glyph/glyph.ts:354](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L354)
 
 The glyph's name
 
@@ -131,7 +131,7 @@ The glyph's name
 
 > **\_getBBox**(): `Promise`\<`BBox`\>
 
-Defined in: [glyph/glyph.ts:128](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L128)
+Defined in: [glyph/glyph.ts:128](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L128)
 
 #### Returns
 
@@ -143,7 +143,7 @@ Defined in: [glyph/glyph.ts:128](https://github.com/chr33s/pdf/blob/a3f95d1bde26
 
 > **\_getCBox**(): `Promise`\<`BBox`\>
 
-Defined in: [glyph/glyph.ts:123](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L123)
+Defined in: [glyph/glyph.ts:123](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L123)
 
 #### Returns
 
@@ -155,7 +155,7 @@ Defined in: [glyph/glyph.ts:123](https://github.com/chr33s/pdf/blob/a3f95d1bde26
 
 > **\_getMetrics**(`cbox?`): `Promise`\<`GlyphMetrics`\>
 
-Defined in: [glyph/glyph.ts:152](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L152)
+Defined in: [glyph/glyph.ts:152](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L152)
 
 #### Parameters
 
@@ -173,7 +173,7 @@ Defined in: [glyph/glyph.ts:152](https://github.com/chr33s/pdf/blob/a3f95d1bde26
 
 > **\_getName**(): `any`
 
-Defined in: [glyph/glyph.ts:324](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L324)
+Defined in: [glyph/glyph.ts:324](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L324)
 
 #### Returns
 
@@ -185,7 +185,7 @@ Defined in: [glyph/glyph.ts:324](https://github.com/chr33s/pdf/blob/a3f95d1bde26
 
 > **\_getPath**(): `Promise`\<`Path`\>
 
-Defined in: [glyph/glyph.ts:119](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L119)
+Defined in: [glyph/glyph.ts:119](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L119)
 
 #### Returns
 
@@ -197,7 +197,7 @@ Defined in: [glyph/glyph.ts:119](https://github.com/chr33s/pdf/blob/a3f95d1bde26
 
 > **\_getTableMetrics**(`table`): `MetricRecord`
 
-Defined in: [glyph/glyph.ts:133](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L133)
+Defined in: [glyph/glyph.ts:133](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L133)
 
 #### Parameters
 
@@ -215,7 +215,7 @@ Defined in: [glyph/glyph.ts:133](https://github.com/chr33s/pdf/blob/a3f95d1bde26
 
 > **getAdvanceHeight**(): `Promise`\<`number`\>
 
-Defined in: [glyph/glyph.ts:280](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L280)
+Defined in: [glyph/glyph.ts:280](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L280)
 
 The glyph's advance height.
 
@@ -229,7 +229,7 @@ The glyph's advance height.
 
 > **getAdvanceWidth**(): `Promise`\<`number`\>
 
-Defined in: [glyph/glyph.ts:259](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L259)
+Defined in: [glyph/glyph.ts:259](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L259)
 
 The glyph's advance width.
 
@@ -243,7 +243,7 @@ The glyph's advance width.
 
 > **getBBox**(): `Promise`\<`BBox`\>
 
-Defined in: [glyph/glyph.ts:220](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L220)
+Defined in: [glyph/glyph.ts:220](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L220)
 
 The glyph's bounding box, i.e. the rectangle that encloses the
 glyph outline as tightly as possible.
@@ -258,7 +258,7 @@ glyph outline as tightly as possible.
 
 > **getBottomBearing**(): `Promise`\<`number`\>
 
-Defined in: [glyph/glyph.ts:308](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L308)
+Defined in: [glyph/glyph.ts:308](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L308)
 
 The glyph's bottom side bearing.
 
@@ -272,7 +272,7 @@ The glyph's bottom side bearing.
 
 > **getCBox**(): `Promise`\<`BBox`\>
 
-Defined in: [glyph/glyph.ts:212](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L212)
+Defined in: [glyph/glyph.ts:212](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L212)
 
 The glyph's control box.
 This is often the same as the bounding box, but is faster to compute.
@@ -292,7 +292,7 @@ for a more detailed description.
 
 > **getHeight**(): `Promise`\<`number`\>
 
-Defined in: [glyph/glyph.ts:273](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L273)
+Defined in: [glyph/glyph.ts:273](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L273)
 
 The glyph's height.
 
@@ -306,7 +306,7 @@ The glyph's height.
 
 > **getImageForSize**(`_size`): `GlyphImage` \| `null`
 
-Defined in: [glyph/glyph.ts:320](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L320)
+Defined in: [glyph/glyph.ts:320](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L320)
 
 #### Parameters
 
@@ -324,7 +324,7 @@ Defined in: [glyph/glyph.ts:320](https://github.com/chr33s/pdf/blob/a3f95d1bde26
 
 > **getLeftBearing**(): `Promise`\<`number`\>
 
-Defined in: [glyph/glyph.ts:287](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L287)
+Defined in: [glyph/glyph.ts:287](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L287)
 
 The glyph's left side bearing.
 
@@ -338,7 +338,7 @@ The glyph's left side bearing.
 
 > **getPath**(): `Promise`\<`Path`\>
 
-Defined in: [glyph/glyph.ts:227](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L227)
+Defined in: [glyph/glyph.ts:227](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L227)
 
 A vector Path object representing the glyph outline.
 
@@ -352,7 +352,7 @@ A vector Path object representing the glyph outline.
 
 > **getRightBearing**(): `Promise`\<`number`\>
 
-Defined in: [glyph/glyph.ts:301](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L301)
+Defined in: [glyph/glyph.ts:301](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L301)
 
 The glyph's right side bearing.
 
@@ -366,7 +366,7 @@ The glyph's right side bearing.
 
 > **getScaledPath**(`size`): `Promise`\<`Path`\>
 
-Defined in: [glyph/glyph.ts:236](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L236)
+Defined in: [glyph/glyph.ts:236](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L236)
 
 Returns a path scaled to the given font size.
 
@@ -386,7 +386,7 @@ Returns a path scaled to the given font size.
 
 > **getTopBearing**(): `Promise`\<`number`\>
 
-Defined in: [glyph/glyph.ts:294](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L294)
+Defined in: [glyph/glyph.ts:294](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L294)
 
 The glyph's top side bearing.
 
@@ -400,7 +400,7 @@ The glyph's top side bearing.
 
 > **getWidth**(): `Promise`\<`number`\>
 
-Defined in: [glyph/glyph.ts:266](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L266)
+Defined in: [glyph/glyph.ts:266](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L266)
 
 The glyph's width.
 
@@ -414,7 +414,7 @@ The glyph's width.
 
 > **render**(`ctx`, `size`): `Promise`\<`void`\>
 
-Defined in: [glyph/glyph.ts:361](https://github.com/chr33s/pdf/blob/a3f95d1bde2645488e18a7908ba2f5cf8837dd25/packages/fontkit/src/glyph/glyph.ts#L361)
+Defined in: [glyph/glyph.ts:361](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/fontkit/src/glyph/glyph.ts#L361)
 
 Renders the glyph to the given graphics context, at the specified font size.
 
