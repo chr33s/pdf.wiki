@@ -2,7 +2,7 @@
 
 # Interface: Padding
 
-Defined in: [crypto/padding.ts:3](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/common/src/crypto/padding.ts#L3)
+Defined in: [crypto/padding.ts:3](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/common/src/crypto/padding.ts#L3)
 
 ## Methods
 
@@ -10,7 +10,7 @@ Defined in: [crypto/padding.ts:3](https://github.com/chr33s/pdf/blob/e05eec3f36e
 
 > **pad**(`data`, `blockSize`): `void`
 
-Defined in: [crypto/padding.ts:4](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/common/src/crypto/padding.ts#L4)
+Defined in: [crypto/padding.ts:4](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/common/src/crypto/padding.ts#L4)
 
 #### Parameters
 
@@ -32,7 +32,7 @@ Defined in: [crypto/padding.ts:4](https://github.com/chr33s/pdf/blob/e05eec3f36e
 
 > **unpad**(`data`): `void`
 
-Defined in: [crypto/padding.ts:5](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/common/src/crypto/padding.ts#L5)
+Defined in: [crypto/padding.ts:5](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/common/src/crypto/padding.ts#L5)
 
 #### Parameters
 

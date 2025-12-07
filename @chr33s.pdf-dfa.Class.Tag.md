@@ -2,7 +2,7 @@
 
 # Class: Tag
 
-Defined in: [nodes.ts:293](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L293)
+Defined in: [nodes.ts:293](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L293)
 
 Represents a tag
 e.g. `a:(a b)`
@@ -17,7 +17,7 @@ e.g. `a:(a b)`
 
 > **new Tag**(`name`): `Tag`
 
-Defined in: [nodes.ts:296](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L296)
+Defined in: [nodes.ts:296](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L296)
 
 #### Parameters
 
@@ -39,7 +39,7 @@ Defined in: [nodes.ts:296](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a
 
 > `readonly` **followpos**: `Set`\<[`PositionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.PositionNode)\>
 
-Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L20)
+Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L20)
 
 #### Inherited from
 
@@ -51,7 +51,7 @@ Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7
 
 > `readonly` **name**: `string`
 
-Defined in: [nodes.ts:294](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L294)
+Defined in: [nodes.ts:294](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L294)
 
 ## Accessors
 
@@ -61,7 +61,7 @@ Defined in: [nodes.ts:294](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a
 
 > **get** **firstpos**(): `Set`\<[`PositionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.PositionNode)\>
 
-Defined in: [nodes.ts:259](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L259)
+Defined in: [nodes.ts:259](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L259)
 
 ##### Returns
 
@@ -79,7 +79,7 @@ Defined in: [nodes.ts:259](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a
 
 > **get** **lastpos**(): `Set`\<[`PositionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.PositionNode)\>
 
-Defined in: [nodes.ts:263](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L263)
+Defined in: [nodes.ts:263](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L263)
 
 ##### Returns
 
@@ -97,7 +97,7 @@ Defined in: [nodes.ts:263](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a
 
 > **get** **nullable**(): `boolean`
 
-Defined in: [nodes.ts:301](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L301)
+Defined in: [nodes.ts:301](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L301)
 
 ##### Returns
 
@@ -113,7 +113,7 @@ Defined in: [nodes.ts:301](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a
 
 > **calcFollowpos**(): `void`
 
-Defined in: [nodes.ts:30](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L30)
+Defined in: [nodes.ts:30](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L30)
 
 #### Returns
 
@@ -129,7 +129,7 @@ Defined in: [nodes.ts:30](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7
 
 > **copy**(): `this`
 
-Defined in: [nodes.ts:305](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L305)
+Defined in: [nodes.ts:305](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L305)
 
 #### Returns
 

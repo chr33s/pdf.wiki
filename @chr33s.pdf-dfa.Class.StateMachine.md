@@ -2,7 +2,7 @@
 
 # Class: StateMachine
 
-Defined in: [state-machine.ts:16](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/state-machine.ts#L16)
+Defined in: [state-machine.ts:16](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/state-machine.ts#L16)
 
 A StateMachine represents a deterministic finite automaton.
 It can perform matches over a sequence of values, similar to a regular expression.
@@ -13,7 +13,7 @@ It can perform matches over a sequence of values, similar to a regular expressio
 
 > **new StateMachine**(`dfa`): `StateMachine`
 
-Defined in: [state-machine.ts:21](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/state-machine.ts#L21)
+Defined in: [state-machine.ts:21](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/state-machine.ts#L21)
 
 #### Parameters
 
@@ -31,7 +31,7 @@ Defined in: [state-machine.ts:21](https://github.com/chr33s/pdf/blob/e05eec3f36e
 
 > `readonly` **accepting**: `boolean`[]
 
-Defined in: [state-machine.ts:18](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/state-machine.ts#L18)
+Defined in: [state-machine.ts:18](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/state-machine.ts#L18)
 
 ***
 
@@ -39,7 +39,7 @@ Defined in: [state-machine.ts:18](https://github.com/chr33s/pdf/blob/e05eec3f36e
 
 > `readonly` **stateTable**: `number`[][]
 
-Defined in: [state-machine.ts:17](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/state-machine.ts#L17)
+Defined in: [state-machine.ts:17](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/state-machine.ts#L17)
 
 ***
 
@@ -47,7 +47,7 @@ Defined in: [state-machine.ts:17](https://github.com/chr33s/pdf/blob/e05eec3f36e
 
 > `readonly` **tags**: `string`[][]
 
-Defined in: [state-machine.ts:19](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/state-machine.ts#L19)
+Defined in: [state-machine.ts:19](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/state-machine.ts#L19)
 
 ## Methods
 
@@ -55,7 +55,7 @@ Defined in: [state-machine.ts:19](https://github.com/chr33s/pdf/blob/e05eec3f36e
 
 > **apply**(`input`, `actions`): `void`
 
-Defined in: [state-machine.ts:81](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/state-machine.ts#L81)
+Defined in: [state-machine.ts:81](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/state-machine.ts#L81)
 
 For each match over the input sequence, action functions matching
 the tag definitions in the input pattern are called with the startIndex,
@@ -81,7 +81,7 @@ readonly `number`[]
 
 > **match**(`input`): `Iterable`\<[`Match`](../wiki/@chr33s.pdf-dfa.TypeAlias.Match)\>
 
-Defined in: [state-machine.ts:31](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/state-machine.ts#L31)
+Defined in: [state-machine.ts:31](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/state-machine.ts#L31)
 
 Returns an iterable object that yields pattern matches over the input sequence.
 Matches are of the form [startIndex, endIndex, tags].

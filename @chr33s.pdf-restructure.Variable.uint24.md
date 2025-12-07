@@ -4,4 +4,4 @@
 
 > `const` **uint24**: [`NumberT`](../wiki/@chr33s.pdf-restructure.Class.NumberT) = `uint24be`
 
-Defined in: [number.ts:45](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/restructure/src/number.ts#L45)
+Defined in: [number.ts:45](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/restructure/src/number.ts#L45)

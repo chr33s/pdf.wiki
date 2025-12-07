@@ -4,7 +4,7 @@
 
 > `const` **FontNames**: `object` = `fontNames`
 
-Defined in: [font.ts:62](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/standard-fonts/src/font.ts#L62)
+Defined in: [font.ts:62](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/standard-fonts/src/font.ts#L62)
 
 ## Type Declaration
 

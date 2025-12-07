@@ -285,24 +285,7 @@ Returns a [stream](https://nodejs.org/api/stream.html) containing the encoded fo
 ## License
 [MIT](https://choosealicense.com/licenses/mit/)
 
-## Interfaces
+## Modules
 
-- [AATFeatures](../wiki/@chr33s.pdf-fontkit.Interface.AATFeatures)
-- [Font](../wiki/@chr33s.pdf-fontkit.Interface.Font)
-- [FontInstance](../wiki/@chr33s.pdf-fontkit.Interface.FontInstance)
-- [Fontkit](../wiki/@chr33s.pdf-fontkit.Interface.Fontkit)
-- [FontkitRegistry](../wiki/@chr33s.pdf-fontkit.Interface.FontkitRegistry)
-- [Glyph](../wiki/@chr33s.pdf-fontkit.Interface.Glyph)
-- [GlyphRun](../wiki/@chr33s.pdf-fontkit.Interface.GlyphRun)
-- [OpenTypeFeatures](../wiki/@chr33s.pdf-fontkit.Interface.OpenTypeFeatures)
-- [Subset](../wiki/@chr33s.pdf-fontkit.Interface.Subset)
-- [TypeFeatures](../wiki/@chr33s.pdf-fontkit.Interface.TypeFeatures)
-
-## Type Aliases
-
-- [BoundingBox](../wiki/@chr33s.pdf-fontkit.TypeAlias.BoundingBox)
-- [GlyphPosition](../wiki/@chr33s.pdf-fontkit.TypeAlias.GlyphPosition)
-
-## Variables
-
-- [default](../wiki/@chr33s.pdf-fontkit.Variable.default)
+- [](@chr33s.pdf-fontkit..md)
+- [bundle](../wiki/@chr33s.pdf-fontkit.bundle)
