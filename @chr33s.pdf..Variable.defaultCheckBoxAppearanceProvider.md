@@ -4,4 +4,4 @@
 
 > `const` **defaultCheckBoxAppearanceProvider**: [`AppearanceProviderFor`](../wiki/@chr33s.pdf..TypeAlias.AppearanceProviderFor)\<[`PDFCheckBox`](../wiki/@chr33s.pdf..Class.PDFCheckBox)\>
 
-Defined in: [packages/pdf/src/api/form/appearances.ts:161](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/appearances.ts#L161)
+Defined in: [packages/pdf/src/api/form/appearances.ts:161](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/appearances.ts#L161)

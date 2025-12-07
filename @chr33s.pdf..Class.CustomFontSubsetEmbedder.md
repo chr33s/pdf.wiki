@@ -2,7 +2,7 @@
 
 # Class: CustomFontSubsetEmbedder
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-subset-embedder.ts:12](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-subset-embedder.ts#L12)
+Defined in: [packages/pdf/src/core/embedders/custom-font-subset-embedder.ts:12](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-subset-embedder.ts#L12)
 
 A note of thanks to the developers of https://github.com/foliojs/pdfkit, as
 this class borrows from:
@@ -18,7 +18,7 @@ this class borrows from:
 
 > `protected` **baseFontName**: `string`
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:34](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-embedder.ts#L34)
+Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:34](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-embedder.ts#L34)
 
 #### Inherited from
 
@@ -30,7 +30,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:34](https:/
 
 > `readonly` **customName**: `string` \| `undefined`
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:31](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-embedder.ts#L31)
+Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:31](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-embedder.ts#L31)
 
 #### Inherited from
 
@@ -42,7 +42,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:31](https:/
 
 > `readonly` **font**: [`Font`](../wiki/@chr33s.pdf-fontkit..Interface.Font)
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:27](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-embedder.ts#L27)
+Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:27](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-embedder.ts#L27)
 
 #### Inherited from
 
@@ -54,7 +54,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:27](https:/
 
 > `readonly` **fontData**: `Uint8Array`
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:29](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-embedder.ts#L29)
+Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:29](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-embedder.ts#L29)
 
 #### Inherited from
 
@@ -66,7 +66,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:29](https:/
 
 > `readonly` **fontFeatures**: [`TypeFeatures`](../wiki/@chr33s.pdf-fontkit..Interface.TypeFeatures) \| `undefined`
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:32](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-embedder.ts#L32)
+Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:32](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-embedder.ts#L32)
 
 #### Inherited from
 
@@ -78,7 +78,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:32](https:/
 
 > `readonly` **fontName**: `string`
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:30](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-embedder.ts#L30)
+Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:30](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-embedder.ts#L30)
 
 #### Inherited from
 
@@ -90,7 +90,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:30](https:/
 
 > `protected` **glyphCache**: [`Cache`](../wiki/@chr33s.pdf..Class.Cache)\<[`Glyph`](../wiki/@chr33s.pdf-fontkit..Interface.Glyph)[]\>
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:35](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-embedder.ts#L35)
+Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:35](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-embedder.ts#L35)
 
 #### Inherited from
 
@@ -102,7 +102,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:35](https:/
 
 > `readonly` **scale**: `number`
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:28](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-embedder.ts#L28)
+Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:28](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-embedder.ts#L28)
 
 #### Inherited from
 
@@ -114,7 +114,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:28](https:/
 
 > `protected` **computeWidths**(): (`number` \| `number`[])[]
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:197](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-embedder.ts#L197)
+Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:201](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-embedder.ts#L201)
 
 #### Returns
 
@@ -130,7 +130,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:197](https:
 
 > `protected` **embedCIDFontDict**(`context`): `Promise`\<[`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef)\>
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:128](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-embedder.ts#L128)
+Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:132](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-embedder.ts#L132)
 
 #### Parameters
 
@@ -152,7 +152,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:128](https:
 
 > `protected` **embedFontDescriptor**(`context`): `Promise`\<[`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef)\>
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:148](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-embedder.ts#L148)
+Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:152](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-embedder.ts#L152)
 
 #### Parameters
 
@@ -174,7 +174,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:148](https:
 
 > `protected` **embedFontDict**(`context`, `ref?`): `Promise`\<[`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef)\>
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:103](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-embedder.ts#L103)
+Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:107](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-embedder.ts#L107)
 
 #### Parameters
 
@@ -200,7 +200,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:103](https:
 
 > `protected` **embedFontStream**(`context`): `Promise`\<[`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef)\>
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:180](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-embedder.ts#L180)
+Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:184](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-embedder.ts#L184)
 
 #### Parameters
 
@@ -222,7 +222,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:180](https:
 
 > **embedIntoContext**(`context`, `ref?`): `Promise`\<[`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef)\>
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:98](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-embedder.ts#L98)
+Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:102](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-embedder.ts#L102)
 
 #### Parameters
 
@@ -248,7 +248,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:98](https:/
 
 > `protected` **embedUnicodeCmap**(`context`): `Promise`\<[`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef)\>
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:187](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-embedder.ts#L187)
+Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:191](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-embedder.ts#L191)
 
 #### Parameters
 
@@ -266,11 +266,33 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:187](https:
 
 ***
 
+### encodeGlyphs()
+
+> **encodeGlyphs**(`glyphs`): `number`[]
+
+Defined in: [packages/pdf/src/core/embedders/custom-font-subset-embedder.ts:47](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-subset-embedder.ts#L47)
+
+#### Parameters
+
+##### glyphs
+
+[`Glyph`](../wiki/@chr33s.pdf-fontkit..Interface.Glyph)[]
+
+#### Returns
+
+`number`[]
+
+#### Overrides
+
+[`CustomFontEmbedder`](../wiki/@chr33s.pdf..Class.CustomFontEmbedder).[`encodeGlyphs`](../wiki/@chr33s.pdf..Class.CustomFontEmbedder#encodeglyphs)
+
+***
+
 ### encodeText()
 
 > **encodeText**(`text`): `Promise`\<[`PDFHexString`](../wiki/@chr33s.pdf..Class.PDFHexString)\>
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-subset-embedder.ts:41](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-subset-embedder.ts#L41)
+Defined in: [packages/pdf/src/core/embedders/custom-font-subset-embedder.ts:41](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-subset-embedder.ts#L41)
 
 Encode the JavaScript string into this font. (JavaScript encodes strings in
 Unicode, but embedded fonts use their own custom encodings)
@@ -295,7 +317,7 @@ Unicode, but embedded fonts use their own custom encodings)
 
 > `protected` **glyphId**(`glyph?`): `number`
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-subset-embedder.ts:63](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-subset-embedder.ts#L63)
+Defined in: [packages/pdf/src/core/embedders/custom-font-subset-embedder.ts:68](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-subset-embedder.ts#L68)
 
 #### Parameters
 
@@ -317,7 +339,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-subset-embedder.ts:63](
 
 > **heightOfFontAtSize**(`size`, `options`): `number`
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:78](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-embedder.ts#L78)
+Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:82](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-embedder.ts#L82)
 
 #### Parameters
 
@@ -345,7 +367,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:78](https:/
 
 > `protected` **isCFF**(): `boolean`
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-subset-embedder.ts:59](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-subset-embedder.ts#L59)
+Defined in: [packages/pdf/src/core/embedders/custom-font-subset-embedder.ts:64](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-subset-embedder.ts#L64)
 
 #### Returns
 
@@ -361,7 +383,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-subset-embedder.ts:59](
 
 > `protected` **serializeFont**(): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-subset-embedder.ts:67](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-subset-embedder.ts#L67)
+Defined in: [packages/pdf/src/core/embedders/custom-font-subset-embedder.ts:72](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-subset-embedder.ts#L72)
 
 #### Returns
 
@@ -377,7 +399,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-subset-embedder.ts:67](
 
 > **sizeOfFontAtHeight**(`height`): `number`
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:91](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-embedder.ts#L91)
+Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:95](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-embedder.ts#L95)
 
 #### Parameters
 
@@ -399,7 +421,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:91](https:/
 
 > **widthOfTextAtSize**(`text`, `size`): `Promise`\<`number`\>
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:66](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-embedder.ts#L66)
+Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:70](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-embedder.ts#L70)
 
 #### Parameters
 
@@ -425,7 +447,7 @@ Defined in: [packages/pdf/src/core/embedders/custom-font-embedder.ts:66](https:/
 
 > `static` **for**(`fontkit`, `fontData`, `customFontName?`, `fontFeatures?`): `Promise`\<`CustomFontSubsetEmbedder`\>
 
-Defined in: [packages/pdf/src/core/embedders/custom-font-subset-embedder.ts:13](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/custom-font-subset-embedder.ts#L13)
+Defined in: [packages/pdf/src/core/embedders/custom-font-subset-embedder.ts:13](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/custom-font-subset-embedder.ts#L13)
 
 #### Parameters
 

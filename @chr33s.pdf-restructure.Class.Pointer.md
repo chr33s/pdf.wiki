@@ -2,7 +2,7 @@
 
 # Class: Pointer
 
-Defined in: [pointer.ts:16](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/pointer.ts#L16)
+Defined in: [pointer.ts:16](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/pointer.ts#L16)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [pointer.ts:16](https://github.com/chr33s/pdf/blob/29ddc0bab334768ca
 
 > **new Pointer**(`offsetType`, `type`, `options`): `Pointer`
 
-Defined in: [pointer.ts:23](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/pointer.ts#L23)
+Defined in: [pointer.ts:23](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/pointer.ts#L23)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [pointer.ts:23](https://github.com/chr33s/pdf/blob/29ddc0bab334768ca
 
 > **offsetType**: `any`
 
-Defined in: [pointer.ts:21](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/pointer.ts#L21)
+Defined in: [pointer.ts:21](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/pointer.ts#L21)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [pointer.ts:21](https://github.com/chr33s/pdf/blob/29ddc0bab334768ca
 
 > **options**: `Required`\<`Omit`\<[`PointerOptions`](../wiki/@chr33s.pdf-restructure.Interface.PointerOptions), `"relativeTo"`\>\> & `object`
 
-Defined in: [pointer.ts:17](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/pointer.ts#L17)
+Defined in: [pointer.ts:17](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/pointer.ts#L17)
 
 #### Type Declaration
 
@@ -66,7 +66,7 @@ Defined in: [pointer.ts:17](https://github.com/chr33s/pdf/blob/29ddc0bab334768ca
 
 > **type**: `any`
 
-Defined in: [pointer.ts:20](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/pointer.ts#L20)
+Defined in: [pointer.ts:20](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/pointer.ts#L20)
 
 ## Methods
 
@@ -74,7 +74,7 @@ Defined in: [pointer.ts:20](https://github.com/chr33s/pdf/blob/29ddc0bab334768ca
 
 > **decode**(`stream`, `ctx`): `any`
 
-Defined in: [pointer.ts:49](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/pointer.ts#L49)
+Defined in: [pointer.ts:49](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/pointer.ts#L49)
 
 #### Parameters
 
@@ -96,7 +96,7 @@ Defined in: [pointer.ts:49](https://github.com/chr33s/pdf/blob/29ddc0bab334768ca
 
 > **encode**(`stream`, `val`, `ctx`): `void`
 
-Defined in: [pointer.ts:142](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/pointer.ts#L142)
+Defined in: [pointer.ts:142](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/pointer.ts#L142)
 
 #### Parameters
 
@@ -122,7 +122,7 @@ Defined in: [pointer.ts:142](https://github.com/chr33s/pdf/blob/29ddc0bab334768c
 
 > **fromBuffer**(`buffer`): `any`
 
-Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/base.ts#L5)
+Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/base.ts#L5)
 
 #### Parameters
 
@@ -144,7 +144,7 @@ Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3e
 
 > **size**(`val?`, `ctx?`): `number`
 
-Defined in: [pointer.ts:108](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/pointer.ts#L108)
+Defined in: [pointer.ts:108](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/pointer.ts#L108)
 
 #### Parameters
 
@@ -166,7 +166,7 @@ Defined in: [pointer.ts:108](https://github.com/chr33s/pdf/blob/29ddc0bab334768c
 
 > **toBuffer**(`value`): `Uint8Array`
 
-Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/base.ts#L10)
+Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/base.ts#L10)
 
 #### Parameters
 

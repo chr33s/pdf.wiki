@@ -640,6 +640,12 @@ Re-exports [EmbedFontOptions](../wiki/@chr33s.pdf..Interface.EmbedFontOptions)
 
 ***
 
+### EncodedText
+
+Re-exports [EncodedText](../wiki/@chr33s.pdf..TypeAlias.EncodedText)
+
+***
+
 ### EncryptedPDFError
 
 Re-exports [EncryptedPDFError](../wiki/@chr33s.pdf..Class.EncryptedPDFError)
@@ -1969,6 +1975,12 @@ Re-exports [setWordSpacing](../wiki/@chr33s.pdf..Function.setWordSpacing)
 ### showText
 
 Re-exports [showText](../wiki/@chr33s.pdf..Function.showText)
+
+***
+
+### showTextAdjusted
+
+Re-exports [showTextAdjusted](../wiki/@chr33s.pdf..Function.showTextAdjusted)
 
 ***
 

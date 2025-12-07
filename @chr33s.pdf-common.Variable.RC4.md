@@ -4,4 +4,4 @@
 
 > `const` **RC4**: `RC4Static`
 
-Defined in: [crypto/rc4.ts:60](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/common/src/crypto/rc4.ts#L60)
+Defined in: [crypto/rc4.ts:60](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/common/src/crypto/rc4.ts#L60)

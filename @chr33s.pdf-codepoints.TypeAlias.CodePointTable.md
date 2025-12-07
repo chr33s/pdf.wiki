@@ -4,4 +4,4 @@
 
 > **CodePointTable** = ([`CodePoint`](../wiki/@chr33s.pdf-codepoints.Interface.CodePoint) \| `undefined`)[]
 
-Defined in: [parser.ts:43](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/codepoints/src/parser.ts#L43)
+Defined in: [parser.ts:43](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/codepoints/src/parser.ts#L43)

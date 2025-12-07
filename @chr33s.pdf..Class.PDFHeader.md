@@ -2,7 +2,7 @@
 
 # Class: PDFHeader
 
-Defined in: [packages/pdf/src/core/document/pdf-header.ts:4](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/document/pdf-header.ts#L4)
+Defined in: [packages/pdf/src/core/document/pdf-header.ts:4](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/document/pdf-header.ts#L4)
 
 ## Methods
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/core/document/pdf-header.ts:4](https://github.com/
 
 > **copyBytesInto**(`buffer`, `offset`): `number`
 
-Defined in: [packages/pdf/src/core/document/pdf-header.ts:28](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/document/pdf-header.ts#L28)
+Defined in: [packages/pdf/src/core/document/pdf-header.ts:28](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/document/pdf-header.ts#L28)
 
 #### Parameters
 
@@ -32,7 +32,7 @@ Defined in: [packages/pdf/src/core/document/pdf-header.ts:28](https://github.com
 
 > **getVersionString**(): `string`
 
-Defined in: [packages/pdf/src/core/document/pdf-header.ts:15](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/document/pdf-header.ts#L15)
+Defined in: [packages/pdf/src/core/document/pdf-header.ts:15](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/document/pdf-header.ts#L15)
 
 #### Returns
 
@@ -44,7 +44,7 @@ Defined in: [packages/pdf/src/core/document/pdf-header.ts:15](https://github.com
 
 > **sizeInBytes**(): `number`
 
-Defined in: [packages/pdf/src/core/document/pdf-header.ts:24](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/document/pdf-header.ts#L24)
+Defined in: [packages/pdf/src/core/document/pdf-header.ts:24](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/document/pdf-header.ts#L24)
 
 #### Returns
 
@@ -56,7 +56,7 @@ Defined in: [packages/pdf/src/core/document/pdf-header.ts:24](https://github.com
 
 > **toString**(): `string`
 
-Defined in: [packages/pdf/src/core/document/pdf-header.ts:19](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/document/pdf-header.ts#L19)
+Defined in: [packages/pdf/src/core/document/pdf-header.ts:19](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/document/pdf-header.ts#L19)
 
 #### Returns
 
@@ -68,7 +68,7 @@ Defined in: [packages/pdf/src/core/document/pdf-header.ts:19](https://github.com
 
 > `static` **forVersion**(`major`, `minor`): `PDFHeader`
 
-Defined in: [packages/pdf/src/core/document/pdf-header.ts:5](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/document/pdf-header.ts#L5)
+Defined in: [packages/pdf/src/core/document/pdf-header.ts:5](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/document/pdf-header.ts#L5)
 
 #### Parameters
 

@@ -2,7 +2,7 @@
 
 # Class: PDFDocument
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:102](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L102)
+Defined in: [packages/pdf/src/api/pdf-document.ts:102](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L102)
 
 Represents a PDF document.
 
@@ -12,7 +12,7 @@ Represents a PDF document.
 
 > `readonly` **catalog**: [`PDFCatalog`](../wiki/@chr33s.pdf..Class.PDFCatalog)
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:220](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L220)
+Defined in: [packages/pdf/src/api/pdf-document.ts:220](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L220)
 
 The catalog of this document.
 
@@ -22,7 +22,7 @@ The catalog of this document.
 
 > `readonly` **context**: [`PDFContext`](../wiki/@chr33s.pdf..Class.PDFContext)
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:217](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L217)
+Defined in: [packages/pdf/src/api/pdf-document.ts:217](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L217)
 
 The low-level context of this document.
 
@@ -32,7 +32,7 @@ The low-level context of this document.
 
 > **defaultWordBreaks**: `string`[]
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:226](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L226)
+Defined in: [packages/pdf/src/api/pdf-document.ts:226](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L226)
 
 The default word breaks used in PDFPage.drawText
 
@@ -42,7 +42,7 @@ The default word breaks used in PDFPage.drawText
 
 > `readonly` **isEncrypted**: `boolean`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:223](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L223)
+Defined in: [packages/pdf/src/api/pdf-document.ts:223](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L223)
 
 Whether or not this document is encrypted.
 
@@ -52,7 +52,7 @@ Whether or not this document is encrypted.
 
 > **addJavaScript**(`name`, `script`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:854](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L854)
+Defined in: [packages/pdf/src/api/pdf-document.ts:854](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L854)
 
 Add JavaScript to this document. The supplied `script` is executed when the
 document is opened. The `script` can be used to perform some operation
@@ -95,7 +95,7 @@ for details.
 
 > **addPage**(`page?`): [`PDFPage`](../wiki/@chr33s.pdf..Class.PDFPage)
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:693](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L693)
+Defined in: [packages/pdf/src/api/pdf-document.ts:693](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L693)
 
 Add a page to the end of this document. This method accepts three
 different value types for the `page` parameter:
@@ -142,7 +142,7 @@ The newly created (or existing) page.
 
 > **attach**(`attachment`, `name`, `options`): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:918](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L918)
+Defined in: [packages/pdf/src/api/pdf-document.ts:918](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L918)
 
 Add an attachment to this document. Attachments are visible in the
 "Attachments" panel of Adobe Acrobat and some other PDF readers. Any
@@ -220,7 +220,7 @@ Resolves when the attachment is complete.
 
 > **copy**(): `Promise`\<`PDFDocument`\>
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:795](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L795)
+Defined in: [packages/pdf/src/api/pdf-document.ts:795](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L795)
 
 Get a copy of this document.
 
@@ -245,7 +245,7 @@ Resolves with a copy this document.
 
 > **copyPages**(`srcDoc`, `indices`): `Promise`\<[`PDFPage`](../wiki/@chr33s.pdf..Class.PDFPage)[]\>
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:767](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L767)
+Defined in: [packages/pdf/src/api/pdf-document.ts:767](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L767)
 
 Copy pages from a source document into this document. Allows pages to be
 copied between different [[PDFDocument]] instances. For example:
@@ -283,7 +283,7 @@ Resolves with an array of pages copied into this document.
 
 > **detach**(`name`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:1064](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L1064)
+Defined in: [packages/pdf/src/api/pdf-document.ts:1064](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L1064)
 
 #### Parameters
 
@@ -301,7 +301,7 @@ Defined in: [packages/pdf/src/api/pdf-document.ts:1064](https://github.com/chr33
 
 > **embedFont**(`font`, `options`): `Promise`\<[`PDFFont`](../wiki/@chr33s.pdf..Class.PDFFont)\>
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:1135](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L1135)
+Defined in: [packages/pdf/src/api/pdf-document.ts:1135](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L1135)
 
 Embed a font into this document. The input data can be provided in multiple
 formats:
@@ -357,7 +357,7 @@ Resolves with the embedded font.
 
 > **embedJpg**(`jpg`): `Promise`\<[`PDFImage`](../wiki/@chr33s.pdf..Class.PDFImage)\>
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:1217](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L1217)
+Defined in: [packages/pdf/src/api/pdf-document.ts:1217](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L1217)
 
 Embed a JPEG image into this document. The input data can be provided in
 multiple formats:
@@ -403,7 +403,7 @@ Resolves with the embedded image.
 
 > **embedPage**(`page`, `boundingBox?`, `transformationMatrix?`): `Promise`\<[`PDFEmbeddedPage`](../wiki/@chr33s.pdf..Class.PDFEmbeddedPage)\>
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:1353](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L1353)
+Defined in: [packages/pdf/src/api/pdf-document.ts:1353](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L1353)
 
 Embed a single PDF page into this document.
 
@@ -458,7 +458,7 @@ Resolves with the embedded pdf page.
 
 > **embedPages**(`pages`, `boundingBoxes`, `transformationMatrices`): `Promise`\<[`PDFEmbeddedPage`](../wiki/@chr33s.pdf..Class.PDFEmbeddedPage)[]\>
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:1388](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L1388)
+Defined in: [packages/pdf/src/api/pdf-document.ts:1388](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L1388)
 
 Embed one or more PDF pages into this document.
 
@@ -509,7 +509,7 @@ Resolves with an array of the embedded pdf pages.
 
 > **embedPdf**(`pdf`, `indices`): `Promise`\<[`PDFEmbeddedPage`](../wiki/@chr33s.pdf..Class.PDFEmbeddedPage)[]\>
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:1310](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L1310)
+Defined in: [packages/pdf/src/api/pdf-document.ts:1310](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L1310)
 
 Embed one or more PDF pages into this document.
 
@@ -548,7 +548,7 @@ Resolves with an array of the embedded pages.
 
 > **embedPng**(`png`): `Promise`\<[`PDFImage`](../wiki/@chr33s.pdf..Class.PDFImage)\>
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:1256](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L1256)
+Defined in: [packages/pdf/src/api/pdf-document.ts:1256](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L1256)
 
 Embed a PNG image into this document. The input data can be provided in
 multiple formats:
@@ -594,7 +594,7 @@ Resolves with the embedded image.
 
 > **embedStandardFont**(`font`, `customName?`): `Promise`\<[`PDFFont`](../wiki/@chr33s.pdf..Class.PDFFont)\>
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:1173](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L1173)
+Defined in: [packages/pdf/src/api/pdf-document.ts:1173](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L1173)
 
 Embed a standard font into this document.
 For example:
@@ -625,7 +625,7 @@ The embedded font.
 
 > **embedSvg**(`svg`): `Promise`\<[`PDFSvg`](../wiki/@chr33s.pdf..Class.PDFSvg)\>
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:1266](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L1266)
+Defined in: [packages/pdf/src/api/pdf-document.ts:1266](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L1266)
 
 #### Parameters
 
@@ -643,7 +643,7 @@ Defined in: [packages/pdf/src/api/pdf-document.ts:1266](https://github.com/chr33
 
 > **encrypt**(`options`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:1429](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L1429)
+Defined in: [packages/pdf/src/api/pdf-document.ts:1429](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L1429)
 
 #### Parameters
 
@@ -661,7 +661,7 @@ Defined in: [packages/pdf/src/api/pdf-document.ts:1429](https://github.com/chr33
 
 > **findPageForAnnotationRef**(`ref`): [`PDFPage`](../wiki/@chr33s.pdf..Class.PDFPage) \| `undefined`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:1514](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L1514)
+Defined in: [packages/pdf/src/api/pdf-document.ts:1514](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L1514)
 
 #### Parameters
 
@@ -679,7 +679,7 @@ Defined in: [packages/pdf/src/api/pdf-document.ts:1514](https://github.com/chr33
 
 > **flush**(): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:1443](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L1443)
+Defined in: [packages/pdf/src/api/pdf-document.ts:1443](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L1443)
 
 > **NOTE:** You shouldn't need to call this method directly. The [[save]]
 > and [[saveAsBase64]] methods will automatically ensure that all embedded
@@ -700,7 +700,7 @@ Resolves when the flush is complete.
 
 > **getAttachments**(): `PDFAttachment`[]
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:1057](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L1057)
+Defined in: [packages/pdf/src/api/pdf-document.ts:1057](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L1057)
 
 Get all attachments that are embedded in this document.
 
@@ -716,7 +716,7 @@ Array of attachments with name and data
 
 > **getAuthor**(): `string` \| `undefined`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:333](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L333)
+Defined in: [packages/pdf/src/api/pdf-document.ts:333](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L333)
 
 Get this document's author metadata. The author appears in the
 "Document Properties" section of most PDF readers. For example:
@@ -736,7 +736,7 @@ A string containing the author of this document, if it has one.
 
 > **getCreationDate**(): `Date` \| `undefined`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:425](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L425)
+Defined in: [packages/pdf/src/api/pdf-document.ts:425](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L425)
 
 Get this document's creation date metadata. The creation date appears in
 the "Document Properties" section of most PDF readers. For example:
@@ -757,7 +757,7 @@ A Date containing the creation date of this document,
 
 > **getCreator**(): `string` \| `undefined`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:378](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L378)
+Defined in: [packages/pdf/src/api/pdf-document.ts:378](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L378)
 
 Get this document's creator metadata. The creator appears in the
 "Document Properties" section of most PDF readers. For example:
@@ -777,7 +777,7 @@ A string containing the creator of this document, if it has one.
 
 > **getForm**(): [`PDFForm`](../wiki/@chr33s.pdf..Class.PDFForm)
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:301](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L301)
+Defined in: [packages/pdf/src/api/pdf-document.ts:301](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L301)
 
 Get the [[PDFForm]] containing all interactive fields for this document.
 For example:
@@ -803,7 +803,7 @@ The form for this document.
 
 > **getKeywords**(): `string` \| `undefined`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:363](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L363)
+Defined in: [packages/pdf/src/api/pdf-document.ts:363](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L363)
 
 Get this document's keywords metadata. The keywords appear in the
 "Document Properties" section of most PDF readers. For example:
@@ -823,7 +823,7 @@ A string containing the keywords of this document, if it has any.
 
 > **getLanguage**(): `string` \| `undefined`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:409](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L409)
+Defined in: [packages/pdf/src/api/pdf-document.ts:409](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L409)
 
 Get this document's language metadata. The language appears in the
 "Document Properties" section of most PDF readers. For example:
@@ -844,7 +844,7 @@ A string containing the RFC 3066 _Language-Tag_ of this document,
 
 > **getModificationDate**(): `Date` \| `undefined`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:442](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L442)
+Defined in: [packages/pdf/src/api/pdf-document.ts:442](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L442)
 
 Get this document's modification date metadata. The modification date
 appears in the "Document Properties" section of most PDF readers.
@@ -866,7 +866,7 @@ A Date containing the modification date of this document,
 
 > **getPage**(`index`): [`PDFPage`](../wiki/@chr33s.pdf..Class.PDFPage)
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:620](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L620)
+Defined in: [packages/pdf/src/api/pdf-document.ts:620](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L620)
 
 Get the page rendered at a particular `index` of the document. For example:
 ```js
@@ -893,7 +893,7 @@ The [[PDFPage]] rendered at the given `index` of the document.
 
 > **getPageCount**(): `number`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:590](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L590)
+Defined in: [packages/pdf/src/api/pdf-document.ts:590](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L590)
 
 Get the number of pages contained in this document. For example:
 ```js
@@ -912,7 +912,7 @@ The number of pages in this document.
 
 > **getPageIndices**(): `number`[]
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:641](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L641)
+Defined in: [packages/pdf/src/api/pdf-document.ts:641](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L641)
 
 Get an array of indices for all the pages contained in this document. The
 array will contain a range of integers from
@@ -939,7 +939,7 @@ An array of indices for all pages contained in this document.
 
 > **getPages**(): [`PDFPage`](../wiki/@chr33s.pdf..Class.PDFPage)[]
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:607](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L607)
+Defined in: [packages/pdf/src/api/pdf-document.ts:607](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L607)
 
 Get an array of all the pages contained in this document. The pages are
 stored in the array in the same order that they are rendered in the
@@ -963,7 +963,7 @@ An array of all the pages contained in this document.
 
 > **getProducer**(): `string` \| `undefined`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:393](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L393)
+Defined in: [packages/pdf/src/api/pdf-document.ts:393](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L393)
 
 Get this document's producer metadata. The producer appears in the
 "Document Properties" section of most PDF readers. For example:
@@ -983,7 +983,7 @@ A string containing the producer of this document, if it has one.
 
 > **getSubject**(): `string` \| `undefined`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:348](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L348)
+Defined in: [packages/pdf/src/api/pdf-document.ts:348](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L348)
 
 Get this document's subject metadata. The subject appears in the
 "Document Properties" section of most PDF readers. For example:
@@ -1003,7 +1003,7 @@ A string containing the subject of this document, if it has one.
 
 > **getTitle**(): `string` \| `undefined`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:318](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L318)
+Defined in: [packages/pdf/src/api/pdf-document.ts:318](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L318)
 
 Get this document's title metadata. The title appears in the
 "Document Properties" section of most PDF readers. For example:
@@ -1023,7 +1023,7 @@ A string containing the title of this document, if it has one.
 
 > **insertPage**(`index`, `page?`): [`PDFPage`](../wiki/@chr33s.pdf..Class.PDFPage)
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:728](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L728)
+Defined in: [packages/pdf/src/api/pdf-document.ts:728](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L728)
 
 Insert a page at a given index within this document. This method accepts
 three different value types for the `page` parameter:
@@ -1074,7 +1074,7 @@ The newly created (or existing) page.
 
 > **registerFontkit**(`fontkit`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:283](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L283)
+Defined in: [packages/pdf/src/api/pdf-document.ts:283](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L283)
 
 Register a fontkit instance. This must be done before custom fonts can
 be embedded. See [here](https://github.com/Hopding/pdf/tree/master#fontkit-installation)
@@ -1107,7 +1107,7 @@ pdfDoc.registerFontkit(fontkit)
 
 > **removePage**(`index`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:655](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L655)
+Defined in: [packages/pdf/src/api/pdf-document.ts:655](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L655)
 
 Remove the page at a given index from this document. For example:
 ```js
@@ -1134,7 +1134,7 @@ in the document.
 
 > **save**(`options`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:1466](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L1466)
+Defined in: [packages/pdf/src/api/pdf-document.ts:1466](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L1466)
 
 Serialize this document to an array of bytes making up a PDF file.
 For example:
@@ -1166,7 +1166,7 @@ Resolves with the bytes of the serialized document.
 
 > **saveAsBase64**(`options`): `Promise`\<`string`\>
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:1506](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L1506)
+Defined in: [packages/pdf/src/api/pdf-document.ts:1506](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L1506)
 
 Serialize this document to a base64 encoded string or data URI making up a
 PDF file. For example:
@@ -1197,7 +1197,7 @@ Resolves with a base64 encoded string or data URI of the
 
 > **setAuthor**(`author`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:483](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L483)
+Defined in: [packages/pdf/src/api/pdf-document.ts:483](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L483)
 
 Set this document's author metadata. The author will appear in the
 "Document Properties" section of most PDF readers. For example:
@@ -1221,7 +1221,7 @@ pdfDoc.setAuthor('Humpty Dumpty')
 
 > **setCreationDate**(`creationDate`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:563](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L563)
+Defined in: [packages/pdf/src/api/pdf-document.ts:563](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L563)
 
 Set this document's creation date metadata. The creation date will appear
 in the "Document Properties" section of most PDF readers. For example:
@@ -1245,7 +1245,7 @@ pdfDoc.setCreationDate(new Date())
 
 > **setCreator**(`creator`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:522](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L522)
+Defined in: [packages/pdf/src/api/pdf-document.ts:522](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L522)
 
 Set this document's creator metadata. The creator will appear in the
 "Document Properties" section of most PDF readers. For example:
@@ -1269,7 +1269,7 @@ pdfDoc.setCreator('PDF App 9000 🤖')
 
 > **setKeywords**(`keywords`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:509](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L509)
+Defined in: [packages/pdf/src/api/pdf-document.ts:509](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L509)
 
 Set this document's keyword metadata. These keywords will appear in the
 "Document Properties" section of most PDF readers. For example:
@@ -1293,7 +1293,7 @@ pdfDoc.setKeywords(['eggs', 'wall', 'fall', 'king', 'horses', 'men'])
 
 > **setLanguage**(`language`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:550](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L550)
+Defined in: [packages/pdf/src/api/pdf-document.ts:550](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L550)
 
 Set this document's language metadata. The language will appear in the
 "Document Properties" section of some PDF readers. For example:
@@ -1319,7 +1319,7 @@ pdfDoc.setLanguage('en-us')
 
 > **setModificationDate**(`modificationDate`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:577](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L577)
+Defined in: [packages/pdf/src/api/pdf-document.ts:577](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L577)
 
 Set this document's modification date metadata. The modification date will
 appear in the "Document Properties" section of most PDF readers. For
@@ -1344,7 +1344,7 @@ pdfDoc.setModificationDate(new Date())
 
 > **setProducer**(`producer`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:535](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L535)
+Defined in: [packages/pdf/src/api/pdf-document.ts:535](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L535)
 
 Set this document's producer metadata. The producer will appear in the
 "Document Properties" section of most PDF readers. For example:
@@ -1368,7 +1368,7 @@ pdfDoc.setProducer('PDF App 9000 🤖')
 
 > **setSubject**(`subject`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:496](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L496)
+Defined in: [packages/pdf/src/api/pdf-document.ts:496](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L496)
 
 Set this document's subject metadata. The subject will appear in the
 "Document Properties" section of most PDF readers. For example:
@@ -1392,7 +1392,7 @@ pdfDoc.setSubject('📘 An Epic Tale of Woe 📖')
 
 > **setTitle**(`title`, `options?`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:464](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L464)
+Defined in: [packages/pdf/src/api/pdf-document.ts:464](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L464)
 
 Set this document's title metadata. The title will appear in the
 "Document Properties" section of most PDF readers. For example:
@@ -1427,7 +1427,7 @@ pdfDoc.setTitle('🥚 The Life of an Egg 🍳', { showInWindowTitleBar: true })
 
 > `static` **create**(`options`): `Promise`\<`PDFDocument`\>
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:204](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L204)
+Defined in: [packages/pdf/src/api/pdf-document.ts:204](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L204)
 
 Create a new [[PDFDocument]].
 
@@ -1449,7 +1449,7 @@ Resolves with the newly created document.
 
 > `static` **load**(`pdf`, `options`): `Promise`\<`PDFDocument`\>
 
-Defined in: [packages/pdf/src/api/pdf-document.ts:153](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document.ts#L153)
+Defined in: [packages/pdf/src/api/pdf-document.ts:153](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document.ts#L153)
 
 Load an existing [[PDFDocument]]. The input data can be provided in
 multiple formats:

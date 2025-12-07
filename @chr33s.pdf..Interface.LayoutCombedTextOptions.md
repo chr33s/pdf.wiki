@@ -2,7 +2,7 @@
 
 # Interface: LayoutCombedTextOptions
 
-Defined in: [packages/pdf/src/api/text/layout.ts:223](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L223)
+Defined in: [packages/pdf/src/api/text/layout.ts:222](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L222)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/api/text/layout.ts:223](https://github.com/chr33s/
 
 > **bounds**: [`LayoutBounds`](../wiki/@chr33s.pdf..Interface.LayoutBounds)
 
-Defined in: [packages/pdf/src/api/text/layout.ts:226](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L226)
+Defined in: [packages/pdf/src/api/text/layout.ts:225](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L225)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [packages/pdf/src/api/text/layout.ts:226](https://github.com/chr33s/
 
 > **cellCount**: `number`
 
-Defined in: [packages/pdf/src/api/text/layout.ts:227](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L227)
+Defined in: [packages/pdf/src/api/text/layout.ts:226](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L226)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [packages/pdf/src/api/text/layout.ts:227](https://github.com/chr33s/
 
 > **font**: [`PDFFont`](../wiki/@chr33s.pdf..Class.PDFFont)
 
-Defined in: [packages/pdf/src/api/text/layout.ts:225](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L225)
+Defined in: [packages/pdf/src/api/text/layout.ts:224](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L224)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [packages/pdf/src/api/text/layout.ts:225](https://github.com/chr33s/
 
 > `optional` **fontSize**: `number`
 
-Defined in: [packages/pdf/src/api/text/layout.ts:224](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L224)
+Defined in: [packages/pdf/src/api/text/layout.ts:223](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L223)

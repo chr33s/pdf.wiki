@@ -2,7 +2,7 @@
 
 # Interface: LoadOptions
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:28](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document-options.ts#L28)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:28](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document-options.ts#L28)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:28](https://github.com
 
 > `optional` **capNumbers**: `boolean`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:34](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document-options.ts#L34)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:34](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document-options.ts#L34)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:34](https://github.com
 
 > `optional` **ignoreEncryption**: `boolean`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:29](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document-options.ts#L29)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:29](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document-options.ts#L29)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:29](https://github.com
 
 > `optional` **parseSpeed**: `number`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:30](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document-options.ts#L30)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:30](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document-options.ts#L30)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:30](https://github.com
 
 > `optional` **password**: `string`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:35](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document-options.ts#L35)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:35](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document-options.ts#L35)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:35](https://github.com
 
 > `optional` **throwOnInvalidObject**: `boolean`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:31](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document-options.ts#L31)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:31](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document-options.ts#L31)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:31](https://github.com
 
 > `optional` **updateMetadata**: `boolean`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:33](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document-options.ts#L33)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:33](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document-options.ts#L33)
 
 ***
 
@@ -58,4 +58,4 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:33](https://github.com
 
 > `optional` **warnOnInvalidObjects**: `boolean`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:32](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document-options.ts#L32)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:32](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-document-options.ts#L32)

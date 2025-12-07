@@ -2,7 +2,7 @@
 
 # Class: PDFField
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:76](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L76)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:76](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L76)
 
 Represents a field of a [[PDFForm]].
 
@@ -39,7 +39,7 @@ to be rendered.
 
 > `protected` **new PDFField**(`acroField`, `ref`, `doc`): `PDFField`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:86](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L86)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:86](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L86)
 
 #### Parameters
 
@@ -65,7 +65,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:86](https://github.com/chr33
 
 > `readonly` **acroField**: [`PDFAcroTerminal`](../wiki/@chr33s.pdf..Class.PDFAcroTerminal)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:78](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L78)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:78](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L78)
 
 The low-level PDFAcroTerminal wrapped by this field.
 
@@ -75,7 +75,7 @@ The low-level PDFAcroTerminal wrapped by this field.
 
 > `readonly` **doc**: [`PDFDocument`](../wiki/@chr33s.pdf..Class.PDFDocument)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:84](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L84)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:84](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L84)
 
 The document to which this field belongs.
 
@@ -85,7 +85,7 @@ The document to which this field belongs.
 
 > `readonly` **ref**: [`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:81](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L81)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:81](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L81)
 
 The unique reference assigned to this field within the document.
 
@@ -95,7 +95,7 @@ The unique reference assigned to this field within the document.
 
 > `protected` **createImageAppearanceStream**(`widget`, `image`, `alignment`): [`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:414](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L414)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:414](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L414)
 
 Create a FormXObject of the supplied image and add it to context.
 The FormXObject size is calculated based on the widget (including
@@ -127,7 +127,7 @@ The ref for the FormXObject that was added to the context.
 
 > `protected` **createWidget**(`options`): [`PDFWidgetAnnotation`](../wiki/@chr33s.pdf..Class.PDFWidgetAnnotation)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:261](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L261)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:261](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L261)
 
 #### Parameters
 
@@ -191,7 +191,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:261](https://github.com/chr3
 
 > **disableExporting**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:235](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L235)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:235](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L235)
 
 Indicate that this field's value should **not** be exported when the form
 is submitted in a PDF reader. For example:
@@ -210,7 +210,7 @@ field.disableExporting()
 
 > **disableReadOnly**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:158](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L158)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:158](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L158)
 
 Allow users to interact with this field and change its value in PDF
 readers via mouse and keyboard input. For example:
@@ -229,7 +229,7 @@ field.disableReadOnly()
 
 > **disableRequired**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:196](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L196)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:196](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L196)
 
 Do not require this field to have a value when the form is submitted.
 For example:
@@ -248,7 +248,7 @@ field.disableRequired()
 
 > **enableExporting**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:223](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L223)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:223](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L223)
 
 Indicate that this field's value should be exported when the form is
 submitted in a PDF reader. For example:
@@ -267,7 +267,7 @@ field.enableExporting()
 
 > **enableReadOnly**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:146](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L146)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:146](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L146)
 
 Prevent PDF readers from allowing users to interact with this field or
 change its value. The field will not respond to mouse or keyboard input.
@@ -289,7 +289,7 @@ prefilled by software before being displayed to the user.
 
 > **enableRequired**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:184](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L184)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:184](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L184)
 
 Require this field to have a value when the form is submitted.
 For example:
@@ -308,7 +308,7 @@ field.enableRequired()
 
 > **getName**(): `string`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:116](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L116)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:116](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L116)
 
 Get the fully qualified name of this field. For example:
 ```js
@@ -340,7 +340,7 @@ The fully qualified name of this field.
 
 > `protected` **isDirty**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:257](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L257)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:257](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L257)
 
 #### Returns
 
@@ -352,7 +352,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:257](https://github.com/chr3
 
 > **isExported**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:211](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L211)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:211](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L211)
 
 Returns `true` if this field's value should be exported when the form is
 submitted. See [[PDFField.enableExporting]] and
@@ -375,7 +375,7 @@ Whether or not this field's value should be exported.
 
 > **isReadOnly**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:131](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L131)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:131](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L131)
 
 Returns `true` if this field is read only. This means that PDF readers
 will not allow users to interact with the field or change its value. See
@@ -398,7 +398,7 @@ Whether or not this is a read only field.
 
 > **isRequired**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:172](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L172)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:172](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L172)
 
 Returns `true` if this field must have a value when the form is submitted.
 See [[PDFField.enableRequired]] and [[PDFField.disableRequired]].
@@ -420,7 +420,7 @@ Whether or not this field is required.
 
 > `protected` **markAsClean**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:253](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L253)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:253](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L253)
 
 #### Returns
 
@@ -432,7 +432,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:253](https://github.com/chr3
 
 > `protected` **markAsDirty**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:249](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L249)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:249](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L249)
 
 #### Returns
 
@@ -444,7 +444,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:249](https://github.com/chr3
 
 > `protected` **updateOnOffWidgetAppearance**(`widget`, `onValue`, `__namedParameters`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:336](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L336)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:336](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L336)
 
 #### Parameters
 
@@ -470,7 +470,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:336](https://github.com/chr3
 
 > `protected` **updateWidgetAppearances**(`widget`, `__namedParameters`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:348](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L348)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:348](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L348)
 
 #### Parameters
 
@@ -492,7 +492,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:348](https://github.com/chr3
 
 > `protected` **updateWidgetAppearanceWithFont**(`widget`, `font`, `__namedParameters`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:324](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L324)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:324](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/form/pdf-field.ts#L324)
 
 #### Parameters
 

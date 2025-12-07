@@ -2,7 +2,7 @@
 
 # Class: StandardFontEmbedder
 
-Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:24](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/standard-font-embedder.ts#L24)
+Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:24](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/standard-font-embedder.ts#L24)
 
 A note of thanks to the developers of https://github.com/foliojs/pdfkit, as
 this class borrows from:
@@ -14,7 +14,7 @@ this class borrows from:
 
 > `readonly` **customName**: `string` \| `undefined`
 
-Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:40](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/standard-font-embedder.ts#L40)
+Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:40](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/standard-font-embedder.ts#L40)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:40](https
 
 > `readonly` **encoding**: `Encoding`
 
-Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:38](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/standard-font-embedder.ts#L38)
+Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:38](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/standard-font-embedder.ts#L38)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:38](https
 
 > `readonly` **font**: `Font`
 
-Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:37](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/standard-font-embedder.ts#L37)
+Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:37](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/standard-font-embedder.ts#L37)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:37](https
 
 > `readonly` **fontName**: `string`
 
-Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:39](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/standard-font-embedder.ts#L39)
+Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:39](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/standard-font-embedder.ts#L39)
 
 ## Methods
 
@@ -46,7 +46,7 @@ Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:39](https
 
 > **embedIntoContext**(`context`, `ref?`): [`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef)
 
-Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:95](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/standard-font-embedder.ts#L95)
+Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:103](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/standard-font-embedder.ts#L103)
 
 #### Parameters
 
@@ -68,7 +68,7 @@ Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:95](https
 
 > **encodeText**(`text`): [`PDFHexString`](../wiki/@chr33s.pdf..Class.PDFHexString)
 
-Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:54](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/standard-font-embedder.ts#L54)
+Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:54](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/standard-font-embedder.ts#L54)
 
 Encode the JavaScript string into this font. (JavaScript encodes strings in
 Unicode, but standard fonts use either WinAnsi, ZapfDingbats, or Symbol
@@ -86,11 +86,29 @@ encodings)
 
 ***
 
+### glyphsForString()
+
+> **glyphsForString**(`text`): `Glyph`[]
+
+Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:60](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/standard-font-embedder.ts#L60)
+
+#### Parameters
+
+##### text
+
+`string`
+
+#### Returns
+
+`Glyph`[]
+
+***
+
 ### heightOfFontAtSize()
 
 > **heightOfFontAtSize**(`size`, `options`): `number`
 
-Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:75](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/standard-font-embedder.ts#L75)
+Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:83](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/standard-font-embedder.ts#L83)
 
 #### Parameters
 
@@ -114,7 +132,7 @@ Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:75](https
 
 > **sizeOfFontAtHeight**(`height`): `number`
 
-Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:88](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/standard-font-embedder.ts#L88)
+Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:96](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/standard-font-embedder.ts#L96)
 
 #### Parameters
 
@@ -128,11 +146,29 @@ Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:88](https
 
 ***
 
+### widthOfGlyph()
+
+> **widthOfGlyph**(`glyphName`): `number`
+
+Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:64](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/standard-font-embedder.ts#L64)
+
+#### Parameters
+
+##### glyphName
+
+`string`
+
+#### Returns
+
+`number`
+
+***
+
 ### widthOfTextAtSize()
 
 > **widthOfTextAtSize**(`text`, `size`): `number`
 
-Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:60](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/standard-font-embedder.ts#L60)
+Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:68](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/standard-font-embedder.ts#L68)
 
 #### Parameters
 
@@ -154,7 +190,7 @@ Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:60](https
 
 > `static` **for**(`fontName`, `customName?`): `Promise`\<`StandardFontEmbedder`\>
 
-Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:25](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/standard-font-embedder.ts#L25)
+Defined in: [packages/pdf/src/core/embedders/standard-font-embedder.ts:25](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/embedders/standard-font-embedder.ts#L25)
 
 #### Parameters
 

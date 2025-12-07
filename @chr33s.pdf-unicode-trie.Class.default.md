@@ -2,7 +2,7 @@
 
 # Class: default
 
-Defined in: [unicode-trie.ts:66](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-trie/src/unicode-trie.ts#L66)
+Defined in: [unicode-trie.ts:66](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-trie/src/unicode-trie.ts#L66)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [unicode-trie.ts:66](https://github.com/chr33s/pdf/blob/29ddc0bab334
 
 > `readonly` **data**: `Uint32Array`
 
-Defined in: [unicode-trie.ts:67](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-trie/src/unicode-trie.ts#L67)
+Defined in: [unicode-trie.ts:67](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-trie/src/unicode-trie.ts#L67)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [unicode-trie.ts:67](https://github.com/chr33s/pdf/blob/29ddc0bab334
 
 > `readonly` **errorValue**: `number`
 
-Defined in: [unicode-trie.ts:69](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-trie/src/unicode-trie.ts#L69)
+Defined in: [unicode-trie.ts:69](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-trie/src/unicode-trie.ts#L69)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [unicode-trie.ts:69](https://github.com/chr33s/pdf/blob/29ddc0bab334
 
 > `readonly` **highStart**: `number`
 
-Defined in: [unicode-trie.ts:68](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-trie/src/unicode-trie.ts#L68)
+Defined in: [unicode-trie.ts:68](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-trie/src/unicode-trie.ts#L68)
 
 ## Methods
 
@@ -34,7 +34,7 @@ Defined in: [unicode-trie.ts:68](https://github.com/chr33s/pdf/blob/29ddc0bab334
 
 > **get**(`codePoint`): `number`
 
-Defined in: [unicode-trie.ts:120](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-trie/src/unicode-trie.ts#L120)
+Defined in: [unicode-trie.ts:120](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-trie/src/unicode-trie.ts#L120)
 
 #### Parameters
 
@@ -52,7 +52,7 @@ Defined in: [unicode-trie.ts:120](https://github.com/chr33s/pdf/blob/29ddc0bab33
 
 > `static` **create**(`source`): `Promise`\<`UnicodeTrie`\>
 
-Defined in: [unicode-trie.ts:113](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-trie/src/unicode-trie.ts#L113)
+Defined in: [unicode-trie.ts:113](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-trie/src/unicode-trie.ts#L113)
 
 Create a UnicodeTrie from any supported source (async)
 
@@ -72,7 +72,7 @@ Create a UnicodeTrie from any supported source (async)
 
 > `static` **fromBuffer**(`source`): `Promise`\<`UnicodeTrie`\>
 
-Defined in: [unicode-trie.ts:89](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-trie/src/unicode-trie.ts#L89)
+Defined in: [unicode-trie.ts:89](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-trie/src/unicode-trie.ts#L89)
 
 Create a UnicodeTrie from compressed binary data (async)
 
@@ -92,7 +92,7 @@ Create a UnicodeTrie from compressed binary data (async)
 
 > `static` **fromJSON**(`source`): `UnicodeTrie`
 
-Defined in: [unicode-trie.ts:80](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-trie/src/unicode-trie.ts#L80)
+Defined in: [unicode-trie.ts:80](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-trie/src/unicode-trie.ts#L80)
 
 Create a UnicodeTrie from a JSON object (synchronous)
 

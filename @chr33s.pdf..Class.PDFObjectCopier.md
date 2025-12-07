@@ -2,7 +2,7 @@
 
 # Class: PDFObjectCopier
 
-Defined in: [packages/pdf/src/core/pdf-object-copier.ts:31](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/pdf-object-copier.ts#L31)
+Defined in: [packages/pdf/src/core/pdf-object-copier.ts:31](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/pdf-object-copier.ts#L31)
 
 PDFObjectCopier copies PDFObjects from a src context to a dest context.
 The primary use case for this is to copy pages between PDFs.
@@ -30,7 +30,7 @@ supported, but is equivalent to cloning it.
 
 > **copy**\<`T`\>(`object`): `T`
 
-Defined in: [packages/pdf/src/core/pdf-object-copier.ts:44](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/pdf-object-copier.ts#L44)
+Defined in: [packages/pdf/src/core/pdf-object-copier.ts:44](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/pdf-object-copier.ts#L44)
 
 #### Type Parameters
 
@@ -54,7 +54,7 @@ Defined in: [packages/pdf/src/core/pdf-object-copier.ts:44](https://github.com/c
 
 > `static` **for**(`src`, `dest`): `PDFObjectCopier`
 
-Defined in: [packages/pdf/src/core/pdf-object-copier.ts:32](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/pdf-object-copier.ts#L32)
+Defined in: [packages/pdf/src/core/pdf-object-copier.ts:32](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/pdf-object-copier.ts#L32)
 
 #### Parameters
 

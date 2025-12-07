@@ -4,7 +4,7 @@
 
 > **parse**(`source`, `externalSymbols`): `SymbolTable`
 
-Defined in: [compile.ts:9](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/dfa/src/compile.ts#L9)
+Defined in: [compile.ts:9](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/dfa/src/compile.ts#L9)
 
 ## Parameters
 

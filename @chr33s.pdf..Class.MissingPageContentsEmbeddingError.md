@@ -2,7 +2,7 @@
 
 # Class: MissingPageContentsEmbeddingError
 
-Defined in: [packages/pdf/src/core/errors.ts:55](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/errors.ts#L55)
+Defined in: [packages/pdf/src/core/errors.ts:55](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/errors.ts#L55)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/errors.ts:55](https://github.com/chr33s/pdf/b
 
 > **new MissingPageContentsEmbeddingError**(): `MissingPageContentsEmbeddingError`
 
-Defined in: [packages/pdf/src/core/errors.ts:56](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/errors.ts#L56)
+Defined in: [packages/pdf/src/core/errors.ts:56](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/errors.ts#L56)
 
 #### Returns
 

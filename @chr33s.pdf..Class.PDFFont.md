@@ -2,7 +2,7 @@
 
 # Class: PDFFont
 
-Defined in: [packages/pdf/src/api/pdf-font.ts:11](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-font.ts#L11)
+Defined in: [packages/pdf/src/api/pdf-font.ts:25](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-font.ts#L25)
 
 Represents a font that has been embedded in a [[PDFDocument]].
 
@@ -16,7 +16,7 @@ Represents a font that has been embedded in a [[PDFDocument]].
 
 > `readonly` **doc**: [`PDFDocument`](../wiki/@chr33s.pdf..Class.PDFDocument)
 
-Defined in: [packages/pdf/src/api/pdf-font.ts:28](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-font.ts#L28)
+Defined in: [packages/pdf/src/api/pdf-font.ts:42](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-font.ts#L42)
 
 The document to which this font belongs.
 
@@ -26,7 +26,7 @@ The document to which this font belongs.
 
 > `readonly` **name**: `string`
 
-Defined in: [packages/pdf/src/api/pdf-font.ts:31](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-font.ts#L31)
+Defined in: [packages/pdf/src/api/pdf-font.ts:45](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-font.ts#L45)
 
 The name of this font.
 
@@ -36,7 +36,7 @@ The name of this font.
 
 > `readonly` **ref**: [`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef)
 
-Defined in: [packages/pdf/src/api/pdf-font.ts:25](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-font.ts#L25)
+Defined in: [packages/pdf/src/api/pdf-font.ts:39](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-font.ts#L39)
 
 The unique reference assigned to this font within the document.
 
@@ -46,7 +46,7 @@ The unique reference assigned to this font within the document.
 
 > **embed**(): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/pdf-font.ts:133](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-font.ts#L133)
+Defined in: [packages/pdf/src/api/pdf-font.ts:163](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-font.ts#L163)
 
 > **NOTE:** You probably don't need to call this method directly. The
 > [[PDFDocument.save]] and [[PDFDocument.saveAsBase64]] methods will
@@ -70,7 +70,7 @@ Resolves when the embedding is complete.
 
 > **encodeText**(`text`): `Promise`\<[`PDFHexString`](../wiki/@chr33s.pdf..Class.PDFHexString)\>
 
-Defined in: [packages/pdf/src/api/pdf-font.ts:60](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-font.ts#L60)
+Defined in: [packages/pdf/src/api/pdf-font.ts:74](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-font.ts#L74)
 
 > **NOTE:** You probably don't need to call this method directly. The
 > [[PDFPage.drawText]] method will automatically encode the text it is
@@ -92,11 +92,33 @@ The encoded text as a hex string.
 
 ***
 
+### encodeTextWithPositioning()
+
+> **encodeTextWithPositioning**(`text`): `Promise`\<[`EncodedText`](../wiki/@chr33s.pdf..TypeAlias.EncodedText)\>
+
+Defined in: [packages/pdf/src/api/pdf-font.ts:85](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-font.ts#L85)
+
+Encode a string of text, returning either a simple hex string (when no
+kerning adjustments are needed) or a `PDFArray` suitable for the `TJ`
+operator when kerning adjustments are required.
+
+#### Parameters
+
+##### text
+
+`string`
+
+#### Returns
+
+`Promise`\<[`EncodedText`](../wiki/@chr33s.pdf..TypeAlias.EncodedText)\>
+
+***
+
 ### getCharacterSet()
 
 > **getCharacterSet**(): `number`[]
 
-Defined in: [packages/pdf/src/api/pdf-font.ts:116](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-font.ts#L116)
+Defined in: [packages/pdf/src/api/pdf-font.ts:146](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-font.ts#L146)
 
 Get the set of unicode code points that can be represented by this font.
 
@@ -112,7 +134,7 @@ The set of unicode code points supported by this font.
 
 > **heightAtSize**(`size`, `options?`): `number`
 
-Defined in: [packages/pdf/src/api/pdf-font.ts:92](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-font.ts#L92)
+Defined in: [packages/pdf/src/api/pdf-font.ts:122](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-font.ts#L122)
 
 Measure the height of this font at a given size. For example:
 ```js
@@ -146,7 +168,7 @@ The height of this font at the given size.
 
 > **sizeAtHeight**(`height`): `number`
 
-Defined in: [packages/pdf/src/api/pdf-font.ts:107](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-font.ts#L107)
+Defined in: [packages/pdf/src/api/pdf-font.ts:137](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-font.ts#L137)
 
 Compute the font size at which this font is a given height. For example:
 ```js
@@ -171,7 +193,7 @@ The font size at which this font is the given height.
 
 > **widthOfTextAtSize**(`text`, `size`): `Promise`\<`number`\>
 
-Defined in: [packages/pdf/src/api/pdf-font.ts:75](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-font.ts#L75)
+Defined in: [packages/pdf/src/api/pdf-font.ts:105](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-font.ts#L105)
 
 Measure the width of a string of text drawn in this font at a given size.
 For example:
@@ -202,7 +224,7 @@ The width of the string of text when drawn in this font at the
 
 > `static` **of**(`ref`, `doc`, `embedder`): `PDFFont`
 
-Defined in: [packages/pdf/src/api/pdf-font.ts:21](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-font.ts#L21)
+Defined in: [packages/pdf/src/api/pdf-font.ts:35](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-font.ts#L35)
 
 > **NOTE:** You probably don't want to call this method directly. Instead,
 > consider using the [[PDFDocument.embedFont]] and

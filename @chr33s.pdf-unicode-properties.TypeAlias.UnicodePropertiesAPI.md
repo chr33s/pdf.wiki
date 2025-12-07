@@ -4,7 +4,7 @@
 
 > **UnicodePropertiesAPI** = `object`
 
-Defined in: [index.ts:29](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-properties/src/index.ts#L29)
+Defined in: [index.ts:29](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-properties/src/index.ts#L29)
 
 ## Properties
 
@@ -12,7 +12,7 @@ Defined in: [index.ts:29](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff
 
 > **getCategory**: [`PropertyAccessor`](../wiki/@chr33s.pdf-unicode-properties.TypeAlias.PropertyAccessor)
 
-Defined in: [index.ts:30](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-properties/src/index.ts#L30)
+Defined in: [index.ts:30](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-properties/src/index.ts#L30)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [index.ts:30](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff
 
 > **getCombiningClass**: [`PropertyAccessor`](../wiki/@chr33s.pdf-unicode-properties.TypeAlias.PropertyAccessor)
 
-Defined in: [index.ts:31](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-properties/src/index.ts#L31)
+Defined in: [index.ts:31](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-properties/src/index.ts#L31)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [index.ts:31](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff
 
 > **getEastAsianWidth**: [`PropertyAccessor`](../wiki/@chr33s.pdf-unicode-properties.TypeAlias.PropertyAccessor)
 
-Defined in: [index.ts:33](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-properties/src/index.ts#L33)
+Defined in: [index.ts:33](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-properties/src/index.ts#L33)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [index.ts:33](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff
 
 > **getNumericValue**: [`NumericAccessor`](../wiki/@chr33s.pdf-unicode-properties.TypeAlias.NumericAccessor)
 
-Defined in: [index.ts:34](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-properties/src/index.ts#L34)
+Defined in: [index.ts:34](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-properties/src/index.ts#L34)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [index.ts:34](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff
 
 > **getScript**: [`PropertyAccessor`](../wiki/@chr33s.pdf-unicode-properties.TypeAlias.PropertyAccessor)
 
-Defined in: [index.ts:32](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-properties/src/index.ts#L32)
+Defined in: [index.ts:32](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-properties/src/index.ts#L32)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [index.ts:32](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff
 
 > **isAlphabetic**: [`PropertyPredicate`](../wiki/@chr33s.pdf-unicode-properties.TypeAlias.PropertyPredicate)
 
-Defined in: [index.ts:35](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-properties/src/index.ts#L35)
+Defined in: [index.ts:35](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-properties/src/index.ts#L35)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [index.ts:35](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff
 
 > **isBaseForm**: [`PropertyPredicate`](../wiki/@chr33s.pdf-unicode-properties.TypeAlias.PropertyPredicate)
 
-Defined in: [index.ts:42](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-properties/src/index.ts#L42)
+Defined in: [index.ts:42](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-properties/src/index.ts#L42)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [index.ts:42](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff
 
 > **isDigit**: [`PropertyPredicate`](../wiki/@chr33s.pdf-unicode-properties.TypeAlias.PropertyPredicate)
 
-Defined in: [index.ts:36](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-properties/src/index.ts#L36)
+Defined in: [index.ts:36](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-properties/src/index.ts#L36)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [index.ts:36](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff
 
 > **isLowerCase**: [`PropertyPredicate`](../wiki/@chr33s.pdf-unicode-properties.TypeAlias.PropertyPredicate)
 
-Defined in: [index.ts:38](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-properties/src/index.ts#L38)
+Defined in: [index.ts:38](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-properties/src/index.ts#L38)
 
 ***
 
@@ -84,7 +84,7 @@ Defined in: [index.ts:38](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff
 
 > **isMark**: [`PropertyPredicate`](../wiki/@chr33s.pdf-unicode-properties.TypeAlias.PropertyPredicate)
 
-Defined in: [index.ts:43](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-properties/src/index.ts#L43)
+Defined in: [index.ts:43](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-properties/src/index.ts#L43)
 
 ***
 
@@ -92,7 +92,7 @@ Defined in: [index.ts:43](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff
 
 > **isPunctuation**: [`PropertyPredicate`](../wiki/@chr33s.pdf-unicode-properties.TypeAlias.PropertyPredicate)
 
-Defined in: [index.ts:37](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-properties/src/index.ts#L37)
+Defined in: [index.ts:37](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-properties/src/index.ts#L37)
 
 ***
 
@@ -100,7 +100,7 @@ Defined in: [index.ts:37](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff
 
 > **isTitleCase**: [`PropertyPredicate`](../wiki/@chr33s.pdf-unicode-properties.TypeAlias.PropertyPredicate)
 
-Defined in: [index.ts:40](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-properties/src/index.ts#L40)
+Defined in: [index.ts:40](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-properties/src/index.ts#L40)
 
 ***
 
@@ -108,7 +108,7 @@ Defined in: [index.ts:40](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff
 
 > **isUpperCase**: [`PropertyPredicate`](../wiki/@chr33s.pdf-unicode-properties.TypeAlias.PropertyPredicate)
 
-Defined in: [index.ts:39](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-properties/src/index.ts#L39)
+Defined in: [index.ts:39](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-properties/src/index.ts#L39)
 
 ***
 
@@ -116,4 +116,4 @@ Defined in: [index.ts:39](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff
 
 > **isWhiteSpace**: [`PropertyPredicate`](../wiki/@chr33s.pdf-unicode-properties.TypeAlias.PropertyPredicate)
 
-Defined in: [index.ts:41](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/unicode-properties/src/index.ts#L41)
+Defined in: [index.ts:41](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/unicode-properties/src/index.ts#L41)

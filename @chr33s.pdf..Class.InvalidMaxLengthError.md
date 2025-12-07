@@ -2,7 +2,7 @@
 
 # Class: InvalidMaxLengthError
 
-Defined in: [packages/pdf/src/api/errors.ts:100](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/errors.ts#L100)
+Defined in: [packages/pdf/src/api/errors.ts:100](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/errors.ts#L100)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/api/errors.ts:100](https://github.com/chr33s/pdf/b
 
 > **new InvalidMaxLengthError**(`textLength`, `maxLength`, `name`): `InvalidMaxLengthError`
 
-Defined in: [packages/pdf/src/api/errors.ts:101](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/errors.ts#L101)
+Defined in: [packages/pdf/src/api/errors.ts:101](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/errors.ts#L101)
 
 #### Parameters
 

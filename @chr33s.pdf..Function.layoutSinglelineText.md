@@ -4,7 +4,7 @@
 
 > **layoutSinglelineText**(`text`, `__namedParameters`): `Promise`\<[`SinglelineTextLayout`](../wiki/@chr33s.pdf..Interface.SinglelineTextLayout)\>
 
-Defined in: [packages/pdf/src/api/text/layout.ts:309](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L309)
+Defined in: [packages/pdf/src/api/text/layout.ts:308](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L308)
 
 ## Parameters
 

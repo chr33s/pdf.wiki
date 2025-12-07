@@ -2,7 +2,7 @@
 
 # Class: PDFWriter
 
-Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:25](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/writers/pdf-writer.ts#L25)
+Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:25](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/writers/pdf-writer.ts#L25)
 
 ## Extended by
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:25](https://github.com/
 
 > `protected` **new PDFWriter**(`context`, `objectsPerTick`): `PDFWriter`
 
-Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:34](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/writers/pdf-writer.ts#L34)
+Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:34](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/writers/pdf-writer.ts#L34)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:34](https://github.com/
 
 > `protected` `readonly` **context**: [`PDFContext`](../wiki/@chr33s.pdf..Class.PDFContext)
 
-Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:29](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/writers/pdf-writer.ts#L29)
+Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:29](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/writers/pdf-writer.ts#L29)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:29](https://github.com/
 
 > `protected` `readonly` **objectsPerTick**: `number`
 
-Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:31](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/writers/pdf-writer.ts#L31)
+Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:31](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/writers/pdf-writer.ts#L31)
 
 ## Methods
 
@@ -52,7 +52,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:31](https://github.com/
 
 > `protected` **computeBufferSize**(): `Promise`\<`SerializationInfo`\>
 
-Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:114](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/writers/pdf-writer.ts#L114)
+Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:114](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/writers/pdf-writer.ts#L114)
 
 #### Returns
 
@@ -64,7 +64,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:114](https://github.com
 
 > `protected` **computeIndirectObjectSize**(`__namedParameters`): `number`
 
-Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:98](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/writers/pdf-writer.ts#L98)
+Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:98](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/writers/pdf-writer.ts#L98)
 
 #### Parameters
 
@@ -82,7 +82,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:98](https://github.com/
 
 > `protected` **createTrailerDict**(): [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:104](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/writers/pdf-writer.ts#L104)
+Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:104](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/writers/pdf-writer.ts#L104)
 
 #### Returns
 
@@ -94,7 +94,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:104](https://github.com
 
 > `protected` **encrypt**(`ref`, `object`, `security`): `void`
 
-Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:152](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/writers/pdf-writer.ts#L152)
+Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:152](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/writers/pdf-writer.ts#L152)
 
 #### Parameters
 
@@ -120,7 +120,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:152](https://github.com
 
 > **serializeToBuffer**(): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:39](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/writers/pdf-writer.ts#L39)
+Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:39](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/writers/pdf-writer.ts#L39)
 
 #### Returns
 
@@ -132,7 +132,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:39](https://github.com/
 
 > `protected` **shouldWaitForTick**(`n`): `boolean`
 
-Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:161](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/writers/pdf-writer.ts#L161)
+Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:161](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/writers/pdf-writer.ts#L161)
 
 #### Parameters
 
@@ -150,7 +150,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:161](https://github.com
 
 > `static` **forContext**(`context`, `objectsPerTick`): `PDFWriter`
 
-Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:26](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/writers/pdf-writer.ts#L26)
+Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:26](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/writers/pdf-writer.ts#L26)
 
 #### Parameters
 

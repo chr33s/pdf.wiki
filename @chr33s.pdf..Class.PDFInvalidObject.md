@@ -2,7 +2,7 @@
 
 # Class: PDFInvalidObject
 
-Defined in: [packages/pdf/src/core/objects/pdf-invalid-object.ts:3](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-invalid-object.ts#L3)
+Defined in: [packages/pdf/src/core/objects/pdf-invalid-object.ts:3](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/objects/pdf-invalid-object.ts#L3)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-invalid-object.ts:3](https://gith
 
 > **clone**(): `PDFInvalidObject`
 
-Defined in: [packages/pdf/src/core/objects/pdf-invalid-object.ts:13](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-invalid-object.ts#L13)
+Defined in: [packages/pdf/src/core/objects/pdf-invalid-object.ts:13](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/objects/pdf-invalid-object.ts#L13)
 
 #### Returns
 
@@ -30,7 +30,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-invalid-object.ts:13](https://git
 
 > **copyBytesInto**(`buffer`, `offset`): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-invalid-object.ts:25](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-invalid-object.ts#L25)
+Defined in: [packages/pdf/src/core/objects/pdf-invalid-object.ts:25](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/objects/pdf-invalid-object.ts#L25)
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-invalid-object.ts:25](https://git
 
 > **sizeInBytes**(): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-invalid-object.ts:21](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-invalid-object.ts#L21)
+Defined in: [packages/pdf/src/core/objects/pdf-invalid-object.ts:21](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/objects/pdf-invalid-object.ts#L21)
 
 #### Returns
 
@@ -72,7 +72,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-invalid-object.ts:21](https://git
 
 > **toString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-invalid-object.ts:17](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-invalid-object.ts#L17)
+Defined in: [packages/pdf/src/core/objects/pdf-invalid-object.ts:17](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/objects/pdf-invalid-object.ts#L17)
 
 #### Returns
 
@@ -88,7 +88,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-invalid-object.ts:17](https://git
 
 > `static` **of**(`data`): `PDFInvalidObject`
 
-Defined in: [packages/pdf/src/core/objects/pdf-invalid-object.ts:4](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-invalid-object.ts#L4)
+Defined in: [packages/pdf/src/core/objects/pdf-invalid-object.ts:4](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/objects/pdf-invalid-object.ts#L4)
 
 #### Parameters
 

@@ -2,7 +2,7 @@
 
 # Class: PDFObject
 
-Defined in: [packages/pdf/src/core/objects/pdf-object.ts:4](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-object.ts#L4)
+Defined in: [packages/pdf/src/core/objects/pdf-object.ts:4](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/objects/pdf-object.ts#L4)
 
 ## Extended by
 
@@ -33,7 +33,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-object.ts:4](https://github.com/c
 
 > **clone**(`_context?`): `PDFObject`
 
-Defined in: [packages/pdf/src/core/objects/pdf-object.ts:5](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-object.ts#L5)
+Defined in: [packages/pdf/src/core/objects/pdf-object.ts:5](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/objects/pdf-object.ts#L5)
 
 #### Parameters
 
@@ -51,7 +51,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-object.ts:5](https://github.com/c
 
 > **copyBytesInto**(`_buffer`, `_offset`): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-object.ts:17](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-object.ts#L17)
+Defined in: [packages/pdf/src/core/objects/pdf-object.ts:17](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/objects/pdf-object.ts#L17)
 
 #### Parameters
 
@@ -73,7 +73,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-object.ts:17](https://github.com/
 
 > **sizeInBytes**(): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-object.ts:13](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-object.ts#L13)
+Defined in: [packages/pdf/src/core/objects/pdf-object.ts:13](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/objects/pdf-object.ts#L13)
 
 #### Returns
 
@@ -85,7 +85,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-object.ts:13](https://github.com/
 
 > **toString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-object.ts:9](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-object.ts#L9)
+Defined in: [packages/pdf/src/core/objects/pdf-object.ts:9](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/objects/pdf-object.ts#L9)
 
 #### Returns
 

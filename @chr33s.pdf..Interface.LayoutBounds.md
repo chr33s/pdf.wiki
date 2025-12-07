@@ -2,7 +2,7 @@
 
 # Interface: LayoutBounds
 
-Defined in: [packages/pdf/src/api/text/layout.ts:17](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L17)
+Defined in: [packages/pdf/src/api/text/layout.ts:16](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L16)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/api/text/layout.ts:17](https://github.com/chr33s/p
 
 > **height**: `number`
 
-Defined in: [packages/pdf/src/api/text/layout.ts:21](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L21)
+Defined in: [packages/pdf/src/api/text/layout.ts:20](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L20)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [packages/pdf/src/api/text/layout.ts:21](https://github.com/chr33s/p
 
 > **width**: `number`
 
-Defined in: [packages/pdf/src/api/text/layout.ts:20](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L20)
+Defined in: [packages/pdf/src/api/text/layout.ts:19](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L19)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [packages/pdf/src/api/text/layout.ts:20](https://github.com/chr33s/p
 
 > **x**: `number`
 
-Defined in: [packages/pdf/src/api/text/layout.ts:18](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L18)
+Defined in: [packages/pdf/src/api/text/layout.ts:17](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L17)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [packages/pdf/src/api/text/layout.ts:18](https://github.com/chr33s/p
 
 > **y**: `number`
 
-Defined in: [packages/pdf/src/api/text/layout.ts:19](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L19)
+Defined in: [packages/pdf/src/api/text/layout.ts:18](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L18)

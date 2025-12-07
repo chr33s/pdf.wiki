@@ -4,7 +4,7 @@
 
 > **MD5**(`message`): [`WordArray`](../wiki/@chr33s.pdf-common.Class.WordArray)
 
-Defined in: [crypto/md5.ts:4](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/common/src/crypto/md5.ts#L4)
+Defined in: [crypto/md5.ts:4](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/common/src/crypto/md5.ts#L4)
 
 ## Parameters
 

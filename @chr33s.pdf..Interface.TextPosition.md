@@ -2,15 +2,15 @@
 
 # Interface: TextPosition
 
-Defined in: [packages/pdf/src/api/text/layout.ts:8](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L8)
+Defined in: [packages/pdf/src/api/text/layout.ts:7](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L7)
 
 ## Properties
 
 ### encoded
 
-> **encoded**: [`PDFHexString`](../wiki/@chr33s.pdf..Class.PDFHexString)
+> **encoded**: [`EncodedText`](../wiki/@chr33s.pdf..TypeAlias.EncodedText)
 
-Defined in: [packages/pdf/src/api/text/layout.ts:10](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L10)
+Defined in: [packages/pdf/src/api/text/layout.ts:9](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L9)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [packages/pdf/src/api/text/layout.ts:10](https://github.com/chr33s/p
 
 > **height**: `number`
 
-Defined in: [packages/pdf/src/api/text/layout.ts:14](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L14)
+Defined in: [packages/pdf/src/api/text/layout.ts:13](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L13)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [packages/pdf/src/api/text/layout.ts:14](https://github.com/chr33s/p
 
 > **text**: `string`
 
-Defined in: [packages/pdf/src/api/text/layout.ts:9](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L9)
+Defined in: [packages/pdf/src/api/text/layout.ts:8](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L8)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [packages/pdf/src/api/text/layout.ts:9](https://github.com/chr33s/pd
 
 > **width**: `number`
 
-Defined in: [packages/pdf/src/api/text/layout.ts:13](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L13)
+Defined in: [packages/pdf/src/api/text/layout.ts:12](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L12)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [packages/pdf/src/api/text/layout.ts:13](https://github.com/chr33s/p
 
 > **x**: `number`
 
-Defined in: [packages/pdf/src/api/text/layout.ts:11](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L11)
+Defined in: [packages/pdf/src/api/text/layout.ts:10](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L10)
 
 ***
 
@@ -50,4 +50,4 @@ Defined in: [packages/pdf/src/api/text/layout.ts:11](https://github.com/chr33s/p
 
 > **y**: `number`
 
-Defined in: [packages/pdf/src/api/text/layout.ts:12](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L12)
+Defined in: [packages/pdf/src/api/text/layout.ts:11](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L11)

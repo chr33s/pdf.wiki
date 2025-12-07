@@ -4,4 +4,4 @@
 
 > **PositionNode** = [`Literal`](../wiki/@chr33s.pdf-dfa.Class.Literal) \| [`Tag`](../wiki/@chr33s.pdf-dfa.Class.Tag) \| [`EndMarker`](../wiki/@chr33s.pdf-dfa.Class.EndMarker)
 
-Defined in: [nodes.ts:5](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/dfa/src/nodes.ts#L5)
+Defined in: [nodes.ts:5](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/dfa/src/nodes.ts#L5)

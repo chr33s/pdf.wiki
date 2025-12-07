@@ -2,7 +2,7 @@
 
 # Class: PDFAcroRadioButton
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-radio-button.ts:9](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-radio-button.ts#L9)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-radio-button.ts:9](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-radio-button.ts#L9)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-radio-button.ts:9](https://
 
 > `protected` **new PDFAcroRadioButton**(`dict`, `ref`): `PDFAcroRadioButton`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:24](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L24)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:24](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L24)
 
 #### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:24](https://github
 
 > `readonly` **dict**: [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:21](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L21)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:21](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L21)
 
 #### Inherited from
 
@@ -52,7 +52,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:21](https://github
 
 > `readonly` **ref**: [`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef)
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:22](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L22)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:22](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L22)
 
 #### Inherited from
 
@@ -64,7 +64,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:22](https://github
 
 > **addOpt**(`opt`, `useExistingOptIdx`): `number`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:76](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-button.ts#L76)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:76](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-button.ts#L76)
 
 Reuses existing opt if one exists with the same value (assuming
 `useExistingIdx` is `true`). Returns index of existing (or new) opt.
@@ -93,7 +93,7 @@ Reuses existing opt if one exists with the same value (assuming
 
 > **addWidget**(`ref`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:29](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L29)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:29](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L29)
 
 #### Parameters
 
@@ -115,7 +115,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:29](https://git
 
 > **addWidgetWithOpt**(`widget`, `opt`, `useExistingOptIdx`): [`PDFName`](../wiki/@chr33s.pdf..Class.PDFName)
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:96](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-button.ts#L96)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:96](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-button.ts#L96)
 
 #### Parameters
 
@@ -145,7 +145,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:96](https://githu
 
 > **ascend**(`visitor`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:162](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L162)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:162](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L162)
 
 #### Parameters
 
@@ -167,7 +167,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:162](https://githu
 
 > **clearFlag**(`flag`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:144](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L144)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:144](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L144)
 
 #### Parameters
 
@@ -189,7 +189,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:144](https://githu
 
 > **DA**(): [`PDFHexString`](../wiki/@chr33s.pdf..Class.PDFHexString) \| [`PDFString`](../wiki/@chr33s.pdf..Class.PDFString) \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:51](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L51)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:51](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L51)
 
 #### Returns
 
@@ -205,7 +205,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:51](https://github
 
 > **Ff**(): [`PDFNumber`](../wiki/@chr33s.pdf..Class.PDFNumber) \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:33](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L33)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:33](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L33)
 
 #### Returns
 
@@ -221,7 +221,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:33](https://github
 
 > **FT**(): [`PDFName`](../wiki/@chr33s.pdf..Class.PDFName)
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:11](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L11)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:11](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L11)
 
 #### Returns
 
@@ -237,7 +237,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:11](https://git
 
 > **getDefaultAppearance**(): `string` \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:99](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L99)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:99](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L99)
 
 #### Returns
 
@@ -253,7 +253,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:99](https://github
 
 > **getExportValues**(): ([`PDFHexString`](../wiki/@chr33s.pdf..Class.PDFHexString) \| [`PDFString`](../wiki/@chr33s.pdf..Class.PDFString))[] \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:19](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-button.ts#L19)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:19](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-button.ts#L19)
 
 #### Returns
 
@@ -269,7 +269,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:19](https://githu
 
 > **getFlags**(): `number`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:126](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L126)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:126](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L126)
 
 #### Returns
 
@@ -285,7 +285,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:126](https://githu
 
 > **getFullyQualifiedName**(): `string` \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:80](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L80)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:80](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L80)
 
 #### Returns
 
@@ -301,7 +301,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:80](https://github
 
 > **getInheritableAttribute**(`name`): [`PDFObject`](../wiki/@chr33s.pdf..Class.PDFObject) \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:154](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L154)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:154](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L154)
 
 #### Parameters
 
@@ -323,7 +323,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:154](https://githu
 
 > **getOnValues**(): [`PDFName`](../wiki/@chr33s.pdf..Class.PDFName)[]
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-radio-button.ts:44](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-radio-button.ts#L44)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-radio-button.ts:44](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-radio-button.ts#L44)
 
 #### Returns
 
@@ -335,7 +335,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-radio-button.ts:44](https:/
 
 > **getParent**(): [`PDFAcroField`](../wiki/@chr33s.pdf..Class.PDFAcroField) \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:61](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L61)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:61](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L61)
 
 #### Returns
 
@@ -351,7 +351,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:61](https://github
 
 > **getPartialName**(): `string` \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:86](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L86)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:86](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L86)
 
 #### Returns
 
@@ -367,7 +367,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:86](https://github
 
 > **getValue**(): [`PDFName`](../wiki/@chr33s.pdf..Class.PDFName)
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-radio-button.ts:38](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-radio-button.ts#L38)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-radio-button.ts:38](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-radio-button.ts#L38)
 
 #### Returns
 
@@ -379,7 +379,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-radio-button.ts:38](https:/
 
 > **getWidgets**(): [`PDFWidgetAnnotation`](../wiki/@chr33s.pdf..Class.PDFWidgetAnnotation)[]
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:16](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L16)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:16](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L16)
 
 #### Returns
 
@@ -395,7 +395,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:16](https://git
 
 > **hasFlag**(`flag`): `boolean`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:134](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L134)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:134](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L134)
 
 #### Parameters
 
@@ -417,7 +417,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:134](https://githu
 
 > **Kids**(): [`PDFArray`](../wiki/@chr33s.pdf..Class.PDFArray) \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:43](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L43)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:43](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L43)
 
 #### Returns
 
@@ -433,7 +433,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:43](https://github
 
 > **normalizedEntries**(): `object`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:50](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L50)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:50](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L50)
 
 #### Returns
 
@@ -453,7 +453,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:50](https://git
 
 > **normalizeExportValues**(): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:56](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-button.ts#L56)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:56](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-button.ts#L56)
 
 #### Returns
 
@@ -469,7 +469,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:56](https://githu
 
 > **Opt**(): [`PDFHexString`](../wiki/@chr33s.pdf..Class.PDFHexString) \| [`PDFString`](../wiki/@chr33s.pdf..Class.PDFString) \| [`PDFArray`](../wiki/@chr33s.pdf..Class.PDFArray) \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:11](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-button.ts#L11)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:11](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-button.ts#L11)
 
 #### Returns
 
@@ -485,7 +485,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:11](https://githu
 
 > **removeExportValue**(`idx`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:39](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-button.ts#L39)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:39](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-button.ts#L39)
 
 #### Parameters
 
@@ -507,7 +507,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:39](https://githu
 
 > **removeWidget**(`idx`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:34](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L34)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:34](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-terminal.ts#L34)
 
 #### Parameters
 
@@ -529,7 +529,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-terminal.ts:34](https://git
 
 > **setDefaultAppearance**(`appearance`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:95](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L95)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:95](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L95)
 
 #### Parameters
 
@@ -551,7 +551,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:95](https://github
 
 > **setFlag**(`flag`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:139](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L139)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:139](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L139)
 
 #### Parameters
 
@@ -573,7 +573,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:139](https://githu
 
 > **setFlags**(`flags`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:130](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L130)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:130](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L130)
 
 #### Parameters
 
@@ -595,7 +595,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:130](https://githu
 
 > **setFlagTo**(`flag`, `enable`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:149](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L149)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:149](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L149)
 
 #### Parameters
 
@@ -621,7 +621,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:149](https://githu
 
 > **setFontSize**(`fontSize`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:109](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L109)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:109](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L109)
 
 #### Parameters
 
@@ -643,7 +643,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:109](https://githu
 
 > **setKids**(`kids`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:57](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L57)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:57](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L57)
 
 #### Parameters
 
@@ -665,7 +665,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:57](https://github
 
 > **setOpt**(`opt`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:15](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-button.ts#L15)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:15](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-button.ts#L15)
 
 #### Parameters
 
@@ -687,7 +687,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-button.ts:15](https://githu
 
 > **setParent**(`parent`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:75](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L75)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:75](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L75)
 
 #### Parameters
 
@@ -709,7 +709,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:75](https://github
 
 > **setPartialName**(`partialName`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:90](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L90)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:90](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L90)
 
 #### Parameters
 
@@ -731,7 +731,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:90](https://github
 
 > **setValue**(`value`): `void`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-radio-button.ts:22](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-radio-button.ts#L22)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-radio-button.ts:22](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-radio-button.ts#L22)
 
 #### Parameters
 
@@ -749,7 +749,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-radio-button.ts:22](https:/
 
 > **T**(): [`PDFHexString`](../wiki/@chr33s.pdf..Class.PDFHexString) \| [`PDFString`](../wiki/@chr33s.pdf..Class.PDFString) \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:29](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L29)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:29](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L29)
 
 #### Returns
 
@@ -765,7 +765,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:29](https://github
 
 > **V**(): [`PDFObject`](../wiki/@chr33s.pdf..Class.PDFObject) \| `undefined`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:38](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-field.ts#L38)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:38](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-field.ts#L38)
 
 #### Returns
 
@@ -781,7 +781,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-field.ts:38](https://github
 
 > `static` **create**(`context`): `PDFAcroRadioButton`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-radio-button.ts:12](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-radio-button.ts#L12)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-radio-button.ts:12](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-radio-button.ts#L12)
 
 #### Parameters
 
@@ -799,7 +799,7 @@ Defined in: [packages/pdf/src/core/acroform/pdf-acro-radio-button.ts:12](https:/
 
 > `static` **fromDict**(`dict`, `ref`): `PDFAcroRadioButton`
 
-Defined in: [packages/pdf/src/core/acroform/pdf-acro-radio-button.ts:10](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/acroform/pdf-acro-radio-button.ts#L10)
+Defined in: [packages/pdf/src/core/acroform/pdf-acro-radio-button.ts:10](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/acroform/pdf-acro-radio-button.ts#L10)
 
 #### Parameters
 

@@ -2,7 +2,7 @@
 
 # Interface: ImageTabACTL
 
-Defined in: [upng.ts:1529](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/upng/src/upng.ts#L1529)
+Defined in: [upng.ts:1529](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/upng/src/upng.ts#L1529)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [upng.ts:1529](https://github.com/chr33s/pdf/blob/29ddc0bab334768caf
 
 > **num\_frames**: `number`
 
-Defined in: [upng.ts:1530](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/upng/src/upng.ts#L1530)
+Defined in: [upng.ts:1530](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/upng/src/upng.ts#L1530)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [upng.ts:1530](https://github.com/chr33s/pdf/blob/29ddc0bab334768caf
 
 > **num\_plays**: `number`
 
-Defined in: [upng.ts:1531](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/upng/src/upng.ts#L1531)
+Defined in: [upng.ts:1531](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/upng/src/upng.ts#L1531)

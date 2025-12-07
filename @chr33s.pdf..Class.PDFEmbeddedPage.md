@@ -2,7 +2,7 @@
 
 # Class: PDFEmbeddedPage
 
-Defined in: [packages/pdf/src/api/pdf-embedded-page.ts:9](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-embedded-page.ts#L9)
+Defined in: [packages/pdf/src/api/pdf-embedded-page.ts:9](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-embedded-page.ts#L9)
 
 Represents a PDF page that has been embedded in a [[PDFDocument]].
 
@@ -16,7 +16,7 @@ Represents a PDF page that has been embedded in a [[PDFDocument]].
 
 > `readonly` **doc**: [`PDFDocument`](../wiki/@chr33s.pdf..Class.PDFDocument)
 
-Defined in: [packages/pdf/src/api/pdf-embedded-page.ts:26](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-embedded-page.ts#L26)
+Defined in: [packages/pdf/src/api/pdf-embedded-page.ts:26](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-embedded-page.ts#L26)
 
 The document to which this embedded page belongs.
 
@@ -26,7 +26,7 @@ The document to which this embedded page belongs.
 
 > `readonly` **height**: `number`
 
-Defined in: [packages/pdf/src/api/pdf-embedded-page.ts:32](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-embedded-page.ts#L32)
+Defined in: [packages/pdf/src/api/pdf-embedded-page.ts:32](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-embedded-page.ts#L32)
 
 The height of this page in pixels.
 
@@ -36,7 +36,7 @@ The height of this page in pixels.
 
 > `readonly` **ref**: [`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef)
 
-Defined in: [packages/pdf/src/api/pdf-embedded-page.ts:23](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-embedded-page.ts#L23)
+Defined in: [packages/pdf/src/api/pdf-embedded-page.ts:23](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-embedded-page.ts#L23)
 
 The unique reference assigned to this embedded page within the document.
 
@@ -46,7 +46,7 @@ The unique reference assigned to this embedded page within the document.
 
 > `readonly` **width**: `number`
 
-Defined in: [packages/pdf/src/api/pdf-embedded-page.ts:29](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-embedded-page.ts#L29)
+Defined in: [packages/pdf/src/api/pdf-embedded-page.ts:29](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-embedded-page.ts#L29)
 
 The width of this page in pixels.
 
@@ -56,7 +56,7 @@ The width of this page in pixels.
 
 > **embed**(): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/pdf-embedded-page.ts:90](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-embedded-page.ts#L90)
+Defined in: [packages/pdf/src/api/pdf-embedded-page.ts:90](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-embedded-page.ts#L90)
 
 > **NOTE:** You probably don't need to call this method directly. The
 > [[PDFDocument.save]] and [[PDFDocument.saveAsBase64]] methods will
@@ -80,7 +80,7 @@ Resolves when the embedding is complete.
 
 > **scale**(`factor`): `object`
 
-Defined in: [packages/pdf/src/api/pdf-embedded-page.ts:65](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-embedded-page.ts#L65)
+Defined in: [packages/pdf/src/api/pdf-embedded-page.ts:65](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-embedded-page.ts#L65)
 
 Compute the width and height of this page after being scaled by the
 given `factor`. For example:
@@ -121,7 +121,7 @@ The width and height of the page after being scaled.
 
 > **size**(): `object`
 
-Defined in: [packages/pdf/src/api/pdf-embedded-page.ts:77](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-embedded-page.ts#L77)
+Defined in: [packages/pdf/src/api/pdf-embedded-page.ts:77](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-embedded-page.ts#L77)
 
 Get the width and height of this page. For example:
 ```js
@@ -148,7 +148,7 @@ The width and height of the page.
 
 > `static` **of**(`ref`, `doc`, `embedder`): `PDFEmbeddedPage`
 
-Defined in: [packages/pdf/src/api/pdf-embedded-page.ts:19](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-embedded-page.ts#L19)
+Defined in: [packages/pdf/src/api/pdf-embedded-page.ts:19](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/pdf-embedded-page.ts#L19)
 
 > **NOTE:** You probably don't want to call this method directly. Instead,
 > consider using the [[PDFDocument.embedPdf]] and

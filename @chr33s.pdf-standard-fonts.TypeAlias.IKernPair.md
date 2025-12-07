@@ -4,7 +4,7 @@
 
 > **IKernPair** = \[`string`, `string`, `number`\]
 
-Defined in: [font.ts:98](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/standard-fonts/src/font.ts#L98)
+Defined in: [font.ts:98](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/standard-fonts/src/font.ts#L98)
 
 [name_1 name_2 number_x]:
   Name of the first character in the kerning pair followed by the name of the

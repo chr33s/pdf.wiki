@@ -2,7 +2,7 @@
 
 # Class: LazyArray\<T\>
 
-Defined in: [lazy-array.ts:62](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/lazy-array.ts#L62)
+Defined in: [lazy-array.ts:62](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/lazy-array.ts#L62)
 
 ## Extends
 
@@ -20,7 +20,7 @@ Defined in: [lazy-array.ts:62](https://github.com/chr33s/pdf/blob/29ddc0bab33476
 
 > **new LazyArray**\<`T`\>(`type`, `length?`, `lengthType?`): `LazyArrayT`\<`T`\>
 
-Defined in: [array.ts:14](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/array.ts#L14)
+Defined in: [array.ts:14](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/array.ts#L14)
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [array.ts:14](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff
 
 > `optional` **length**: [`LengthLike`](../wiki/@chr33s.pdf-restructure.TypeAlias.LengthLike)
 
-Defined in: [array.ts:11](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/array.ts#L11)
+Defined in: [array.ts:11](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/array.ts#L11)
 
 #### Inherited from
 
@@ -62,7 +62,7 @@ Defined in: [array.ts:11](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff
 
 > **lengthType**: `LengthType`
 
-Defined in: [array.ts:12](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/array.ts#L12)
+Defined in: [array.ts:12](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/array.ts#L12)
 
 #### Inherited from
 
@@ -74,7 +74,7 @@ Defined in: [array.ts:12](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff
 
 > **type**: `any`
 
-Defined in: [array.ts:10](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/array.ts#L10)
+Defined in: [array.ts:10](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/array.ts#L10)
 
 #### Inherited from
 
@@ -86,7 +86,7 @@ Defined in: [array.ts:10](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff
 
 > **decode**(`stream`, `parent?`): `LazyArray`\<`T`\>
 
-Defined in: [lazy-array.ts:63](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/lazy-array.ts#L63)
+Defined in: [lazy-array.ts:63](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/lazy-array.ts#L63)
 
 #### Parameters
 
@@ -112,7 +112,7 @@ Defined in: [lazy-array.ts:63](https://github.com/chr33s/pdf/blob/29ddc0bab33476
 
 > **encode**(`stream`, `value`, `ctx?`): `void`
 
-Defined in: [lazy-array.ts:87](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/lazy-array.ts#L87)
+Defined in: [lazy-array.ts:87](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/lazy-array.ts#L87)
 
 #### Parameters
 
@@ -142,7 +142,7 @@ Defined in: [lazy-array.ts:87](https://github.com/chr33s/pdf/blob/29ddc0bab33476
 
 > **fromBuffer**(`buffer`): `LazyArray`
 
-Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/base.ts#L5)
+Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/base.ts#L5)
 
 #### Parameters
 
@@ -164,7 +164,7 @@ Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3e
 
 > **size**(`value?`, `ctx?`): `number`
 
-Defined in: [lazy-array.ts:82](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/lazy-array.ts#L82)
+Defined in: [lazy-array.ts:82](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/lazy-array.ts#L82)
 
 #### Parameters
 
@@ -190,7 +190,7 @@ Defined in: [lazy-array.ts:82](https://github.com/chr33s/pdf/blob/29ddc0bab33476
 
 > **toBuffer**(`value`): `Uint8Array`
 
-Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/base.ts#L10)
+Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/restructure/src/base.ts#L10)
 
 #### Parameters
 

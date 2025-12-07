@@ -2,7 +2,7 @@
 
 # Interface: SinglelineTextLayout
 
-Defined in: [packages/pdf/src/api/text/layout.ts:303](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L303)
+Defined in: [packages/pdf/src/api/text/layout.ts:302](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L302)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/api/text/layout.ts:303](https://github.com/chr33s/
 
 > **bounds**: [`LayoutBounds`](../wiki/@chr33s.pdf..Interface.LayoutBounds)
 
-Defined in: [packages/pdf/src/api/text/layout.ts:304](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L304)
+Defined in: [packages/pdf/src/api/text/layout.ts:303](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L303)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [packages/pdf/src/api/text/layout.ts:304](https://github.com/chr33s/
 
 > **fontSize**: `number`
 
-Defined in: [packages/pdf/src/api/text/layout.ts:306](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L306)
+Defined in: [packages/pdf/src/api/text/layout.ts:305](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L305)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [packages/pdf/src/api/text/layout.ts:306](https://github.com/chr33s/
 
 > **line**: [`TextPosition`](../wiki/@chr33s.pdf..Interface.TextPosition)
 
-Defined in: [packages/pdf/src/api/text/layout.ts:305](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/text/layout.ts#L305)
+Defined in: [packages/pdf/src/api/text/layout.ts:304](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/api/text/layout.ts#L304)

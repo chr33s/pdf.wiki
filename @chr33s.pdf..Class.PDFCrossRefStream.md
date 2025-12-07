@@ -2,7 +2,7 @@
 
 # Class: PDFCrossRefStream
 
-Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:46](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L46)
+Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:46](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L46)
 
 Entries should be added using the [[addDeletedEntry]],
 [[addUncompressedEntry]], and [[addCompressedEntry]] methods
@@ -18,7 +18,7 @@ Entries should be added using the [[addDeletedEntry]],
 
 > `protected` **contents**: `Uint8Array`\<`ArrayBufferLike`\> \| `undefined`
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:9](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-flate-stream.ts#L9)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:9](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-flate-stream.ts#L9)
 
 #### Inherited from
 
@@ -30,7 +30,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:9](https://git
 
 > `readonly` **dict**: [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:10](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-stream.ts#L10)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:10](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/objects/pdf-stream.ts#L10)
 
 #### Inherited from
 
@@ -42,7 +42,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:10](https://github.com/
 
 > `protected` `readonly` **encode**: `boolean`
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:10](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-flate-stream.ts#L10)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:10](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-flate-stream.ts#L10)
 
 #### Inherited from
 
@@ -54,7 +54,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:10](https://gi
 
 > **addCompressedEntry**(`ref`, `objectStreamRef`, `index`): `void`
 
-Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:90](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L90)
+Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:90](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L90)
 
 #### Parameters
 
@@ -80,7 +80,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:90](https:
 
 > **addDeletedEntry**(`ref`, `nextFreeObjectNumber`): `void`
 
-Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:72](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L72)
+Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:72](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L72)
 
 #### Parameters
 
@@ -102,7 +102,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:72](https:
 
 > **addUncompressedEntry**(`ref`, `offset`): `void`
 
-Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:81](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L81)
+Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:81](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L81)
 
 #### Parameters
 
@@ -124,7 +124,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:81](https:
 
 > **clone**(`context?`): `PDFCrossRefStream`
 
-Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:99](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L99)
+Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:99](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L99)
 
 #### Parameters
 
@@ -146,7 +146,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:99](https:
 
 > **copyBytesInto**(`buffer`, `offset`): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:56](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-stream.ts#L56)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:56](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/objects/pdf-stream.ts#L56)
 
 #### Parameters
 
@@ -172,7 +172,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:56](https://github.com/
 
 > **getContents**(): `Uint8Array`
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:33](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-flate-stream.ts#L33)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:33](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-flate-stream.ts#L33)
 
 #### Returns
 
@@ -188,7 +188,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:33](https://gi
 
 > **getContentsSize**(): `number`
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:42](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-flate-stream.ts#L42)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:42](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-flate-stream.ts#L42)
 
 #### Returns
 
@@ -204,7 +204,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:42](https://gi
 
 > **getContentsString**(): `string`
 
-Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:104](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L104)
+Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:104](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L104)
 
 #### Returns
 
@@ -220,7 +220,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:104](https
 
 > **getUnencodedContents**(): `Uint8Array`
 
-Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:130](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L130)
+Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:130](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L130)
 
 #### Returns
 
@@ -236,7 +236,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:130](https
 
 > **getUnencodedContentsSize**(): `number`
 
-Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:157](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L157)
+Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:157](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L157)
 
 #### Returns
 
@@ -248,7 +248,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:157](https
 
 > **init**(): `Promise`\<`PDFCrossRefStream`\>
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:21](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-flate-stream.ts#L21)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:21](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-flate-stream.ts#L21)
 
 #### Returns
 
@@ -264,7 +264,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:21](https://gi
 
 > **invalidate**(): `void`
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:55](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-flate-stream.ts#L55)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:55](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-flate-stream.ts#L55)
 
 #### Returns
 
@@ -280,7 +280,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:55](https://gi
 
 > **isInitialized**(): `boolean`
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:29](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-flate-stream.ts#L29)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:29](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-flate-stream.ts#L29)
 
 #### Returns
 
@@ -296,7 +296,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:29](https://gi
 
 > **sizeInBytes**(): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:42](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-stream.ts#L42)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:42](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/objects/pdf-stream.ts#L42)
 
 #### Returns
 
@@ -312,7 +312,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:42](https://github.com/
 
 > **toString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:47](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-stream.ts#L47)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:47](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/objects/pdf-stream.ts#L47)
 
 #### Returns
 
@@ -328,7 +328,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:47](https://github.com/
 
 > **updateContents**(`contents`): `void`
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:50](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-flate-stream.ts#L50)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:50](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-flate-stream.ts#L50)
 
 #### Parameters
 
@@ -350,7 +350,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:50](https://gi
 
 > **updateDict**(): `void`
 
-Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:163](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L163)
+Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:163](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L163)
 
 #### Returns
 
@@ -366,7 +366,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:163](https
 
 > `static` **create**(`dict`, `encode`): `PDFCrossRefStream`
 
-Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:47](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L47)
+Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:47](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L47)
 
 #### Parameters
 
@@ -388,7 +388,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:47](https:
 
 > `static` **of**(`dict`, `entries`, `encode`): `PDFCrossRefStream`
 
-Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:53](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L53)
+Defined in: [packages/pdf/src/core/structures/pdf-cross-ref-stream.ts:53](https://github.com/chr33s/pdf/blob/d6835336d1efbc97010b4af6809f71d5f2bc0444/packages/pdf/src/core/structures/pdf-cross-ref-stream.ts#L53)
 
 #### Parameters
 
