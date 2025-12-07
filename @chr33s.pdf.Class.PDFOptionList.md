@@ -2,7 +2,7 @@
 
 # Class: PDFOptionList
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:35](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L35)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:35](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L35)
 
 Represents an option list field of a [[PDFForm]].
 
@@ -24,7 +24,7 @@ more than one option (see [[PDFOptionList.isMultiselect]]).
 
 > `readonly` **acroField**: [`PDFAcroListBox`](../wiki/@chr33s.pdf.Class.PDFAcroListBox)
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:52](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L52)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:52](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L52)
 
 The low-level PDFAcroListBox wrapped by this option list.
 
@@ -38,7 +38,7 @@ The low-level PDFAcroListBox wrapped by this option list.
 
 > `readonly` **doc**: [`PDFDocument`](../wiki/@chr33s.pdf.Class.PDFDocument)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:84](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L84)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:84](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L84)
 
 The document to which this field belongs.
 
@@ -52,7 +52,7 @@ The document to which this field belongs.
 
 > `readonly` **ref**: [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:81](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L81)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:81](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L81)
 
 The unique reference assigned to this field within the document.
 
@@ -66,7 +66,7 @@ The unique reference assigned to this field within the document.
 
 > **addOptions**(`options`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:150](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L150)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:150](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L150)
 
 Add to the list of options that are available for this option list. Users
 will be able to select these values in a PDF reader. In addition to the
@@ -98,7 +98,7 @@ New options that should be available in this option list.
 
 > **addToPage**(`page`, `options?`): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:418](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L418)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:418](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L418)
 
 Show this option list on the specified page. For example:
 ```js
@@ -149,7 +149,7 @@ The options to be used when adding this option list widget.
 
 > **clear**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:224](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L224)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:224](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L224)
 
 Clear all selected values for this option list. This operation is
 equivalent to selecting an empty list. This method will update the
@@ -173,7 +173,7 @@ This method will mark this option list as dirty. See
 
 > `protected` **createImageAppearanceStream**(`widget`, `image`, `alignment`): [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:417](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L417)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:417](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L417)
 
 Create a FormXObject of the supplied image and add it to context.
 The FormXObject size is calculated based on the widget (including
@@ -215,7 +215,7 @@ The ref for the FormXObject that was added to the context.
 
 > `protected` **createWidget**(`options`): [`PDFWidgetAnnotation`](../wiki/@chr33s.pdf.Class.PDFWidgetAnnotation)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:261](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L261)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:261](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L261)
 
 #### Parameters
 
@@ -283,7 +283,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:261](https://github.com/chr3
 
 > **defaultUpdateAppearances**(`font`): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:488](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L488)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:488](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L488)
 
 Update the appearance streams for each of this option list's widgets using
 the default appearance provider for option lists. For example:
@@ -315,7 +315,7 @@ The font to be used for creating the appearance streams.
 
 > **disableExporting**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:235](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L235)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:235](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L235)
 
 Indicate that this field's value should **not** be exported when the form
 is submitted in a PDF reader. For example:
@@ -338,7 +338,7 @@ field.disableExporting()
 
 > **disableMultiselect**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:342](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L342)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:342](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L342)
 
 Do not allow users to select more than one option from this option list.
 For example:
@@ -357,7 +357,7 @@ optionList.disableMultiselect()
 
 > **disableReadOnly**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:158](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L158)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:158](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L158)
 
 Allow users to interact with this field and change its value in PDF
 readers via mouse and keyboard input. For example:
@@ -380,7 +380,7 @@ field.disableReadOnly()
 
 > **disableRequired**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:196](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L196)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:196](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L196)
 
 Do not require this field to have a value when the form is submitted.
 For example:
@@ -403,7 +403,7 @@ field.disableRequired()
 
 > **disableSelectOnClick**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:386](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L386)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:386](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L386)
 
 Wait to store the option selected by a user until they leave this option
 list field (by clicking outside of it - on another field, for example).
@@ -423,7 +423,7 @@ optionList.disableSelectOnClick()
 
 > **disableSorting**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:304](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L304)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:304](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L304)
 
 Do not always display the options of this option list in alphabetical
 order. Instead, display the options in whichever order they were added
@@ -443,7 +443,7 @@ optionList.disableSorting()
 
 > **enableExporting**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:223](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L223)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:223](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L223)
 
 Indicate that this field's value should be exported when the form is
 submitted in a PDF reader. For example:
@@ -466,7 +466,7 @@ field.enableExporting()
 
 > **enableMultiselect**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:330](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L330)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:330](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L330)
 
 Allow users to select more than one option from this option list.
 For example:
@@ -485,7 +485,7 @@ optionList.enableMultiselect()
 
 > **enableReadOnly**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:146](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L146)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:146](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L146)
 
 Prevent PDF readers from allowing users to interact with this field or
 change its value. The field will not respond to mouse or keyboard input.
@@ -511,7 +511,7 @@ prefilled by software before being displayed to the user.
 
 > **enableRequired**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:184](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L184)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:184](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L184)
 
 Require this field to have a value when the form is submitted.
 For example:
@@ -534,7 +534,7 @@ field.enableRequired()
 
 > **enableSelectOnClick**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:373](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L373)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:373](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L373)
 
 Store the option selected by a user immediately after the user clicks the
 option. Do not wait for the user to leave this option list field (by
@@ -554,7 +554,7 @@ optionList.enableSelectOnClick()
 
 > **enableSorting**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:291](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L291)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:291](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L291)
 
 Always display the options of this option list in alphabetical order,
 irrespective of the order in which the options were added to this option
@@ -575,7 +575,7 @@ optionList.enableSorting()
 
 > **getName**(): `string`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:116](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L116)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:116](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L116)
 
 Get the fully qualified name of this field. For example:
 ```js
@@ -611,7 +611,7 @@ The fully qualified name of this field.
 
 > **getOptions**(): `string`[]
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:73](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L73)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:73](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L73)
 
 Get the list of available options for this option list. These options will
 be displayed to users who view this option list in a PDF reader.
@@ -634,7 +634,7 @@ The options for this option list.
 
 > **getSelected**(): `string`[]
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:90](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L90)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:90](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L90)
 
 Get the selected options for this option list. These are the values that
 were selected by a human user via a PDF reader, or programatically via
@@ -658,7 +658,7 @@ The selected options for this option list.
 
 > `protected` **isDirty**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:257](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L257)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:257](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L257)
 
 #### Returns
 
@@ -674,7 +674,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:257](https://github.com/chr3
 
 > **isExported**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:211](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L211)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:211](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L211)
 
 Returns `true` if this field's value should be exported when the form is
 submitted. See [[PDFField.enableExporting]] and
@@ -701,7 +701,7 @@ Whether or not this field's value should be exported.
 
 > **isMultiselect**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:318](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L318)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:318](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L318)
 
 Returns `true` if multiple options can be selected from this option list.
 See [[PDFOptionList.enableMultiselect]] and
@@ -723,7 +723,7 @@ Whether or not multiple options can be selected.
 
 > **isReadOnly**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:131](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L131)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:131](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L131)
 
 Returns `true` if this field is read only. This means that PDF readers
 will not allow users to interact with the field or change its value. See
@@ -750,7 +750,7 @@ Whether or not this is a read only field.
 
 > **isRequired**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:172](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L172)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:172](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L172)
 
 Returns `true` if this field must have a value when the form is submitted.
 See [[PDFField.enableRequired]] and [[PDFField.disableRequired]].
@@ -776,7 +776,7 @@ Whether or not this field is required.
 
 > **isSelectOnClick**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:360](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L360)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:360](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L360)
 
 Returns `true` if the option selected by a user is stored, or "committed",
 when the user clicks the option. The alternative is that the user's
@@ -802,7 +802,7 @@ Whether or not options are selected immediately after they are
 
 > **isSorted**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:277](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L277)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:277](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L277)
 
 Returns `true` if the options of this option list are always displayed
 in alphabetical order, irrespective of the order in which the options
@@ -825,7 +825,7 @@ Whether or not this option list is sorted.
 
 > `protected` **markAsClean**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:253](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L253)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:253](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L253)
 
 #### Returns
 
@@ -841,7 +841,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:253](https://github.com/chr3
 
 > `protected` **markAsDirty**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:249](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L249)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:249](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L249)
 
 #### Returns
 
@@ -857,7 +857,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:249](https://github.com/chr3
 
 > **needsAppearancesUpdate**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:465](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L465)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:465](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L465)
 
 Returns `true` if this option list has been marked as dirty, or if any of
 this option list's widgets do not have an appearance stream. For example:
@@ -882,7 +882,7 @@ Whether or not this option list needs an appearance update.
 
 > **select**(`options`, `merge`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:186](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L186)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:186](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L186)
 
 Select one or more values for this option list. This operation is analogous
 to a human user opening the option list in a PDF reader and clicking on one
@@ -922,7 +922,7 @@ Whether or not existing selections should be preserved.
 
 > **setFontSize**(`fontSize`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:260](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L260)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:260](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L260)
 
 Set the font size for this field. Larger font sizes will result in larger
 text being displayed when PDF readers render this option list. Font sizes
@@ -959,7 +959,7 @@ The font size to be used when rendering text in this field.
 
 > **setOptions**(`options`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:126](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L126)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:126](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L126)
 
 Set the list of options that are available for this option list. These are
 the values that will be available for users to select when they view this
@@ -1007,7 +1007,7 @@ The options that should be available in this option list.
 
 > **updateAppearances**(`font`, `provider?`): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:509](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L509)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:509](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L509)
 
 Update the appearance streams for each of this option list's widgets using
 the given appearance provider. If no `provider` is passed, the default
@@ -1046,7 +1046,7 @@ Optionally, the appearance provider to be used for
 
 > `protected` **updateOnOffWidgetAppearance**(`widget`, `onValue`, `__namedParameters`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:336](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L336)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:336](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L336)
 
 #### Parameters
 
@@ -1076,7 +1076,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:336](https://github.com/chr3
 
 > `protected` **updateWidgetAppearances**(`widget`, `__namedParameters`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:348](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L348)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:348](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L348)
 
 #### Parameters
 
@@ -1102,7 +1102,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:348](https://github.com/chr3
 
 > `protected` **updateWidgetAppearanceWithFont**(`widget`, `font`, `__namedParameters`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:324](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L324)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:324](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L324)
 
 #### Parameters
 
@@ -1132,7 +1132,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:324](https://github.com/chr3
 
 > `static` **of**(`acroListBox`, `ref`, `doc`): `PDFOptionList`
 
-Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:48](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-option-list.ts#L48)
+Defined in: [packages/pdf/src/api/form/pdf-option-list.ts:48](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-option-list.ts#L48)
 
 > **NOTE:** You probably don't want to call this method directly. Instead,
 > consider using the [[PDFForm.getOptionList]] method, which will create

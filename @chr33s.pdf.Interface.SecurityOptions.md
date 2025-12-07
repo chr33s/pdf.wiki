@@ -2,7 +2,7 @@
 
 # Interface: SecurityOptions
 
-Defined in: [packages/pdf/src/core/security/pdf-security.ts:47](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/security/pdf-security.ts#L47)
+Defined in: [packages/pdf/src/core/security/pdf-security.ts:47](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/security/pdf-security.ts#L47)
 
 Interface options for security
  SecurityOptions
@@ -13,7 +13,7 @@ Interface options for security
 
 > `optional` **ownerPassword**: `string`
 
-Defined in: [packages/pdf/src/core/security/pdf-security.ts:53](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/security/pdf-security.ts#L53)
+Defined in: [packages/pdf/src/core/security/pdf-security.ts:53](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/security/pdf-security.ts#L53)
 
 Password that provides unlimited access to the encrypted document.
 
@@ -25,7 +25,7 @@ Opening encrypted document with owner password allows full (owner) access to the
 
 > `optional` **permissions**: `UserPermissions`
 
-Defined in: [packages/pdf/src/core/security/pdf-security.ts:62](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/security/pdf-security.ts#L62)
+Defined in: [packages/pdf/src/core/security/pdf-security.ts:62](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/security/pdf-security.ts#L62)
 
 Object representing user permissions enforced on the document. See UserPermissions.
 
@@ -35,7 +35,7 @@ Object representing user permissions enforced on the document. See UserPermissio
 
 > `optional` **userPassword**: `string`
 
-Defined in: [packages/pdf/src/core/security/pdf-security.ts:59](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/security/pdf-security.ts#L59)
+Defined in: [packages/pdf/src/core/security/pdf-security.ts:59](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/security/pdf-security.ts#L59)
 
 Password that restricts reader according to the defined permissions.
 

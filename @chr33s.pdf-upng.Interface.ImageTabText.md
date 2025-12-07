@@ -2,7 +2,7 @@
 
 # Interface: ImageTabText
 
-Defined in: [upng.ts:1534](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/upng/src/upng.ts#L1534)
+Defined in: [upng.ts:1534](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/upng/src/upng.ts#L1534)
 
 ## Indexable
 

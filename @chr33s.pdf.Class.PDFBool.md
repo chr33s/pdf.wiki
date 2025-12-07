@@ -2,7 +2,7 @@
 
 # Class: PDFBool
 
-Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:7](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-bool.ts#L7)
+Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:7](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-bool.ts#L7)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:7](https://github.com/chr
 
 > `readonly` `static` **False**: `PDFBool`
 
-Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:9](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-bool.ts#L9)
+Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:9](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-bool.ts#L9)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:9](https://github.com/chr
 
 > `readonly` `static` **True**: `PDFBool`
 
-Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:8](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-bool.ts#L8)
+Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:8](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-bool.ts#L8)
 
 ## Methods
 
@@ -30,7 +30,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:8](https://github.com/chr
 
 > **asBoolean**(): `boolean`
 
-Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:19](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-bool.ts#L19)
+Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:19](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-bool.ts#L19)
 
 #### Returns
 
@@ -42,7 +42,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:19](https://github.com/ch
 
 > **clone**(): `PDFBool`
 
-Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:23](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-bool.ts#L23)
+Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:23](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-bool.ts#L23)
 
 #### Returns
 
@@ -58,7 +58,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:23](https://github.com/ch
 
 > **copyBytesInto**(`buffer`, `offset`): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:35](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-bool.ts#L35)
+Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:35](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-bool.ts#L35)
 
 #### Parameters
 
@@ -84,7 +84,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:35](https://github.com/ch
 
 > **sizeInBytes**(): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:31](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-bool.ts#L31)
+Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:31](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-bool.ts#L31)
 
 #### Returns
 
@@ -100,7 +100,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:31](https://github.com/ch
 
 > **toString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:27](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-bool.ts#L27)
+Defined in: [packages/pdf/src/core/objects/pdf-bool.ts:27](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-bool.ts#L27)
 
 #### Returns
 

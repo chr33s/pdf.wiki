@@ -2,7 +2,7 @@
 
 # Class: PDFNumber
 
-Defined in: [packages/pdf/src/core/objects/pdf-number.ts:5](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-number.ts#L5)
+Defined in: [packages/pdf/src/core/objects/pdf-number.ts:5](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-number.ts#L5)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-number.ts:5](https://github.com/c
 
 > **asNumber**(): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-number.ts:17](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-number.ts#L17)
+Defined in: [packages/pdf/src/core/objects/pdf-number.ts:17](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-number.ts#L17)
 
 #### Returns
 
@@ -26,7 +26,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-number.ts:17](https://github.com/
 
 > **clone**(): `PDFNumber`
 
-Defined in: [packages/pdf/src/core/objects/pdf-number.ts:26](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-number.ts#L26)
+Defined in: [packages/pdf/src/core/objects/pdf-number.ts:26](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-number.ts#L26)
 
 #### Returns
 
@@ -42,7 +42,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-number.ts:26](https://github.com/
 
 > **copyBytesInto**(`buffer`, `offset`): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-number.ts:38](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-number.ts#L38)
+Defined in: [packages/pdf/src/core/objects/pdf-number.ts:38](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-number.ts#L38)
 
 #### Parameters
 
@@ -68,7 +68,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-number.ts:38](https://github.com/
 
 > **sizeInBytes**(): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-number.ts:34](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-number.ts#L34)
+Defined in: [packages/pdf/src/core/objects/pdf-number.ts:34](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-number.ts#L34)
 
 #### Returns
 
@@ -84,7 +84,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-number.ts:34](https://github.com/
 
 > **toString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-number.ts:30](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-number.ts#L30)
+Defined in: [packages/pdf/src/core/objects/pdf-number.ts:30](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-number.ts#L30)
 
 #### Returns
 
@@ -100,7 +100,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-number.ts:30](https://github.com/
 
 > **value**(): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-number.ts:22](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-number.ts#L22)
+Defined in: [packages/pdf/src/core/objects/pdf-number.ts:22](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-number.ts#L22)
 
 #### Returns
 
@@ -116,7 +116,7 @@ in favor of [[PDFNumber.asNumber]]
 
 > `static` **of**(`value`): `PDFNumber`
 
-Defined in: [packages/pdf/src/core/objects/pdf-number.ts:6](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-number.ts#L6)
+Defined in: [packages/pdf/src/core/objects/pdf-number.ts:6](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-number.ts#L6)
 
 #### Parameters
 

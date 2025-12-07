@@ -2,7 +2,7 @@
 
 # Abstract Class: Base\<T\>
 
-Defined in: [base.ts:4](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/base.ts#L4)
+Defined in: [base.ts:4](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/restructure/src/base.ts#L4)
 
 ## Extended by
 
@@ -39,7 +39,7 @@ Defined in: [base.ts:4](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0
 
 > **fromBuffer**(`buffer`): `T`
 
-Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/base.ts#L5)
+Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/restructure/src/base.ts#L5)
 
 #### Parameters
 
@@ -57,7 +57,7 @@ Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0
 
 > **toBuffer**(`value`): `Uint8Array`
 
-Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/base.ts#L10)
+Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/restructure/src/base.ts#L10)
 
 #### Parameters
 

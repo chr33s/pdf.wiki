@@ -2,7 +2,7 @@
 
 # Class: PDFCrossRefSection
 
-Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:15](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/document/pdf-cross-ref-section.ts#L15)
+Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:15](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/document/pdf-cross-ref-section.ts#L15)
 
 Entries should be added using the [[addEntry]] and [[addDeletedEntry]]
 methods **in order of ascending object number**.
@@ -13,7 +13,7 @@ methods **in order of ascending object number**.
 
 > **addDeletedEntry**(`ref`, `nextFreeObjectNumber`): `void`
 
-Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:39](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/document/pdf-cross-ref-section.ts#L39)
+Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:39](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/document/pdf-cross-ref-section.ts#L39)
 
 #### Parameters
 
@@ -35,7 +35,7 @@ Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:39](https:/
 
 > **addEntry**(`ref`, `offset`): `void`
 
-Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:35](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/document/pdf-cross-ref-section.ts#L35)
+Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:35](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/document/pdf-cross-ref-section.ts#L35)
 
 #### Parameters
 
@@ -57,7 +57,7 @@ Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:35](https:/
 
 > **copyBytesInto**(`buffer`, `offset`): `number`
 
-Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:77](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/document/pdf-cross-ref-section.ts#L77)
+Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:77](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/document/pdf-cross-ref-section.ts#L77)
 
 #### Parameters
 
@@ -79,7 +79,7 @@ Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:77](https:/
 
 > **sizeInBytes**(): `number`
 
-Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:63](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/document/pdf-cross-ref-section.ts#L63)
+Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:63](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/document/pdf-cross-ref-section.ts#L63)
 
 #### Returns
 
@@ -91,7 +91,7 @@ Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:63](https:/
 
 > **toString**(): `string`
 
-Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:43](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/document/pdf-cross-ref-section.ts#L43)
+Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:43](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/document/pdf-cross-ref-section.ts#L43)
 
 #### Returns
 
@@ -103,7 +103,7 @@ Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:43](https:/
 
 > `static` **create**(): `PDFCrossRefSection`
 
-Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:16](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/document/pdf-cross-ref-section.ts#L16)
+Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:16](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/document/pdf-cross-ref-section.ts#L16)
 
 #### Returns
 
@@ -115,7 +115,7 @@ Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:16](https:/
 
 > `static` **createEmpty**(): `PDFCrossRefSection`
 
-Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:23](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/document/pdf-cross-ref-section.ts#L23)
+Defined in: [packages/pdf/src/core/document/pdf-cross-ref-section.ts:23](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/document/pdf-cross-ref-section.ts#L23)
 
 #### Returns
 

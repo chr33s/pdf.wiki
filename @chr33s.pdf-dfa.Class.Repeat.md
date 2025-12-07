@@ -2,7 +2,7 @@
 
 # Class: Repeat
 
-Defined in: [nodes.ts:178](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L178)
+Defined in: [nodes.ts:178](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L178)
 
 Represents a repetition.
 e.g. `a+`, `b*`, or `c?`
@@ -17,7 +17,7 @@ e.g. `a+`, `b*`, or `c?`
 
 > **new Repeat**(`expression`, `op`): `Repeat`
 
-Defined in: [nodes.ts:182](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L182)
+Defined in: [nodes.ts:182](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L182)
 
 #### Parameters
 
@@ -43,7 +43,7 @@ Defined in: [nodes.ts:182](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c
 
 > `readonly` **expression**: [`ExpressionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.ExpressionNode)
 
-Defined in: [nodes.ts:179](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L179)
+Defined in: [nodes.ts:179](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L179)
 
 ***
 
@@ -51,7 +51,7 @@ Defined in: [nodes.ts:179](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c
 
 > `readonly` **followpos**: `Set`\<[`PositionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.PositionNode)\>
 
-Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L20)
+Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L20)
 
 #### Inherited from
 
@@ -63,7 +63,7 @@ Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5
 
 > `readonly` **op**: [`RepeatOperator`](../wiki/@chr33s.pdf-dfa.TypeAlias.RepeatOperator)
 
-Defined in: [nodes.ts:180](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L180)
+Defined in: [nodes.ts:180](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L180)
 
 ## Accessors
 
@@ -73,7 +73,7 @@ Defined in: [nodes.ts:180](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c
 
 > **get** **firstpos**(): `Set`\<[`PositionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.PositionNode)\>
 
-Defined in: [nodes.ts:192](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L192)
+Defined in: [nodes.ts:192](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L192)
 
 ##### Returns
 
@@ -87,7 +87,7 @@ Defined in: [nodes.ts:192](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c
 
 > **get** **lastpos**(): `Set`\<[`PositionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.PositionNode)\>
 
-Defined in: [nodes.ts:196](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L196)
+Defined in: [nodes.ts:196](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L196)
 
 ##### Returns
 
@@ -101,7 +101,7 @@ Defined in: [nodes.ts:196](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c
 
 > **get** **nullable**(): `boolean`
 
-Defined in: [nodes.ts:188](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L188)
+Defined in: [nodes.ts:188](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L188)
 
 ##### Returns
 
@@ -113,7 +113,7 @@ Defined in: [nodes.ts:188](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c
 
 > **calcFollowpos**(): `void`
 
-Defined in: [nodes.ts:200](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L200)
+Defined in: [nodes.ts:200](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L200)
 
 #### Returns
 
@@ -129,7 +129,7 @@ Defined in: [nodes.ts:200](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c
 
 > **copy**(): `Repeat`
 
-Defined in: [nodes.ts:209](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L209)
+Defined in: [nodes.ts:209](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/dfa/src/nodes.ts#L209)
 
 #### Returns
 

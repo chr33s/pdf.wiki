@@ -2,7 +2,7 @@
 
 # Interface: Grayscale
 
-Defined in: [packages/pdf/src/api/colors.ts:20](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/colors.ts#L20)
+Defined in: [packages/pdf/src/api/colors.ts:20](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/colors.ts#L20)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/api/colors.ts:20](https://github.com/chr33s/pdf/bl
 
 > **gray**: `number`
 
-Defined in: [packages/pdf/src/api/colors.ts:22](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/colors.ts#L22)
+Defined in: [packages/pdf/src/api/colors.ts:22](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/colors.ts#L22)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [packages/pdf/src/api/colors.ts:22](https://github.com/chr33s/pdf/bl
 
 > **type**: `"Grayscale"`
 
-Defined in: [packages/pdf/src/api/colors.ts:21](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/colors.ts#L21)
+Defined in: [packages/pdf/src/api/colors.ts:21](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/colors.ts#L21)

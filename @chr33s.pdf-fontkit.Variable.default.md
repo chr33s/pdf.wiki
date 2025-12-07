@@ -2,26 +2,6 @@
 
 # Variable: default
 
-> `const` **default**: [`FontkitRegistry`](../wiki/@chr33s.pdf-fontkit.Interface.FontkitRegistry) & `object`
+> `const` **default**: `Fontkit`
 
-Defined in: [base.ts:123](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/fontkit/src/base.ts#L123)
-
-## Type Declaration
-
-### defaultLanguage
-
-> **defaultLanguage**: `string`
-
-### setDefaultLanguage()
-
-> **setDefaultLanguage**: (`lang?`) => `void`
-
-#### Parameters
-
-##### lang?
-
-`string`
-
-#### Returns
-
-`void`
+Defined in: [base.ts:136](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/fontkit/src/base.ts#L136)

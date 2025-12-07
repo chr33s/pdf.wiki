@@ -2,7 +2,7 @@
 
 # Class: PDFRadioGroup
 
-Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:40](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-radio-group.ts#L40)
+Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:40](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-radio-group.ts#L40)
 
 Represents a radio group field of a [[PDFForm]].
 
@@ -30,7 +30,7 @@ state at the same type **if** they represent the same underlying value (see
 
 > `readonly` **acroField**: [`PDFAcroRadioButton`](../wiki/@chr33s.pdf.Class.PDFAcroRadioButton)
 
-Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:58](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-radio-group.ts#L58)
+Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:58](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-radio-group.ts#L58)
 
 The low-level PDFAcroRadioButton wrapped by this radio group.
 
@@ -44,7 +44,7 @@ The low-level PDFAcroRadioButton wrapped by this radio group.
 
 > `readonly` **doc**: [`PDFDocument`](../wiki/@chr33s.pdf.Class.PDFDocument)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:84](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L84)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:84](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L84)
 
 The document to which this field belongs.
 
@@ -58,7 +58,7 @@ The document to which this field belongs.
 
 > `readonly` **ref**: [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:81](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L81)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:81](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L81)
 
 The unique reference assigned to this field within the document.
 
@@ -72,7 +72,7 @@ The unique reference assigned to this field within the document.
 
 > **addOptionToPage**(`option`, `page`, `options?`): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:332](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-radio-group.ts#L332)
+Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:332](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-radio-group.ts#L332)
 
 Add a new radio button to this group on the specified page. For example:
 ```js
@@ -127,7 +127,7 @@ The options to be used when adding the radio button widget.
 
 > **clear**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:202](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-radio-group.ts#L202)
+Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:202](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-radio-group.ts#L202)
 
 Clear any selected option for this dropdown. This will result in all
 radio buttons in this group being toggled off. This method will update
@@ -151,7 +151,7 @@ This method will mark this radio group as dirty. See
 
 > `protected` **createImageAppearanceStream**(`widget`, `image`, `alignment`): [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:417](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L417)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:417](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L417)
 
 Create a FormXObject of the supplied image and add it to context.
 The FormXObject size is calculated based on the widget (including
@@ -193,7 +193,7 @@ The ref for the FormXObject that was added to the context.
 
 > `protected` **createWidget**(`options`): [`PDFWidgetAnnotation`](../wiki/@chr33s.pdf.Class.PDFWidgetAnnotation)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:261](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L261)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:261](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L261)
 
 #### Parameters
 
@@ -261,7 +261,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:261](https://github.com/chr3
 
 > **defaultUpdateAppearances**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:403](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-radio-group.ts#L403)
+Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:403](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-radio-group.ts#L403)
 
 Update the appearance streams for each of this group's radio button widgets
 using the default appearance provider for radio groups. For example:
@@ -284,7 +284,7 @@ radioGroup.defaultUpdateAppearances()
 
 > **disableExporting**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:235](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L235)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:235](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L235)
 
 Indicate that this field's value should **not** be exported when the form
 is submitted in a PDF reader. For example:
@@ -307,7 +307,7 @@ field.disableExporting()
 
 > **disableMutualExclusion**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:301](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-radio-group.ts#L301)
+Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:301](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-radio-group.ts#L301)
 
 When the user clicks a radio button in this group only it will be selected.
 No other radio buttons in the group will be selected, even if they share
@@ -330,7 +330,7 @@ radio buttons in the group.
 
 > **disableOffToggling**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:250](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-radio-group.ts#L250)
+Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:250](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-radio-group.ts#L250)
 
 Prevent users from clicking on selected radio buttons in this group to
 toggle them off. Clicking on a selected radio button will have no effect.
@@ -351,7 +351,7 @@ radioGroup.disableOffToggling()
 
 > **disableReadOnly**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:158](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L158)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:158](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L158)
 
 Allow users to interact with this field and change its value in PDF
 readers via mouse and keyboard input. For example:
@@ -374,7 +374,7 @@ field.disableReadOnly()
 
 > **disableRequired**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:196](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L196)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:196](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L196)
 
 Do not require this field to have a value when the form is submitted.
 For example:
@@ -397,7 +397,7 @@ field.disableRequired()
 
 > **enableExporting**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:223](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L223)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:223](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L223)
 
 Indicate that this field's value should be exported when the form is
 submitted in a PDF reader. For example:
@@ -420,7 +420,7 @@ field.enableExporting()
 
 > **enableMutualExclusion**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:285](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-radio-group.ts#L285)
+Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:285](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-radio-group.ts#L285)
 
 When the user clicks a radio button in this group it will be selected. In
 addition, any other radio buttons in this group that share the same
@@ -443,7 +443,7 @@ radio buttons in the group.
 
 > **enableOffToggling**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:236](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-radio-group.ts#L236)
+Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:236](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-radio-group.ts#L236)
 
 Allow users to click on selected radio buttons in this group to toggle
 them off. For example:
@@ -468,7 +468,7 @@ radioGroup.enableOffToggling()
 
 > **enableReadOnly**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:146](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L146)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:146](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L146)
 
 Prevent PDF readers from allowing users to interact with this field or
 change its value. The field will not respond to mouse or keyboard input.
@@ -494,7 +494,7 @@ prefilled by software before being displayed to the user.
 
 > **enableRequired**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:184](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L184)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:184](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L184)
 
 Require this field to have a value when the form is submitted.
 For example:
@@ -517,7 +517,7 @@ field.enableRequired()
 
 > **getName**(): `string`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:116](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L116)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:116](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L116)
 
 Get the fully qualified name of this field. For example:
 ```js
@@ -553,7 +553,7 @@ The fully qualified name of this field.
 
 > **getOptions**(): `string`[]
 
-Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:81](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-radio-group.ts#L81)
+Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:81](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-radio-group.ts#L81)
 
 Get the list of available options for this radio group. Each option is
 represented by a radio button. These radio buttons are displayed at
@@ -578,7 +578,7 @@ The options for this radio group.
 
 > **getSelected**(): `string` \| `undefined`
 
-Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:104](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-radio-group.ts#L104)
+Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:104](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-radio-group.ts#L104)
 
 Get the selected option for this radio group. The selected option is
 represented by the radio button in this group that is turned on. At most
@@ -603,7 +603,7 @@ The selected option for this radio group.
 
 > `protected` **isDirty**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:257](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L257)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:257](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L257)
 
 #### Returns
 
@@ -619,7 +619,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:257](https://github.com/chr3
 
 > **isExported**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:211](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L211)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:211](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L211)
 
 Returns `true` if this field's value should be exported when the form is
 submitted. See [[PDFField.enableExporting]] and
@@ -646,7 +646,7 @@ Whether or not this field's value should be exported.
 
 > **isMutuallyExclusive**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:269](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-radio-group.ts#L269)
+Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:269](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-radio-group.ts#L269)
 
 Returns `true` if the radio buttons in this group are mutually exclusive.
 This means that when the user selects a radio button, only that specific
@@ -672,7 +672,7 @@ if (radioGroup.isMutuallyExclusive()) console.log('Mutual exclusion is enabled')
 
 > **isOffToggleable**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:218](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-radio-group.ts#L218)
+Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:218](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-radio-group.ts#L218)
 
 Returns `true` if users can click on radio buttons in this group to toggle
 them off. The alternative is that once a user clicks on a radio button
@@ -694,7 +694,7 @@ if (radioGroup.isOffToggleable()) console.log('Off toggling is enabled')
 
 > **isReadOnly**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:131](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L131)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:131](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L131)
 
 Returns `true` if this field is read only. This means that PDF readers
 will not allow users to interact with the field or change its value. See
@@ -721,7 +721,7 @@ Whether or not this is a read only field.
 
 > **isRequired**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:172](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L172)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:172](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L172)
 
 Returns `true` if this field must have a value when the form is submitted.
 See [[PDFField.enableRequired]] and [[PDFField.disableRequired]].
@@ -747,7 +747,7 @@ Whether or not this field is required.
 
 > `protected` **markAsClean**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:253](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L253)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:253](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L253)
 
 #### Returns
 
@@ -763,7 +763,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:253](https://github.com/chr3
 
 > `protected` **markAsDirty**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:249](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L249)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:249](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L249)
 
 #### Returns
 
@@ -779,7 +779,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:249](https://github.com/chr3
 
 > **needsAppearancesUpdate**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:381](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-radio-group.ts#L381)
+Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:381](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-radio-group.ts#L381)
 
 Returns `true` if any of this group's radio button widgets do not have an
 appearance stream for their current state. For example:
@@ -804,7 +804,7 @@ Whether or not this radio group needs an appearance update.
 
 > **select**(`option`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:165](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-radio-group.ts#L165)
+Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:165](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-radio-group.ts#L165)
 
 Select an option for this radio group. This operation is analogous to a
 human user clicking one of the radio buttons in this group via a PDF
@@ -843,7 +843,7 @@ The option to be selected.
 
 > **updateAppearances**(`provider?`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:430](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-radio-group.ts#L430)
+Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:430](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-radio-group.ts#L430)
 
 Update the appearance streams for each of this group's radio button widgets
 using the given appearance provider. If no `provider` is passed, the
@@ -878,7 +878,7 @@ Optionally, the appearance provider to be used for
 
 > `protected` **updateOnOffWidgetAppearance**(`widget`, `onValue`, `__namedParameters`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:336](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L336)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:336](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L336)
 
 #### Parameters
 
@@ -908,7 +908,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:336](https://github.com/chr3
 
 > `protected` **updateWidgetAppearances**(`widget`, `__namedParameters`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:348](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L348)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:348](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L348)
 
 #### Parameters
 
@@ -934,7 +934,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:348](https://github.com/chr3
 
 > `protected` **updateWidgetAppearanceWithFont**(`widget`, `font`, `__namedParameters`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:324](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-field.ts#L324)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:324](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-field.ts#L324)
 
 #### Parameters
 
@@ -964,7 +964,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:324](https://github.com/chr3
 
 > `static` **of**(`acroRadioButton`, `ref`, `doc`): `PDFRadioGroup`
 
-Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:54](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/pdf-radio-group.ts#L54)
+Defined in: [packages/pdf/src/api/form/pdf-radio-group.ts:54](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/api/form/pdf-radio-group.ts#L54)
 
 > **NOTE:** You probably don't want to call this method directly. Instead,
 > consider using the [[PDFForm.getOptionList]] method, which will create an

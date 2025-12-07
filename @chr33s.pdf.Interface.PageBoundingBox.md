@@ -2,7 +2,7 @@
 
 # Interface: PageBoundingBox
 
-Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:30](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L30)
+Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:30](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L30)
 
 Represents a page bounding box.
 Usually `left` and `bottom` are 0 and right, top are equal
@@ -24,7 +24,7 @@ to width, height if you want to clip to the whole page.
 
 > **bottom**: `number`
 
-Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:32](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L32)
+Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:32](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L32)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:32](https://gi
 
 > **left**: `number`
 
-Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:31](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L31)
+Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:31](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L31)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:31](https://gi
 
 > **right**: `number`
 
-Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:33](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L33)
+Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:33](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L33)
 
 ***
 
@@ -48,4 +48,4 @@ Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:33](https://gi
 
 > **top**: `number`
 
-Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:34](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L34)
+Defined in: [packages/pdf/src/core/embedders/pdf-page-embedder.ts:34](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/embedders/pdf-page-embedder.ts#L34)

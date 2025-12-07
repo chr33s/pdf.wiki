@@ -2,7 +2,7 @@
 
 # Class: ViewerPreferences
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:105](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L105)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:105](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L105)
 
 ## Methods
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:105](https:
 
 > **getCenterWindow**(): `boolean`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:246](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L246)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:246](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L246)
 
 Returns `true` if PDF readers should position the document's window in the
 center of the screen.
@@ -27,7 +27,7 @@ Whether or not to center the document window.
 
 > **getDisplayDocTitle**(): `boolean`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:257](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L257)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:257](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L257)
 
 Returns `true` if the window's title bar should display the document
 `Title`, taken from the document metadata (see [[PDFDocument.getTitle]]).
@@ -46,7 +46,7 @@ Whether to display the document title.
 
 > **getDuplex**(): [`Duplex`](../wiki/@chr33s.pdf.TypeAlias.Duplex) \| `undefined`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:295](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L295)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:295](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L295)
 
 Returns the paper handling option that should be used when printing the
 file from the print dialog.
@@ -63,7 +63,7 @@ The paper handling option.
 
 > **getFitWindow**(): `boolean`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:237](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L237)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:237](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L237)
 
 Returns `true` if PDF readers should resize the document's window to fit
 the size of the first displayed page.
@@ -80,7 +80,7 @@ Whether or not the window should be resized to fit.
 
 > **getHideMenubar**(): `boolean`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:218](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L218)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:218](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L218)
 
 Returns `true` if PDF readers should hide the menu bar when displaying this
 document.
@@ -97,7 +97,7 @@ Whether or not the menu bar should be hidden.
 
 > **getHideToolbar**(): `boolean`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:209](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L209)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:209](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L209)
 
 Returns `true` if PDF readers should hide the toolbar menus when displaying
 this document.
@@ -114,7 +114,7 @@ Whether or not toolbars should be hidden.
 
 > **getHideWindowUI**(): `boolean`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:228](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L228)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:228](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L228)
 
 Returns `true` if PDF readers should hide the user interface elements in
 the document's window (such as scroll bars and navigation controls),
@@ -132,7 +132,7 @@ Whether or not user interface elements should be hidden.
 
 > **getNonFullScreenPageMode**(): [`NonFullScreenPageMode`](../wiki/@chr33s.pdf.TypeAlias.NonFullScreenPageMode)
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:266](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L266)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:266](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L266)
 
 Returns the page mode, which tells the PDF reader how to display the
 document after exiting full-screen mode.
@@ -149,7 +149,7 @@ The page mode after exiting full-screen mode.
 
 > **getNumCopies**(): `number`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:350](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L350)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:350](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L350)
 
 Returns the number of copies to be printed when the print dialog is opened
 for this document.
@@ -166,7 +166,7 @@ The default number of copies to be printed.
 
 > **getPickTrayByPDFSize**(): `boolean` \| `undefined`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:306](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L306)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:306](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L306)
 
 Returns `true` if the PDF page size should be used to select the input
 paper tray.
@@ -184,7 +184,7 @@ Whether or not the PDF page size should be used to select the
 
 > **getPrintPageRange**(): `PageRange`[]
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:327](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L327)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:327](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L327)
 
 Returns an array of page number ranges, which are the values used to
 initialize the print dialog box when the file is printed. Each range
@@ -213,7 +213,7 @@ An array of objects, each with the properties `start` and `end`,
 
 > **getPrintScaling**(): [`PrintScaling`](../wiki/@chr33s.pdf.TypeAlias.PrintScaling)
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:285](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L285)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:285](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L285)
 
 Returns the page scaling option that the PDF reader should select when the
 print dialog is displayed.
@@ -230,7 +230,7 @@ The page scaling option.
 
 > **getReadingDirection**(): [`ReadingDirection`](../wiki/@chr33s.pdf.TypeAlias.ReadingDirection)
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:275](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L275)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:275](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L275)
 
 Returns the predominant reading order for text.
 
@@ -246,7 +246,7 @@ The text reading order.
 
 > `protected` **lookupBool**(`key`): [`PDFBool`](../wiki/@chr33s.pdf.Class.PDFBool) \| `undefined`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:123](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L123)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:123](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L123)
 
 #### Parameters
 
@@ -264,7 +264,7 @@ Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:123](https:
 
 > `protected` **lookupName**(`key`): [`PDFName`](../wiki/@chr33s.pdf.Class.PDFName) \| `undefined`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:129](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L129)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:129](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L129)
 
 #### Parameters
 
@@ -282,7 +282,7 @@ Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:129](https:
 
 > **setCenterWindow**(`centerWindow`): `void`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:400](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L400)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:400](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L400)
 
 Choose whether the PDF reader should position the document's window in the
 center of the screen.
@@ -305,7 +305,7 @@ center of the screen.
 
 > **setDisplayDocTitle**(`displayTitle`): `void`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:411](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L411)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:411](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L411)
 
 Choose whether the window's title bar should display the document `Title`
 taken from the document metadata (see [[PDFDocument.setTitle]]). If
@@ -329,7 +329,7 @@ taken from the document metadata (see [[PDFDocument.setTitle]]). If
 
 > **setDuplex**(`duplex`): `void`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:504](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L504)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:504](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L504)
 
 Choose the paper handling option that should be selected by default in the
 print dialog.
@@ -361,7 +361,7 @@ The double or single sided printing option.
 
 > **setFitWindow**(`fitWindow`): `void`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:390](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L390)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:390](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L390)
 
 Choose whether the PDF reader should resize the document's window to fit
 the size of the first displayed page.
@@ -384,7 +384,7 @@ the size of the first displayed page.
 
 > **setHideMenubar**(`hideMenubar`): `void`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:369](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L369)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:369](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L369)
 
 Choose whether the PDF reader's menu bar should be hidden while the
 document is active.
@@ -407,7 +407,7 @@ document is active.
 
 > **setHideToolbar**(`hideToolbar`): `void`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:359](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L359)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:359](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L359)
 
 Choose whether the PDF reader's toolbars should be hidden while the
 document is active.
@@ -430,7 +430,7 @@ document is active.
 
 > **setHideWindowUI**(`hideWindowUI`): `void`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:380](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L380)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:380](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L380)
 
 Choose whether the PDF reader should hide user interface elements in the
 document's window (such as scroll bars and navigation controls), leaving
@@ -454,7 +454,7 @@ only the document's contents displayed.
 
 > **setNonFullScreenPageMode**(`nonFullScreenPageMode`): `void`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:438](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L438)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:438](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L438)
 
 Choose how the PDF reader should display the document upon exiting
 full-screen mode. This entry is meaningful only if the value of the
@@ -493,7 +493,7 @@ How the document should be displayed upon
 
 > **setNumCopies**(`numCopies`): `void`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:574](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L574)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:574](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L574)
 
 Choose the default number of copies to be printed when the print dialog is
 opened for this file.
@@ -516,7 +516,7 @@ The default number of copies.
 
 > **setPickTrayByPDFSize**(`pickTrayByPDFSize`): `void`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:523](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L523)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:523](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L523)
 
 Choose whether the PDF document's page size should be used to select the
 input paper tray when printing. This setting influences only the preset
@@ -546,7 +546,7 @@ by size.
 
 > **setPrintPageRange**(`printPageRange`): `void`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:554](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L554)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:554](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L554)
 
 Choose the page numbers used to initialize the print dialog box when the
 file is printed. The first page of the PDF file is denoted by 0.
@@ -589,7 +589,7 @@ An object or array of objects, each with the
 
 > **setPrintScaling**(`printScaling`): `void`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:483](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L483)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:483](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L483)
 
 Choose the page scaling option that should be selected when a print dialog
 is displayed for this document.
@@ -621,7 +621,7 @@ The print scaling option.
 
 > **setReadingDirection**(`readingDirection`): `void`
 
-Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:462](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/interactive/viewer-preferences.ts#L462)
+Defined in: [packages/pdf/src/core/interactive/viewer-preferences.ts:462](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/interactive/viewer-preferences.ts#L462)
 
 Choose the predominant reading order for text.
 

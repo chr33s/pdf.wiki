@@ -2,7 +2,7 @@
 
 # Class: PDFName
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:21](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L21)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:21](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L21)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:21](https://github.com/ch
 
 > `readonly` **encodedName**: `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:22](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L22)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:22](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L22)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:22](https://github.com/ch
 
 > `readonly` `static` **Annots**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:47](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L47)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:47](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L47)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:47](https://github.com/ch
 
 > `readonly` `static` **ArtBox**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:49](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L49)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:49](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L49)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:49](https://github.com/ch
 
 > `readonly` `static` **Author**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:54](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L54)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:54](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L54)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:54](https://github.com/ch
 
 > `readonly` `static` **BleedBox**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:50](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L50)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:50](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L50)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:50](https://github.com/ch
 
 > `readonly` `static` **Contents**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:42](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L42)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:42](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L42)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:42](https://github.com/ch
 
 > `readonly` `static` **CreationDate**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:59](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L59)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:59](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L59)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:59](https://github.com/ch
 
 > `readonly` `static` **Creator**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:56](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L56)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:56](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L56)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:56](https://github.com/ch
 
 > `readonly` `static` **CropBox**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:51](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L51)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:51](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L51)
 
 ***
 
@@ -86,7 +86,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:51](https://github.com/ch
 
 > `readonly` `static` **ExtGState**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:41](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L41)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:41](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L41)
 
 ***
 
@@ -94,7 +94,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:41](https://github.com/ch
 
 > `readonly` `static` **FlateDecode**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:37](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L37)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:37](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L37)
 
 ***
 
@@ -102,7 +102,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:37](https://github.com/ch
 
 > `readonly` `static` **Font**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:39](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L39)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:39](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L39)
 
 ***
 
@@ -110,7 +110,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:39](https://github.com/ch
 
 > `readonly` `static` **Keywords**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:57](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L57)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:57](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L57)
 
 ***
 
@@ -118,7 +118,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:57](https://github.com/ch
 
 > `readonly` `static` **Length**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:36](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L36)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:36](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L36)
 
 ***
 
@@ -126,7 +126,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:36](https://github.com/ch
 
 > `readonly` `static` **MediaBox**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:45](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L45)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:45](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L45)
 
 ***
 
@@ -134,7 +134,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:45](https://github.com/ch
 
 > `readonly` `static` **ModDate**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:60](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L60)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:60](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L60)
 
 ***
 
@@ -142,7 +142,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:60](https://github.com/ch
 
 > `readonly` `static` **Page**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:46](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L46)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:46](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L46)
 
 ***
 
@@ -150,7 +150,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:46](https://github.com/ch
 
 > `readonly` `static` **Parent**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:44](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L44)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:44](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L44)
 
 ***
 
@@ -158,7 +158,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:44](https://github.com/ch
 
 > `readonly` `static` **Producer**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:58](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L58)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:58](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L58)
 
 ***
 
@@ -166,7 +166,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:58](https://github.com/ch
 
 > `readonly` `static` **Resources**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:38](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L38)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:38](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L38)
 
 ***
 
@@ -174,7 +174,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:38](https://github.com/ch
 
 > `readonly` `static` **Rotate**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:52](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L52)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:52](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L52)
 
 ***
 
@@ -182,7 +182,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:52](https://github.com/ch
 
 > `readonly` `static` **Subject**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:55](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L55)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:55](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L55)
 
 ***
 
@@ -190,7 +190,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:55](https://github.com/ch
 
 > `readonly` `static` **Title**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:53](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L53)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:53](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L53)
 
 ***
 
@@ -198,7 +198,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:53](https://github.com/ch
 
 > `readonly` `static` **TrimBox**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:48](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L48)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:48](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L48)
 
 ***
 
@@ -206,7 +206,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:48](https://github.com/ch
 
 > `readonly` `static` **Type**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:43](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L43)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:43](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L43)
 
 ***
 
@@ -214,7 +214,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:43](https://github.com/ch
 
 > `readonly` `static` **XObject**: `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:40](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L40)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:40](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L40)
 
 ## Methods
 
@@ -222,7 +222,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:40](https://github.com/ch
 
 > **asBytes**(): `Uint8Array`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:84](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L84)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:84](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L84)
 
 #### Returns
 
@@ -234,7 +234,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:84](https://github.com/ch
 
 > **asString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:135](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L135)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:135](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L135)
 
 #### Returns
 
@@ -246,7 +246,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:135](https://github.com/c
 
 > **clone**(): `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:144](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L144)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:144](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L144)
 
 #### Returns
 
@@ -262,7 +262,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:144](https://github.com/c
 
 > **copyBytesInto**(`buffer`, `offset`): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:156](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L156)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:156](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L156)
 
 #### Parameters
 
@@ -288,7 +288,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:156](https://github.com/c
 
 > **decodeText**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:130](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L130)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:130](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L130)
 
 #### Returns
 
@@ -300,7 +300,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:130](https://github.com/c
 
 > **sizeInBytes**(): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:152](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L152)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:152](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L152)
 
 #### Returns
 
@@ -316,7 +316,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:152](https://github.com/c
 
 > **toString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:148](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L148)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:148](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L148)
 
 #### Returns
 
@@ -332,7 +332,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-name.ts:148](https://github.com/c
 
 > **value**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:140](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L140)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:140](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L140)
 
 #### Returns
 
@@ -348,7 +348,7 @@ in favor of [[PDFName.asString]]
 
 > `static` **of**(`name`): `PDFName`
 
-Defined in: [packages/pdf/src/core/objects/pdf-name.ts:24](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-name.ts#L24)
+Defined in: [packages/pdf/src/core/objects/pdf-name.ts:24](https://github.com/chr33s/pdf/blob/e05eec3f36ef4e4a3a7ed7b3fa43d84b90a79482/packages/pdf/src/core/objects/pdf-name.ts#L24)
 
 #### Parameters
 
