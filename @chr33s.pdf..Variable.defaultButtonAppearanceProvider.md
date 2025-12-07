@@ -4,4 +4,4 @@
 
 > `const` **defaultButtonAppearanceProvider**: [`AppearanceProviderFor`](../wiki/@chr33s.pdf..TypeAlias.AppearanceProviderFor)\<[`PDFButton`](../wiki/@chr33s.pdf..Class.PDFButton)\>
 
-Defined in: [packages/pdf/src/api/form/appearances.ts:324](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/appearances.ts#L324)
+Defined in: [packages/pdf/src/api/form/appearances.ts:324](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/appearances.ts#L324)

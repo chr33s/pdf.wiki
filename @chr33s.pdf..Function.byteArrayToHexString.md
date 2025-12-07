@@ -4,7 +4,7 @@
 
 > **byteArrayToHexString**(`array`): `string`
 
-Defined in: [packages/pdf/src/utils/arrays.ts:157](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/utils/arrays.ts#L157)
+Defined in: [packages/pdf/src/utils/arrays.ts:157](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/utils/arrays.ts#L157)
 
 ## Parameters
 

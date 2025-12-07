@@ -2,7 +2,7 @@
 
 # Class: MissingKeywordError
 
-Defined in: [packages/pdf/src/core/errors.ts:216](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/errors.ts#L216)
+Defined in: [packages/pdf/src/core/errors.ts:216](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/errors.ts#L216)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/errors.ts:216](https://github.com/chr33s/pdf/
 
 > **new MissingKeywordError**(`pos`, `keyword`): `MissingKeywordError`
 
-Defined in: [packages/pdf/src/core/errors.ts:217](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/errors.ts#L217)
+Defined in: [packages/pdf/src/core/errors.ts:217](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/errors.ts#L217)
 
 #### Parameters
 

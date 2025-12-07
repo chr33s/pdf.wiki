@@ -2,7 +2,7 @@
 
 # Interface: SetTitleOptions
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:48](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/pdf-document-options.ts#L48)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:48](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document-options.ts#L48)
 
 ## Properties
 
@@ -10,4 +10,4 @@ Defined in: [packages/pdf/src/api/pdf-document-options.ts:48](https://github.com
 
 > **showInWindowTitleBar**: `boolean`
 
-Defined in: [packages/pdf/src/api/pdf-document-options.ts:49](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/pdf-document-options.ts#L49)
+Defined in: [packages/pdf/src/api/pdf-document-options.ts:49](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-document-options.ts#L49)

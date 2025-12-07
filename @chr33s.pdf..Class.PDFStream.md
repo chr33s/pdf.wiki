@@ -2,7 +2,7 @@
 
 # Class: PDFStream
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:9](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-stream.ts#L9)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:9](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-stream.ts#L9)
 
 ## Extends
 
@@ -19,7 +19,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:9](https://github.com/c
 
 > **new PDFStream**(`dict`): `PDFStream`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:12](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-stream.ts#L12)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:12](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-stream.ts#L12)
 
 #### Parameters
 
@@ -41,7 +41,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:12](https://github.com/
 
 > `readonly` **dict**: [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:10](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-stream.ts#L10)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:10](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-stream.ts#L10)
 
 ## Methods
 
@@ -49,7 +49,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:10](https://github.com/
 
 > **clone**(`_context?`): `PDFStream`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:17](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-stream.ts#L17)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:17](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-stream.ts#L17)
 
 #### Parameters
 
@@ -71,7 +71,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:17](https://github.com/
 
 > **copyBytesInto**(`buffer`, `offset`): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:56](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-stream.ts#L56)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:56](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-stream.ts#L56)
 
 #### Parameters
 
@@ -97,7 +97,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:56](https://github.com/
 
 > **getContents**(): `Uint8Array`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:25](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-stream.ts#L25)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:25](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-stream.ts#L25)
 
 #### Returns
 
@@ -109,7 +109,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:25](https://github.com/
 
 > **getContentsSize**(): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:29](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-stream.ts#L29)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:29](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-stream.ts#L29)
 
 #### Returns
 
@@ -121,7 +121,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:29](https://github.com/
 
 > **getContentsString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:21](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-stream.ts#L21)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:21](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-stream.ts#L21)
 
 #### Returns
 
@@ -133,7 +133,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:21](https://github.com/
 
 > **sizeInBytes**(): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:42](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-stream.ts#L42)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:42](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-stream.ts#L42)
 
 #### Returns
 
@@ -149,7 +149,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:42](https://github.com/
 
 > **toString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:47](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-stream.ts#L47)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:47](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-stream.ts#L47)
 
 #### Returns
 
@@ -165,7 +165,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:47](https://github.com/
 
 > **updateContents**(`_contents`): `void`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:33](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-stream.ts#L33)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:33](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-stream.ts#L33)
 
 #### Parameters
 
@@ -183,7 +183,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:33](https://github.com/
 
 > **updateDict**(): `void`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:37](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-stream.ts#L37)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:37](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-stream.ts#L37)
 
 #### Returns
 

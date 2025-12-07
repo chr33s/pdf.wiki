@@ -2,7 +2,7 @@
 
 # Class: Boolean
 
-Defined in: [boolean.ts:5](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/restructure/src/boolean.ts#L5)
+Defined in: [boolean.ts:5](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/boolean.ts#L5)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [boolean.ts:5](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > **new Boolean**(`type`): `BooleanT`
 
-Defined in: [boolean.ts:8](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/restructure/src/boolean.ts#L8)
+Defined in: [boolean.ts:8](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/boolean.ts#L8)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [boolean.ts:8](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > **type**: `any`
 
-Defined in: [boolean.ts:6](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/restructure/src/boolean.ts#L6)
+Defined in: [boolean.ts:6](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/boolean.ts#L6)
 
 ## Methods
 
@@ -44,7 +44,7 @@ Defined in: [boolean.ts:6](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > **decode**(`stream`, `parent?`): `boolean`
 
-Defined in: [boolean.ts:13](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/restructure/src/boolean.ts#L13)
+Defined in: [boolean.ts:13](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/boolean.ts#L13)
 
 #### Parameters
 
@@ -66,7 +66,7 @@ Defined in: [boolean.ts:13](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c
 
 > **encode**(`stream`, `value`, `parent?`): `void`
 
-Defined in: [boolean.ts:21](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/restructure/src/boolean.ts#L21)
+Defined in: [boolean.ts:21](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/boolean.ts#L21)
 
 #### Parameters
 
@@ -92,7 +92,7 @@ Defined in: [boolean.ts:21](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c
 
 > **fromBuffer**(`buffer`): `boolean`
 
-Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/restructure/src/base.ts#L5)
+Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/base.ts#L5)
 
 #### Parameters
 
@@ -114,7 +114,7 @@ Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c
 
 > **size**(`value?`, `parent?`): `number`
 
-Defined in: [boolean.ts:17](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/restructure/src/boolean.ts#L17)
+Defined in: [boolean.ts:17](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/boolean.ts#L17)
 
 #### Parameters
 
@@ -136,7 +136,7 @@ Defined in: [boolean.ts:17](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c
 
 > **toBuffer**(`value`): `Uint8Array`
 
-Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/restructure/src/base.ts#L10)
+Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/base.ts#L10)
 
 #### Parameters
 

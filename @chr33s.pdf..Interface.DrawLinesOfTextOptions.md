@@ -2,7 +2,7 @@
 
 # Interface: DrawLinesOfTextOptions
 
-Defined in: [packages/pdf/src/api/operations.ts:100](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/operations.ts#L100)
+Defined in: [packages/pdf/src/api/operations.ts:100](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/operations.ts#L100)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/api/operations.ts:100](https://github.com/chr33s/p
 
 > `optional` **clipSpaces**: [`Space`](../wiki/@chr33s.pdf..TypeAlias.Space)[]
 
-Defined in: [packages/pdf/src/api/operations.ts:58](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/operations.ts#L58)
+Defined in: [packages/pdf/src/api/operations.ts:58](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/operations.ts#L58)
 
 #### Inherited from
 
@@ -26,7 +26,7 @@ Defined in: [packages/pdf/src/api/operations.ts:58](https://github.com/chr33s/pd
 
 > **color**: [`Color`](../wiki/@chr33s.pdf..TypeAlias.Color)
 
-Defined in: [packages/pdf/src/api/operations.ts:48](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/operations.ts#L48)
+Defined in: [packages/pdf/src/api/operations.ts:48](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/operations.ts#L48)
 
 #### Inherited from
 
@@ -38,7 +38,7 @@ Defined in: [packages/pdf/src/api/operations.ts:48](https://github.com/chr33s/pd
 
 > **font**: `string` \| [`PDFName`](../wiki/@chr33s.pdf..Class.PDFName)
 
-Defined in: [packages/pdf/src/api/operations.ts:49](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/operations.ts#L49)
+Defined in: [packages/pdf/src/api/operations.ts:49](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/operations.ts#L49)
 
 #### Inherited from
 
@@ -50,7 +50,7 @@ Defined in: [packages/pdf/src/api/operations.ts:49](https://github.com/chr33s/pd
 
 > `optional` **graphicsState**: `string` \| [`PDFName`](../wiki/@chr33s.pdf..Class.PDFName)
 
-Defined in: [packages/pdf/src/api/operations.ts:56](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/operations.ts#L56)
+Defined in: [packages/pdf/src/api/operations.ts:56](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/operations.ts#L56)
 
 #### Inherited from
 
@@ -62,7 +62,7 @@ Defined in: [packages/pdf/src/api/operations.ts:56](https://github.com/chr33s/pd
 
 > **lineHeight**: `number` \| [`PDFNumber`](../wiki/@chr33s.pdf..Class.PDFNumber)
 
-Defined in: [packages/pdf/src/api/operations.ts:101](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/operations.ts#L101)
+Defined in: [packages/pdf/src/api/operations.ts:101](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/operations.ts#L101)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [packages/pdf/src/api/operations.ts:101](https://github.com/chr33s/p
 
 > `optional` **matrix**: [`TransformationMatrix`](../wiki/@chr33s.pdf..TypeAlias.TransformationMatrix)
 
-Defined in: [packages/pdf/src/api/operations.ts:57](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/operations.ts#L57)
+Defined in: [packages/pdf/src/api/operations.ts:57](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/operations.ts#L57)
 
 #### Inherited from
 
@@ -82,7 +82,7 @@ Defined in: [packages/pdf/src/api/operations.ts:57](https://github.com/chr33s/pd
 
 > `optional` **renderMode**: [`TextRenderingMode`](../wiki/@chr33s.pdf..TypeAlias.TextRenderingMode)
 
-Defined in: [packages/pdf/src/api/operations.ts:61](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/operations.ts#L61)
+Defined in: [packages/pdf/src/api/operations.ts:61](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/operations.ts#L61)
 
 #### Inherited from
 
@@ -94,7 +94,7 @@ Defined in: [packages/pdf/src/api/operations.ts:61](https://github.com/chr33s/pd
 
 > **rotate**: [`Rotation`](../wiki/@chr33s.pdf..TypeAlias.Rotation)
 
-Defined in: [packages/pdf/src/api/operations.ts:51](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/operations.ts#L51)
+Defined in: [packages/pdf/src/api/operations.ts:51](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/operations.ts#L51)
 
 #### Inherited from
 
@@ -106,7 +106,7 @@ Defined in: [packages/pdf/src/api/operations.ts:51](https://github.com/chr33s/pd
 
 > **size**: `number` \| [`PDFNumber`](../wiki/@chr33s.pdf..Class.PDFNumber)
 
-Defined in: [packages/pdf/src/api/operations.ts:50](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/operations.ts#L50)
+Defined in: [packages/pdf/src/api/operations.ts:50](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/operations.ts#L50)
 
 #### Inherited from
 
@@ -118,7 +118,7 @@ Defined in: [packages/pdf/src/api/operations.ts:50](https://github.com/chr33s/pd
 
 > `optional` **strokeColor**: [`Color`](../wiki/@chr33s.pdf..TypeAlias.Color)
 
-Defined in: [packages/pdf/src/api/operations.ts:60](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/operations.ts#L60)
+Defined in: [packages/pdf/src/api/operations.ts:60](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/operations.ts#L60)
 
 #### Inherited from
 
@@ -130,7 +130,7 @@ Defined in: [packages/pdf/src/api/operations.ts:60](https://github.com/chr33s/pd
 
 > `optional` **strokeWidth**: `number`
 
-Defined in: [packages/pdf/src/api/operations.ts:59](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/operations.ts#L59)
+Defined in: [packages/pdf/src/api/operations.ts:59](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/operations.ts#L59)
 
 #### Inherited from
 
@@ -142,7 +142,7 @@ Defined in: [packages/pdf/src/api/operations.ts:59](https://github.com/chr33s/pd
 
 > **x**: `number` \| [`PDFNumber`](../wiki/@chr33s.pdf..Class.PDFNumber)
 
-Defined in: [packages/pdf/src/api/operations.ts:54](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/operations.ts#L54)
+Defined in: [packages/pdf/src/api/operations.ts:54](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/operations.ts#L54)
 
 #### Inherited from
 
@@ -154,7 +154,7 @@ Defined in: [packages/pdf/src/api/operations.ts:54](https://github.com/chr33s/pd
 
 > **xSkew**: [`Rotation`](../wiki/@chr33s.pdf..TypeAlias.Rotation)
 
-Defined in: [packages/pdf/src/api/operations.ts:52](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/operations.ts#L52)
+Defined in: [packages/pdf/src/api/operations.ts:52](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/operations.ts#L52)
 
 #### Inherited from
 
@@ -166,7 +166,7 @@ Defined in: [packages/pdf/src/api/operations.ts:52](https://github.com/chr33s/pd
 
 > **y**: `number` \| [`PDFNumber`](../wiki/@chr33s.pdf..Class.PDFNumber)
 
-Defined in: [packages/pdf/src/api/operations.ts:55](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/operations.ts#L55)
+Defined in: [packages/pdf/src/api/operations.ts:55](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/operations.ts#L55)
 
 #### Inherited from
 
@@ -178,7 +178,7 @@ Defined in: [packages/pdf/src/api/operations.ts:55](https://github.com/chr33s/pd
 
 > **ySkew**: [`Rotation`](../wiki/@chr33s.pdf..TypeAlias.Rotation)
 
-Defined in: [packages/pdf/src/api/operations.ts:53](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/operations.ts#L53)
+Defined in: [packages/pdf/src/api/operations.ts:53](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/operations.ts#L53)
 
 #### Inherited from
 

@@ -2,7 +2,7 @@
 
 # Class: Concatenation
 
-Defined in: [nodes.ts:130](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L130)
+Defined in: [nodes.ts:130](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/dfa/src/nodes.ts#L130)
 
 Represents a concatenation, or chain.
 e.g. `a b c`
@@ -17,7 +17,7 @@ e.g. `a b c`
 
 > **new Concatenation**(`a`, `b`): `Concatenation`
 
-Defined in: [nodes.ts:134](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L134)
+Defined in: [nodes.ts:134](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/dfa/src/nodes.ts#L134)
 
 #### Parameters
 
@@ -43,7 +43,7 @@ Defined in: [nodes.ts:134](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > `readonly` **a**: [`ExpressionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.ExpressionNode)
 
-Defined in: [nodes.ts:131](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L131)
+Defined in: [nodes.ts:131](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/dfa/src/nodes.ts#L131)
 
 ***
 
@@ -51,7 +51,7 @@ Defined in: [nodes.ts:131](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > `readonly` **b**: [`ExpressionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.ExpressionNode)
 
-Defined in: [nodes.ts:132](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L132)
+Defined in: [nodes.ts:132](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/dfa/src/nodes.ts#L132)
 
 ***
 
@@ -59,7 +59,7 @@ Defined in: [nodes.ts:132](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > `readonly` **followpos**: `Set`\<[`PositionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.PositionNode)\>
 
-Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L20)
+Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/dfa/src/nodes.ts#L20)
 
 #### Inherited from
 
@@ -73,7 +73,7 @@ Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c50
 
 > **get** **firstpos**(): `Set`\<[`PositionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.PositionNode)\>
 
-Defined in: [nodes.ts:144](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L144)
+Defined in: [nodes.ts:144](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/dfa/src/nodes.ts#L144)
 
 ##### Returns
 
@@ -87,7 +87,7 @@ Defined in: [nodes.ts:144](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > **get** **lastpos**(): `Set`\<[`PositionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.PositionNode)\>
 
-Defined in: [nodes.ts:153](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L153)
+Defined in: [nodes.ts:153](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/dfa/src/nodes.ts#L153)
 
 ##### Returns
 
@@ -101,7 +101,7 @@ Defined in: [nodes.ts:153](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > **get** **nullable**(): `boolean`
 
-Defined in: [nodes.ts:140](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L140)
+Defined in: [nodes.ts:140](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/dfa/src/nodes.ts#L140)
 
 ##### Returns
 
@@ -113,7 +113,7 @@ Defined in: [nodes.ts:140](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > **calcFollowpos**(): `void`
 
-Defined in: [nodes.ts:162](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L162)
+Defined in: [nodes.ts:162](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/dfa/src/nodes.ts#L162)
 
 #### Returns
 
@@ -129,7 +129,7 @@ Defined in: [nodes.ts:162](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > **copy**(): `Concatenation`
 
-Defined in: [nodes.ts:169](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L169)
+Defined in: [nodes.ts:169](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/dfa/src/nodes.ts#L169)
 
 #### Returns
 

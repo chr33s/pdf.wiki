@@ -2,7 +2,7 @@
 
 # Interface: FontkitRegistry
 
-Defined in: [base.ts:87](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/fontkit/src/base.ts#L87)
+Defined in: [base.ts:87](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/fontkit/src/base.ts#L87)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [base.ts:87](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509
 
 > **logErrors**: `boolean`
 
-Defined in: [base.ts:88](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/fontkit/src/base.ts#L88)
+Defined in: [base.ts:88](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/fontkit/src/base.ts#L88)
 
 ## Methods
 
@@ -20,7 +20,7 @@ Defined in: [base.ts:88](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509
 
 > **create**(`data`, `postscriptName?`): `Promise`\<[`FontInstance`](../wiki/@chr33s.pdf-fontkit..Interface.FontInstance)\>
 
-Defined in: [base.ts:90](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/fontkit/src/base.ts#L90)
+Defined in: [base.ts:90](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/fontkit/src/base.ts#L90)
 
 ##### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [base.ts:90](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509
 
 > **create**(`data`, `postscriptName?`): `Promise`\<[`FontInstance`](../wiki/@chr33s.pdf-fontkit..Interface.FontInstance)\>
 
-Defined in: [base.ts:91](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/fontkit/src/base.ts#L91)
+Defined in: [base.ts:91](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/fontkit/src/base.ts#L91)
 
 ##### Parameters
 
@@ -62,7 +62,7 @@ Defined in: [base.ts:91](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509
 
 > **registerFormat**(`format`): `void`
 
-Defined in: [base.ts:89](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/fontkit/src/base.ts#L89)
+Defined in: [base.ts:89](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/fontkit/src/base.ts#L89)
 
 #### Parameters
 

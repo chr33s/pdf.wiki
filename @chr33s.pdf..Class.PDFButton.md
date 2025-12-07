@@ -2,7 +2,7 @@
 
 # Class: PDFButton
 
-Defined in: [packages/pdf/src/api/form/pdf-button.ts:27](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-button.ts#L27)
+Defined in: [packages/pdf/src/api/form/pdf-button.ts:27](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-button.ts#L27)
 
 Represents a button field of a [[PDFForm]].
 
@@ -22,7 +22,7 @@ have a text label describing the action that they perform when clicked.
 
 > `readonly` **acroField**: [`PDFAcroPushButton`](../wiki/@chr33s.pdf..Class.PDFAcroPushButton)
 
-Defined in: [packages/pdf/src/api/form/pdf-button.ts:40](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-button.ts#L40)
+Defined in: [packages/pdf/src/api/form/pdf-button.ts:40](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-button.ts#L40)
 
 The low-level PDFAcroPushButton wrapped by this button.
 
@@ -36,7 +36,7 @@ The low-level PDFAcroPushButton wrapped by this button.
 
 > `readonly` **doc**: [`PDFDocument`](../wiki/@chr33s.pdf..Class.PDFDocument)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:84](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L84)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:84](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L84)
 
 The document to which this field belongs.
 
@@ -50,7 +50,7 @@ The document to which this field belongs.
 
 > `readonly` **ref**: [`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:81](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L81)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:81](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L81)
 
 The unique reference assigned to this field within the document.
 
@@ -64,7 +64,7 @@ The unique reference assigned to this field within the document.
 
 > **addToPage**(`text`, `page`, `options?`): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/form/pdf-button.ts:119](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-button.ts#L119)
+Defined in: [packages/pdf/src/api/form/pdf-button.ts:119](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-button.ts#L119)
 
 Show this button on the specified page with the given text. For example:
 ```js
@@ -113,7 +113,7 @@ This will create a new widget for this button field.
 
 > `protected` **createImageAppearanceStream**(`widget`, `image`, `alignment`): [`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:414](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L414)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:414](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L414)
 
 Create a FormXObject of the supplied image and add it to context.
 The FormXObject size is calculated based on the widget (including
@@ -149,7 +149,7 @@ The ref for the FormXObject that was added to the context.
 
 > `protected` **createWidget**(`options`): [`PDFWidgetAnnotation`](../wiki/@chr33s.pdf..Class.PDFWidgetAnnotation)
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:261](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L261)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:261](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L261)
 
 #### Parameters
 
@@ -217,7 +217,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:261](https://github.com/chr3
 
 > **defaultUpdateAppearances**(`font`): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/form/pdf-button.ts:188](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-button.ts#L188)
+Defined in: [packages/pdf/src/api/form/pdf-button.ts:188](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-button.ts#L188)
 
 Update the appearance streams for each of this button's widgets using
 the default appearance provider for buttons. For example:
@@ -247,7 +247,7 @@ button.defaultUpdateAppearances(helvetica)
 
 > **disableExporting**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:235](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L235)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:235](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L235)
 
 Indicate that this field's value should **not** be exported when the form
 is submitted in a PDF reader. For example:
@@ -270,7 +270,7 @@ field.disableExporting()
 
 > **disableReadOnly**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:158](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L158)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:158](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L158)
 
 Allow users to interact with this field and change its value in PDF
 readers via mouse and keyboard input. For example:
@@ -293,7 +293,7 @@ field.disableReadOnly()
 
 > **disableRequired**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:196](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L196)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:196](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L196)
 
 Do not require this field to have a value when the form is submitted.
 For example:
@@ -316,7 +316,7 @@ field.disableRequired()
 
 > **enableExporting**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:223](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L223)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:223](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L223)
 
 Indicate that this field's value should be exported when the form is
 submitted in a PDF reader. For example:
@@ -339,7 +339,7 @@ field.enableExporting()
 
 > **enableReadOnly**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:146](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L146)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:146](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L146)
 
 Prevent PDF readers from allowing users to interact with this field or
 change its value. The field will not respond to mouse or keyboard input.
@@ -365,7 +365,7 @@ prefilled by software before being displayed to the user.
 
 > **enableRequired**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:184](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L184)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:184](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L184)
 
 Require this field to have a value when the form is submitted.
 For example:
@@ -388,7 +388,7 @@ field.enableRequired()
 
 > **getName**(): `string`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:116](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L116)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:116](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L116)
 
 Get the fully qualified name of this field. For example:
 ```js
@@ -424,7 +424,7 @@ The fully qualified name of this field.
 
 > `protected` **isDirty**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:257](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L257)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:257](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L257)
 
 #### Returns
 
@@ -440,7 +440,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:257](https://github.com/chr3
 
 > **isExported**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:211](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L211)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:211](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L211)
 
 Returns `true` if this field's value should be exported when the form is
 submitted. See [[PDFField.enableExporting]] and
@@ -467,7 +467,7 @@ Whether or not this field's value should be exported.
 
 > **isReadOnly**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:131](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L131)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:131](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L131)
 
 Returns `true` if this field is read only. This means that PDF readers
 will not allow users to interact with the field or change its value. See
@@ -494,7 +494,7 @@ Whether or not this is a read only field.
 
 > **isRequired**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:172](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L172)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:172](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L172)
 
 Returns `true` if this field must have a value when the form is submitted.
 See [[PDFField.enableRequired]] and [[PDFField.disableRequired]].
@@ -520,7 +520,7 @@ Whether or not this field is required.
 
 > `protected` **markAsClean**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:253](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L253)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:253](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L253)
 
 #### Returns
 
@@ -536,7 +536,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:253](https://github.com/chr3
 
 > `protected` **markAsDirty**(): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:249](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L249)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:249](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L249)
 
 #### Returns
 
@@ -552,7 +552,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:249](https://github.com/chr3
 
 > **needsAppearancesUpdate**(): `boolean`
 
-Defined in: [packages/pdf/src/api/form/pdf-button.ts:166](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-button.ts#L166)
+Defined in: [packages/pdf/src/api/form/pdf-button.ts:166](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-button.ts#L166)
 
 Returns `true` if this button has been marked as dirty, or if any of this
 button's widgets do not have an appearance stream. For example:
@@ -577,7 +577,7 @@ Whether or not this button needs an appearance update.
 
 > **setFontSize**(`fontSize`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-button.ts:89](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-button.ts#L89)
+Defined in: [packages/pdf/src/api/form/pdf-button.ts:89](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-button.ts#L89)
 
 Set the font size for this field. Larger font sizes will result in larger
 text being displayed when PDF readers render this button. Font sizes may
@@ -612,7 +612,7 @@ button.setFontSize(15.7)
 
 > **setImage**(`image`, `alignment`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-button.ts:59](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-button.ts#L59)
+Defined in: [packages/pdf/src/api/form/pdf-button.ts:59](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-button.ts#L59)
 
 Display an image inside the bounds of this button's widgets. For example:
 ```js
@@ -642,7 +642,7 @@ This will update the appearances streams for each of this button's widgets.
 
 > **updateAppearances**(`font`, `provider?`): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/form/pdf-button.ts:210](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-button.ts#L210)
+Defined in: [packages/pdf/src/api/form/pdf-button.ts:210](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-button.ts#L210)
 
 Update the appearance streams for each of this button's widgets using
 the given appearance provider. If no `provider` is passed, the default
@@ -680,7 +680,7 @@ button.updateAppearances(helvetica, (field, widget, font) => {
 
 > `protected` **updateOnOffWidgetAppearance**(`widget`, `onValue`, `__namedParameters`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:336](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L336)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:336](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L336)
 
 #### Parameters
 
@@ -710,7 +710,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:336](https://github.com/chr3
 
 > `protected` **updateWidgetAppearances**(`widget`, `__namedParameters`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:348](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L348)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:348](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L348)
 
 #### Parameters
 
@@ -736,7 +736,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:348](https://github.com/chr3
 
 > `protected` **updateWidgetAppearanceWithFont**(`widget`, `font`, `__namedParameters`): `void`
 
-Defined in: [packages/pdf/src/api/form/pdf-field.ts:324](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-field.ts#L324)
+Defined in: [packages/pdf/src/api/form/pdf-field.ts:324](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-field.ts#L324)
 
 #### Parameters
 
@@ -766,7 +766,7 @@ Defined in: [packages/pdf/src/api/form/pdf-field.ts:324](https://github.com/chr3
 
 > `static` **of**(`acroPushButton`, `ref`, `doc`): `PDFButton`
 
-Defined in: [packages/pdf/src/api/form/pdf-button.ts:36](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/form/pdf-button.ts#L36)
+Defined in: [packages/pdf/src/api/form/pdf-button.ts:36](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/form/pdf-button.ts#L36)
 
 > **NOTE:** You probably don't want to call this method directly. Instead,
 > consider using the [[PDFForm.getButton]] method, which will create an

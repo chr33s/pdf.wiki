@@ -4,4 +4,4 @@
 
 > `const` **default**: [`CodePointTable`](../wiki/@chr33s.pdf-codepoints.TypeAlias.CodePointTable)
 
-Defined in: [index.ts:3](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/codepoints/src/index.ts#L3)
+Defined in: [index.ts:3](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/codepoints/src/index.ts#L3)

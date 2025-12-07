@@ -4,7 +4,7 @@
 
 > **buildRepetition**(`expression`, `min`, `max`): [`ExpressionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.ExpressionNode)
 
-Defined in: [nodes.ts:214](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/nodes.ts#L214)
+Defined in: [nodes.ts:214](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/dfa/src/nodes.ts#L214)
 
 ## Parameters
 

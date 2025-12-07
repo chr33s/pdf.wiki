@@ -2,7 +2,7 @@
 
 # Class: FileEmbedder
 
-Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:34](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/embedders/file-embedder.ts#L34)
+Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:34](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/file-embedder.ts#L34)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:34](https://github
 
 > `readonly` **fileName**: `string`
 
-Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:40](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/embedders/file-embedder.ts#L40)
+Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:40](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/file-embedder.ts#L40)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:40](https://github
 
 > `readonly` **options**: `EmbeddedFileOptions`
 
-Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:41](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/embedders/file-embedder.ts#L41)
+Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:41](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/file-embedder.ts#L41)
 
 ## Methods
 
@@ -26,7 +26,7 @@ Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:41](https://github
 
 > **embedIntoContext**(`context`, `ref?`): `Promise`\<[`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef)\>
 
-Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:49](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/embedders/file-embedder.ts#L49)
+Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:49](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/file-embedder.ts#L49)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:49](https://github
 
 > **getFileData**(): `Uint8Array`\<`ArrayBufferLike`\>
 
-Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:80](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/embedders/file-embedder.ts#L80)
+Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:80](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/file-embedder.ts#L80)
 
 #### Returns
 
@@ -60,7 +60,7 @@ Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:80](https://github
 
 > `static` **for**(`bytes`, `fileName`, `options`): `FileEmbedder`
 
-Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:35](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/embedders/file-embedder.ts#L35)
+Defined in: [packages/pdf/src/core/embedders/file-embedder.ts:35](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/embedders/file-embedder.ts#L35)
 
 #### Parameters
 

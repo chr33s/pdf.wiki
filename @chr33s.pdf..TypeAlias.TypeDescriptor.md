@@ -4,4 +4,4 @@
 
 > **TypeDescriptor** = `"null"` \| `"undefined"` \| `"string"` \| `"number"` \| `"boolean"` \| `"symbol"` \| `"bigint"` \| `DateConstructor` \| `ArrayConstructor` \| `Uint8ArrayConstructor` \| `ArrayBufferConstructor` \| `FunctionConstructor` \| \[`Function`, `string`\]
 
-Defined in: [packages/pdf/src/utils/validators.ts:80](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/utils/validators.ts#L80)
+Defined in: [packages/pdf/src/utils/validators.ts:80](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/utils/validators.ts#L80)

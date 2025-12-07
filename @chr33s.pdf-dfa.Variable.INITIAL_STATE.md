@@ -4,4 +4,4 @@
 
 > `const` **INITIAL\_STATE**: `1` = `1`
 
-Defined in: [state-machine.ts:1](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/dfa/src/state-machine.ts#L1)
+Defined in: [state-machine.ts:1](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/dfa/src/state-machine.ts#L1)

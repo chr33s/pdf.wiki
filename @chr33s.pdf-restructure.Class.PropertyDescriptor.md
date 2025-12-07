@@ -2,7 +2,7 @@
 
 # Class: PropertyDescriptor\<T\>
 
-Defined in: [utils.ts:30](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/restructure/src/utils.ts#L30)
+Defined in: [utils.ts:30](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/utils.ts#L30)
 
 ## Type Parameters
 
@@ -16,7 +16,7 @@ Defined in: [utils.ts:30](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c50
 
 > **new PropertyDescriptor**\<`T`\>(`opts`): `PropertyDescriptor`\<`T`\>
 
-Defined in: [utils.ts:38](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/restructure/src/utils.ts#L38)
+Defined in: [utils.ts:38](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/utils.ts#L38)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [utils.ts:38](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c50
 
 > **configurable**: `boolean` = `true`
 
-Defined in: [utils.ts:32](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/restructure/src/utils.ts#L32)
+Defined in: [utils.ts:32](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/utils.ts#L32)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [utils.ts:32](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c50
 
 > **enumerable**: `boolean` = `true`
 
-Defined in: [utils.ts:31](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/restructure/src/utils.ts#L31)
+Defined in: [utils.ts:31](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/utils.ts#L31)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [utils.ts:31](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c50
 
 > `optional` **get**: () => `T`
 
-Defined in: [utils.ts:35](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/restructure/src/utils.ts#L35)
+Defined in: [utils.ts:35](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/utils.ts#L35)
 
 #### Returns
 
@@ -62,7 +62,7 @@ Defined in: [utils.ts:35](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c50
 
 > `optional` **set**: (`value`) => `void`
 
-Defined in: [utils.ts:36](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/restructure/src/utils.ts#L36)
+Defined in: [utils.ts:36](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/utils.ts#L36)
 
 #### Parameters
 
@@ -80,7 +80,7 @@ Defined in: [utils.ts:36](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c50
 
 > `optional` **value**: `T`
 
-Defined in: [utils.ts:34](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/restructure/src/utils.ts#L34)
+Defined in: [utils.ts:34](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/utils.ts#L34)
 
 ***
 
@@ -88,4 +88,4 @@ Defined in: [utils.ts:34](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c50
 
 > `optional` **writable**: `boolean`
 
-Defined in: [utils.ts:33](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/restructure/src/utils.ts#L33)
+Defined in: [utils.ts:33](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/restructure/src/utils.ts#L33)

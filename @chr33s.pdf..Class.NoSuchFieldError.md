@@ -2,7 +2,7 @@
 
 # Class: NoSuchFieldError
 
-Defined in: [packages/pdf/src/api/errors.ts:33](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/errors.ts#L33)
+Defined in: [packages/pdf/src/api/errors.ts:33](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/errors.ts#L33)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/api/errors.ts:33](https://github.com/chr33s/pdf/bl
 
 > **new NoSuchFieldError**(`name`): `NoSuchFieldError`
 
-Defined in: [packages/pdf/src/api/errors.ts:34](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/errors.ts#L34)
+Defined in: [packages/pdf/src/api/errors.ts:34](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/errors.ts#L34)
 
 #### Parameters
 

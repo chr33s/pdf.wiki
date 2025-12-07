@@ -4,7 +4,7 @@
 
 > **cmyk**(`cyan`, `magenta`, `yellow`, `key`): [`CMYK`](../wiki/@chr33s.pdf..Interface.CMYK)
 
-Defined in: [packages/pdf/src/api/colors.ts:54](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/colors.ts#L54)
+Defined in: [packages/pdf/src/api/colors.ts:54](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/colors.ts#L54)
 
 ## Parameters
 

@@ -2,7 +2,7 @@
 
 # Class: PDFAnnotation
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:8](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L8)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:8](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L8)
 
 ## Extended by
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:8](https://githu
 
 > `protected` **new PDFAnnotation**(`dict`): `PDFAnnotation`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:13](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L13)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:13](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L13)
 
 #### Parameters
 
@@ -32,7 +32,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:13](https://gith
 
 > `readonly` **dict**: [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:9](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L9)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:9](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L9)
 
 ## Methods
 
@@ -40,7 +40,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:9](https://githu
 
 > **AP**(): [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict) \| `undefined`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:22](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L22)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:22](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L22)
 
 #### Returns
 
@@ -52,7 +52,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:22](https://gith
 
 > **clearFlag**(`flag`): `void`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:134](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L134)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:134](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L134)
 
 #### Parameters
 
@@ -70,7 +70,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:134](https://git
 
 > **ensureAP**(): [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:56](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L56)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:56](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L56)
 
 #### Returns
 
@@ -82,7 +82,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:56](https://gith
 
 > **F**(): [`PDFNumber`](../wiki/@chr33s.pdf..Class.PDFNumber) \| `undefined`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:26](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L26)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:26](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L26)
 
 #### Returns
 
@@ -94,7 +94,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:26](https://gith
 
 > **getAppearances**(): \{ `down?`: [`PDFStream`](../wiki/@chr33s.pdf..Class.PDFStream) \| [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict); `normal`: [`PDFStream`](../wiki/@chr33s.pdf..Class.PDFStream) \| [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict); `rollover?`: [`PDFStream`](../wiki/@chr33s.pdf..Class.PDFStream) \| [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict); \} \| `undefined`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:98](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L98)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:98](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L98)
 
 #### Returns
 
@@ -106,7 +106,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:98](https://gith
 
 > **getAppearanceState**(): [`PDFName`](../wiki/@chr33s.pdf..Class.PDFName) \| `undefined`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:42](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L42)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:42](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L42)
 
 #### Returns
 
@@ -118,7 +118,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:42](https://gith
 
 > **getFlags**(): `number`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:116](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L116)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:116](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L116)
 
 #### Returns
 
@@ -130,7 +130,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:116](https://git
 
 > **getNormalAppearance**(): [`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef) \| [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:65](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L65)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:65](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L65)
 
 #### Returns
 
@@ -142,7 +142,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:65](https://gith
 
 > **getRectangle**(): `object`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:31](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L31)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:31](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L31)
 
 #### Returns
 
@@ -170,7 +170,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:31](https://gith
 
 > **hasFlag**(`flag`): `boolean`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:124](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L124)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:124](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L124)
 
 #### Parameters
 
@@ -188,7 +188,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:124](https://git
 
 > **Rect**(): [`PDFArray`](../wiki/@chr33s.pdf..Class.PDFArray) \| `undefined`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:18](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L18)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:18](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L18)
 
 #### Returns
 
@@ -200,7 +200,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:18](https://gith
 
 > **removeDownAppearance**(): `void`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:93](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L93)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:93](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L93)
 
 #### Returns
 
@@ -212,7 +212,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:93](https://gith
 
 > **removeRolloverAppearance**(): `void`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:88](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L88)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:88](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L88)
 
 #### Returns
 
@@ -224,7 +224,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:88](https://gith
 
 > **setAppearances**(`appearances`): `void`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:52](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L52)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:52](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L52)
 
 #### Parameters
 
@@ -242,7 +242,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:52](https://gith
 
 > **setAppearanceState**(`state`): `void`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:48](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L48)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:48](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L48)
 
 #### Parameters
 
@@ -260,7 +260,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:48](https://gith
 
 > **setDownAppearance**(`appearance`): `void`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:83](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L83)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:83](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L83)
 
 #### Parameters
 
@@ -278,7 +278,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:83](https://gith
 
 > **setFlag**(`flag`): `void`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:129](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L129)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:129](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L129)
 
 #### Parameters
 
@@ -296,7 +296,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:129](https://git
 
 > **setFlags**(`flags`): `void`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:120](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L120)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:120](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L120)
 
 #### Parameters
 
@@ -314,7 +314,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:120](https://git
 
 > **setFlagTo**(`flag`, `enable`): `void`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:139](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L139)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:139](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L139)
 
 #### Parameters
 
@@ -336,7 +336,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:139](https://git
 
 > **setNormalAppearance**(`appearance`): `void`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:73](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L73)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:73](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L73)
 
 #### Parameters
 
@@ -354,7 +354,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:73](https://gith
 
 > **setRectangle**(`rect`): `void`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:36](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L36)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:36](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L36)
 
 #### Parameters
 
@@ -386,7 +386,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:36](https://gith
 
 > **setRolloverAppearance**(`appearance`): `void`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:78](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L78)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:78](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L78)
 
 #### Parameters
 
@@ -404,7 +404,7 @@ Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:78](https://gith
 
 > `static` **fromDict**(`dict`): `PDFAnnotation`
 
-Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:11](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/annotation/pdf-annotation.ts#L11)
+Defined in: [packages/pdf/src/core/annotation/pdf-annotation.ts:11](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/annotation/pdf-annotation.ts#L11)
 
 #### Parameters
 

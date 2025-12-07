@@ -4,4 +4,4 @@
 
 > **IFontNames** = [`FontName`](../wiki/@chr33s.pdf-standard-fonts.TypeAlias.FontName) \| keyof *typeof* `compressedJsonForFontName`
 
-Defined in: [font.ts:66](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/standard-fonts/src/font.ts#L66)
+Defined in: [font.ts:66](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/standard-fonts/src/font.ts#L66)

@@ -2,7 +2,7 @@
 
 # Interface: ImageFrame
 
-Defined in: [upng.ts:1517](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/upng/src/upng.ts#L1517)
+Defined in: [upng.ts:1517](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/upng/src/upng.ts#L1517)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [upng.ts:1517](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > **blend**: `number`
 
-Defined in: [upng.ts:1521](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/upng/src/upng.ts#L1521)
+Defined in: [upng.ts:1521](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/upng/src/upng.ts#L1521)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [upng.ts:1521](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > `optional` **bpl**: `number`
 
-Defined in: [upng.ts:1526](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/upng/src/upng.ts#L1526)
+Defined in: [upng.ts:1526](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/upng/src/upng.ts#L1526)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [upng.ts:1526](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > `optional` **bpp**: `number`
 
-Defined in: [upng.ts:1525](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/upng/src/upng.ts#L1525)
+Defined in: [upng.ts:1525](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/upng/src/upng.ts#L1525)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [upng.ts:1525](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > `optional` **cimg**: `Uint8Array`\<`ArrayBufferLike`\>
 
-Defined in: [upng.ts:1524](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/upng/src/upng.ts#L1524)
+Defined in: [upng.ts:1524](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/upng/src/upng.ts#L1524)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [upng.ts:1524](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > `optional` **data**: `Uint8Array`\<`ArrayBufferLike`\>
 
-Defined in: [upng.ts:1522](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/upng/src/upng.ts#L1522)
+Defined in: [upng.ts:1522](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/upng/src/upng.ts#L1522)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [upng.ts:1522](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > **delay**: `number`
 
-Defined in: [upng.ts:1519](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/upng/src/upng.ts#L1519)
+Defined in: [upng.ts:1519](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/upng/src/upng.ts#L1519)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [upng.ts:1519](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > **dispose**: `number`
 
-Defined in: [upng.ts:1520](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/upng/src/upng.ts#L1520)
+Defined in: [upng.ts:1520](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/upng/src/upng.ts#L1520)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [upng.ts:1520](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > `optional` **img**: `Uint8Array`\<`ArrayBufferLike`\>
 
-Defined in: [upng.ts:1523](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/upng/src/upng.ts#L1523)
+Defined in: [upng.ts:1523](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/upng/src/upng.ts#L1523)
 
 ***
 
@@ -74,4 +74,4 @@ Defined in: [upng.ts:1523](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c5
 
 > **rect**: [`ImageFrameRect`](../wiki/@chr33s.pdf-upng.Interface.ImageFrameRect)
 
-Defined in: [upng.ts:1518](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/upng/src/upng.ts#L1518)
+Defined in: [upng.ts:1518](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/upng/src/upng.ts#L1518)

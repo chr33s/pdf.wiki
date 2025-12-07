@@ -2,7 +2,7 @@
 
 # Class: PDFCatalog
 
-Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:10](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/structures/pdf-catalog.ts#L10)
+Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:10](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-catalog.ts#L10)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:10](https://github.
 
 > `protected` **new PDFCatalog**(`map`, `context`): `PDFCatalog`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:27](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L27)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:27](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L27)
 
 #### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:27](https://github.com/ch
 
 > `readonly` **context**: [`PDFContext`](../wiki/@chr33s.pdf..Class.PDFContext)
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:21](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L21)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:21](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L21)
 
 #### Inherited from
 
@@ -52,7 +52,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:21](https://github.com/ch
 
 > **suppressEncryption**: `boolean` = `false`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:25](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L25)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:25](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L25)
 
 #### Inherited from
 
@@ -64,7 +64,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:25](https://github.com/ch
 
 > **AcroForm**(): [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict) \| `undefined`
 
-Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:24](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/structures/pdf-catalog.ts#L24)
+Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:24](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-catalog.ts#L24)
 
 #### Returns
 
@@ -76,7 +76,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:24](https://github.
 
 > **asMap**(): `Map`\<[`PDFName`](../wiki/@chr33s.pdf..Class.PDFName), [`PDFObject`](../wiki/@chr33s.pdf..Class.PDFObject)\>
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:152](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L152)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:152](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L152)
 
 #### Returns
 
@@ -92,7 +92,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:152](https://github.com/c
 
 > **AttachedFiles**(): [`PDFArray`](../wiki/@chr33s.pdf..Class.PDFArray) \| `undefined`
 
-Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:32](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/structures/pdf-catalog.ts#L32)
+Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:32](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-catalog.ts#L32)
 
 #### Returns
 
@@ -104,7 +104,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:32](https://github.
 
 > **clone**(`context?`): [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:166](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L166)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:166](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L166)
 
 #### Parameters
 
@@ -126,7 +126,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:166](https://github.com/c
 
 > **copyBytesInto**(`buffer`, `offset`): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:197](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L197)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:197](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L197)
 
 #### Parameters
 
@@ -152,7 +152,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:197](https://github.com/c
 
 > **delete**(`key`): `boolean`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:148](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L148)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:148](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L148)
 
 #### Parameters
 
@@ -174,7 +174,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:148](https://github.com/c
 
 > **entries**(): \[[`PDFName`](../wiki/@chr33s.pdf..Class.PDFName), [`PDFObject`](../wiki/@chr33s.pdf..Class.PDFObject)\][]
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:41](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L41)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:41](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L41)
 
 #### Returns
 
@@ -190,7 +190,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:41](https://github.com/ch
 
 > **get**(`key`, `preservePDFNull`): [`PDFObject`](../wiki/@chr33s.pdf..Class.PDFObject) \| `undefined`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:49](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L49)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:49](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L49)
 
 #### Parameters
 
@@ -216,7 +216,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:49](https://github.com/ch
 
 > **getAcroForm**(): [`PDFAcroForm`](../wiki/@chr33s.pdf..Class.PDFAcroForm) \| `undefined`
 
-Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:36](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/structures/pdf-catalog.ts#L36)
+Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:36](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-catalog.ts#L36)
 
 #### Returns
 
@@ -228,7 +228,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:36](https://github.
 
 > **getOrCreateAcroForm**(): [`PDFAcroForm`](../wiki/@chr33s.pdf..Class.PDFAcroForm)
 
-Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:42](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/structures/pdf-catalog.ts#L42)
+Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:42](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-catalog.ts#L42)
 
 #### Returns
 
@@ -240,7 +240,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:42](https://github.
 
 > **getOrCreateViewerPreferences**(): [`ViewerPreferences`](../wiki/@chr33s.pdf..Class.ViewerPreferences)
 
-Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:62](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/structures/pdf-catalog.ts#L62)
+Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:62](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-catalog.ts#L62)
 
 #### Returns
 
@@ -252,7 +252,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:62](https://github.
 
 > **getViewerPreferences**(): [`ViewerPreferences`](../wiki/@chr33s.pdf..Class.ViewerPreferences) \| `undefined`
 
-Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:56](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/structures/pdf-catalog.ts#L56)
+Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:56](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-catalog.ts#L56)
 
 #### Returns
 
@@ -264,7 +264,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:56](https://github.
 
 > **has**(`key`): `boolean`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:60](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L60)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:60](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L60)
 
 #### Parameters
 
@@ -286,7 +286,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:60](https://github.com/ch
 
 > **insertLeafNode**(`leafRef`, `index`): [`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef)
 
-Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:79](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/structures/pdf-catalog.ts#L79)
+Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:79](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-catalog.ts#L79)
 
 Inserts the given ref as a leaf node of this catalog's page tree at the
 specified index (zero-based). Also increments the `Count` of each node in
@@ -314,7 +314,7 @@ Returns the ref of the PDFPageTree node into which `leafRef` was inserted.
 
 > **keys**(): [`PDFName`](../wiki/@chr33s.pdf..Class.PDFName)[]
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:33](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L33)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:33](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L33)
 
 #### Returns
 
@@ -332,7 +332,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:33](https://github.com/ch
 
 > **lookup**(`key`): [`PDFObject`](../wiki/@chr33s.pdf..Class.PDFObject) \| `undefined`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:108](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L108)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:108](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L108)
 
 ##### Parameters
 
@@ -352,7 +352,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:108](https://github.com/c
 
 > **lookup**(`key`, `type`): [`PDFArray`](../wiki/@chr33s.pdf..Class.PDFArray)
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:109](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L109)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:109](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L109)
 
 ##### Parameters
 
@@ -376,7 +376,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:109](https://github.com/c
 
 > **lookup**(`key`, `type`): [`PDFBool`](../wiki/@chr33s.pdf..Class.PDFBool)
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:110](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L110)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:110](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L110)
 
 ##### Parameters
 
@@ -400,7 +400,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:110](https://github.com/c
 
 > **lookup**(`key`, `type`): [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:111](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L111)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:111](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L111)
 
 ##### Parameters
 
@@ -424,7 +424,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:111](https://github.com/c
 
 > **lookup**(`key`, `type`): [`PDFHexString`](../wiki/@chr33s.pdf..Class.PDFHexString)
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:112](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L112)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:112](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L112)
 
 ##### Parameters
 
@@ -448,7 +448,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:112](https://github.com/c
 
 > **lookup**(`key`, `type`): [`PDFName`](../wiki/@chr33s.pdf..Class.PDFName)
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:113](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L113)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:113](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L113)
 
 ##### Parameters
 
@@ -472,7 +472,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:113](https://github.com/c
 
 > **lookup**(`key`, `type`): `PDFNull`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:114](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L114)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:114](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L114)
 
 ##### Parameters
 
@@ -496,7 +496,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:114](https://github.com/c
 
 > **lookup**(`key`, `type`): [`PDFNumber`](../wiki/@chr33s.pdf..Class.PDFNumber)
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:115](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L115)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:115](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L115)
 
 ##### Parameters
 
@@ -520,7 +520,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:115](https://github.com/c
 
 > **lookup**(`key`, `type`): [`PDFStream`](../wiki/@chr33s.pdf..Class.PDFStream)
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:116](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L116)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:116](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L116)
 
 ##### Parameters
 
@@ -544,7 +544,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:116](https://github.com/c
 
 > **lookup**(`key`, `type`): [`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef)
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:117](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L117)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:117](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L117)
 
 ##### Parameters
 
@@ -568,7 +568,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:117](https://github.com/c
 
 > **lookup**(`key`, `type`): [`PDFString`](../wiki/@chr33s.pdf..Class.PDFString)
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:118](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L118)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:118](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L118)
 
 ##### Parameters
 
@@ -592,7 +592,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:118](https://github.com/c
 
 > **lookup**(`ref`, `type1`, `type2`): [`PDFHexString`](../wiki/@chr33s.pdf..Class.PDFHexString) \| [`PDFString`](../wiki/@chr33s.pdf..Class.PDFString)
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:119](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L119)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:119](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L119)
 
 ##### Parameters
 
@@ -620,7 +620,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:119](https://github.com/c
 
 > **lookup**(`ref`, `type1`, `type2`): [`PDFStream`](../wiki/@chr33s.pdf..Class.PDFStream) \| [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:124](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L124)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:124](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L124)
 
 ##### Parameters
 
@@ -648,7 +648,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:124](https://github.com/c
 
 > **lookup**(`ref`, `type1`, `type2`, `type3`): [`PDFHexString`](../wiki/@chr33s.pdf..Class.PDFHexString) \| [`PDFString`](../wiki/@chr33s.pdf..Class.PDFString) \| [`PDFArray`](../wiki/@chr33s.pdf..Class.PDFArray)
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:125](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L125)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:125](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L125)
 
 ##### Parameters
 
@@ -684,7 +684,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:125](https://github.com/c
 
 > **lookupMaybe**(`key`, `type`): [`PDFArray`](../wiki/@chr33s.pdf..Class.PDFArray) \| `undefined`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:65](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L65)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:65](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L65)
 
 ##### Parameters
 
@@ -708,7 +708,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:65](https://github.com/ch
 
 > **lookupMaybe**(`key`, `type`): [`PDFBool`](../wiki/@chr33s.pdf..Class.PDFBool) \| `undefined`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:66](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L66)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:66](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L66)
 
 ##### Parameters
 
@@ -732,7 +732,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:66](https://github.com/ch
 
 > **lookupMaybe**(`key`, `type`): [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict) \| `undefined`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:67](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L67)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:67](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L67)
 
 ##### Parameters
 
@@ -756,7 +756,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:67](https://github.com/ch
 
 > **lookupMaybe**(`key`, `type`): [`PDFHexString`](../wiki/@chr33s.pdf..Class.PDFHexString) \| `undefined`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:68](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L68)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:68](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L68)
 
 ##### Parameters
 
@@ -780,7 +780,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:68](https://github.com/ch
 
 > **lookupMaybe**(`key`, `type`): [`PDFName`](../wiki/@chr33s.pdf..Class.PDFName) \| `undefined`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:69](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L69)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:69](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L69)
 
 ##### Parameters
 
@@ -804,7 +804,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:69](https://github.com/ch
 
 > **lookupMaybe**(`key`, `type`): `PDFNull` \| `undefined`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:70](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L70)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:70](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L70)
 
 ##### Parameters
 
@@ -828,7 +828,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:70](https://github.com/ch
 
 > **lookupMaybe**(`key`, `type`): [`PDFNumber`](../wiki/@chr33s.pdf..Class.PDFNumber) \| `undefined`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:71](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L71)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:71](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L71)
 
 ##### Parameters
 
@@ -852,7 +852,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:71](https://github.com/ch
 
 > **lookupMaybe**(`key`, `type`): [`PDFStream`](../wiki/@chr33s.pdf..Class.PDFStream) \| `undefined`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:72](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L72)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:72](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L72)
 
 ##### Parameters
 
@@ -876,7 +876,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:72](https://github.com/ch
 
 > **lookupMaybe**(`key`, `type`): [`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef) \| `undefined`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:73](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L73)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:73](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L73)
 
 ##### Parameters
 
@@ -900,7 +900,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:73](https://github.com/ch
 
 > **lookupMaybe**(`key`, `type`): [`PDFString`](../wiki/@chr33s.pdf..Class.PDFString) \| `undefined`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:74](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L74)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:74](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L74)
 
 ##### Parameters
 
@@ -924,7 +924,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:74](https://github.com/ch
 
 > **lookupMaybe**(`ref`, `type1`, `type2`): [`PDFHexString`](../wiki/@chr33s.pdf..Class.PDFHexString) \| [`PDFString`](../wiki/@chr33s.pdf..Class.PDFString) \| `undefined`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:75](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L75)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:75](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L75)
 
 ##### Parameters
 
@@ -952,7 +952,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:75](https://github.com/ch
 
 > **lookupMaybe**(`ref`, `type1`, `type2`): [`PDFStream`](../wiki/@chr33s.pdf..Class.PDFStream) \| [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict) \| `undefined`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:80](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L80)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:80](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L80)
 
 ##### Parameters
 
@@ -980,7 +980,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:80](https://github.com/ch
 
 > **lookupMaybe**(`ref`, `type1`, `type2`, `type3`): [`PDFHexString`](../wiki/@chr33s.pdf..Class.PDFHexString) \| [`PDFString`](../wiki/@chr33s.pdf..Class.PDFString) \| [`PDFArray`](../wiki/@chr33s.pdf..Class.PDFArray) \| `undefined`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:85](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L85)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:85](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L85)
 
 ##### Parameters
 
@@ -1014,7 +1014,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:85](https://github.com/ch
 
 > **Names**(): [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict) \| `undefined`
 
-Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:28](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/structures/pdf-catalog.ts#L28)
+Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:28](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-catalog.ts#L28)
 
 #### Returns
 
@@ -1026,7 +1026,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:28](https://github.
 
 > **Pages**(): [`PDFPageTree`](../wiki/@chr33s.pdf..Class.PDFPageTree)
 
-Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:20](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/structures/pdf-catalog.ts#L20)
+Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:20](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-catalog.ts#L20)
 
 #### Returns
 
@@ -1038,7 +1038,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:20](https://github.
 
 > **removeLeafNode**(`index`): `void`
 
-Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:85](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/structures/pdf-catalog.ts#L85)
+Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:85](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-catalog.ts#L85)
 
 #### Parameters
 
@@ -1056,7 +1056,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:85](https://github.
 
 > **set**(`key`, `value`): `void`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:45](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L45)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:45](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L45)
 
 #### Parameters
 
@@ -1082,7 +1082,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:45](https://github.com/ch
 
 > **sizeInBytes**(): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:187](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L187)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:187](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L187)
 
 #### Returns
 
@@ -1098,7 +1098,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:187](https://github.com/c
 
 > **toString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:176](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L176)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:176](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L176)
 
 #### Returns
 
@@ -1114,7 +1114,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:176](https://github.com/c
 
 > **uniqueKey**(`tag`): [`PDFName`](../wiki/@chr33s.pdf..Class.PDFName)
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:157](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L157)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:157](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L157)
 
 Generate a random key that doesn't exist in current key set
 
@@ -1138,7 +1138,7 @@ Generate a random key that doesn't exist in current key set
 
 > **values**(): [`PDFObject`](../wiki/@chr33s.pdf..Class.PDFObject)[]
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:37](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L37)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:37](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L37)
 
 #### Returns
 
@@ -1154,7 +1154,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:37](https://github.com/ch
 
 > **ViewerPreferences**(): [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict) \| `undefined`
 
-Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:52](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/structures/pdf-catalog.ts#L52)
+Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:52](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-catalog.ts#L52)
 
 #### Returns
 
@@ -1166,7 +1166,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:52](https://github.
 
 > `static` **fromMapWithContext**(`map`, `context`): `PDFCatalog`
 
-Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:18](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/structures/pdf-catalog.ts#L18)
+Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:18](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-catalog.ts#L18)
 
 #### Parameters
 
@@ -1192,7 +1192,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:18](https://github.
 
 > `static` **withContext**(`context`): [`PDFDict`](../wiki/@chr33s.pdf..Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:17](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/objects/pdf-dict.ts#L17)
+Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:17](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/objects/pdf-dict.ts#L17)
 
 #### Parameters
 
@@ -1214,7 +1214,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-dict.ts:17](https://github.com/ch
 
 > `static` **withContextAndPages**(`context`, `pages`): `PDFCatalog`
 
-Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:11](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/core/structures/pdf-catalog.ts#L11)
+Defined in: [packages/pdf/src/core/structures/pdf-catalog.ts:11](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/core/structures/pdf-catalog.ts#L11)
 
 #### Parameters
 

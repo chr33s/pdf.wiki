@@ -2,7 +2,7 @@
 
 # Class: PDFImage
 
-Defined in: [packages/pdf/src/api/pdf-image.ts:11](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/pdf-image.ts#L11)
+Defined in: [packages/pdf/src/api/pdf-image.ts:11](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-image.ts#L11)
 
 Represents an image that has been embedded in a [[PDFDocument]].
 
@@ -16,7 +16,7 @@ Represents an image that has been embedded in a [[PDFDocument]].
 
 > `readonly` **doc**: [`PDFDocument`](../wiki/@chr33s.pdf..Class.PDFDocument)
 
-Defined in: [packages/pdf/src/api/pdf-image.ts:27](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/pdf-image.ts#L27)
+Defined in: [packages/pdf/src/api/pdf-image.ts:27](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-image.ts#L27)
 
 The document to which this image belongs.
 
@@ -26,7 +26,7 @@ The document to which this image belongs.
 
 > `readonly` **height**: `number`
 
-Defined in: [packages/pdf/src/api/pdf-image.ts:33](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/pdf-image.ts#L33)
+Defined in: [packages/pdf/src/api/pdf-image.ts:33](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-image.ts#L33)
 
 The height of this image in pixels.
 
@@ -36,7 +36,7 @@ The height of this image in pixels.
 
 > `readonly` **ref**: [`PDFRef`](../wiki/@chr33s.pdf..Class.PDFRef)
 
-Defined in: [packages/pdf/src/api/pdf-image.ts:24](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/pdf-image.ts#L24)
+Defined in: [packages/pdf/src/api/pdf-image.ts:24](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-image.ts#L24)
 
 The unique reference assigned to this image within the document.
 
@@ -46,7 +46,7 @@ The unique reference assigned to this image within the document.
 
 > `readonly` **width**: `number`
 
-Defined in: [packages/pdf/src/api/pdf-image.ts:30](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/pdf-image.ts#L30)
+Defined in: [packages/pdf/src/api/pdf-image.ts:30](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-image.ts#L30)
 
 The width of this image in pixels.
 
@@ -58,7 +58,7 @@ The width of this image in pixels.
 
 > **get** **embedder**(): `ImageEmbedder` \| `undefined`
 
-Defined in: [packages/pdf/src/api/pdf-image.ts:39](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/pdf-image.ts#L39)
+Defined in: [packages/pdf/src/api/pdf-image.ts:39](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-image.ts#L39)
 
 ##### Deprecated
 
@@ -74,7 +74,7 @@ Retained for backwards compatibility checks.
 
 > **embed**(): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/pdf-image.ts:126](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/pdf-image.ts#L126)
+Defined in: [packages/pdf/src/api/pdf-image.ts:126](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-image.ts#L126)
 
 > **NOTE:** You probably don't need to call this method directly. The
 > [[PDFDocument.save]] and [[PDFDocument.saveAsBase64]] methods will
@@ -98,7 +98,7 @@ Resolves when the embedding is complete.
 
 > **scale**(`factor`): `object`
 
-Defined in: [packages/pdf/src/api/pdf-image.ts:74](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/pdf-image.ts#L74)
+Defined in: [packages/pdf/src/api/pdf-image.ts:74](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-image.ts#L74)
 
 Compute the width and height of this image after being scaled by the
 given `factor`. For example:
@@ -139,7 +139,7 @@ The width and height of the image after being scaled.
 
 > **scaleToFit**(`width`, `height`): `object`
 
-Defined in: [packages/pdf/src/api/pdf-image.ts:95](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/pdf-image.ts#L95)
+Defined in: [packages/pdf/src/api/pdf-image.ts:95](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-image.ts#L95)
 
 Get the width and height of this image after scaling it as large as
 possible while maintaining its aspect ratio and not exceeding the
@@ -185,7 +185,7 @@ The width and height of the image after being scaled.
 
 > **size**(): `object`
 
-Defined in: [packages/pdf/src/api/pdf-image.ts:113](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/pdf-image.ts#L113)
+Defined in: [packages/pdf/src/api/pdf-image.ts:113](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-image.ts#L113)
 
 Get the width and height of this image. For example:
 ```js
@@ -212,7 +212,7 @@ The width and height of the image.
 
 > `static` **of**(`ref`, `doc`, `embedder`): `PDFImage`
 
-Defined in: [packages/pdf/src/api/pdf-image.ts:20](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/pdf-image.ts#L20)
+Defined in: [packages/pdf/src/api/pdf-image.ts:20](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/pdf-image.ts#L20)
 
 > **NOTE:** You probably don't want to call this method directly. Instead,
 > consider using the [[PDFDocument.embedPng]] and [[PDFDocument.embedJpg]]

@@ -2,7 +2,7 @@
 
 # Class: WordArray
 
-Defined in: [crypto/word-array.ts:8](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/common/src/crypto/word-array.ts#L8)
+Defined in: [crypto/word-array.ts:8](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/common/src/crypto/word-array.ts#L8)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [crypto/word-array.ts:8](https://github.com/chr33s/pdf/blob/c4bf5b65
 
 > **new WordArray**(`words?`, `sigBytes?`): `WordArray`
 
-Defined in: [crypto/word-array.ts:12](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/common/src/crypto/word-array.ts#L12)
+Defined in: [crypto/word-array.ts:12](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/common/src/crypto/word-array.ts#L12)
 
 #### Parameters
 
@@ -32,7 +32,7 @@ Defined in: [crypto/word-array.ts:12](https://github.com/chr33s/pdf/blob/c4bf5b6
 
 > **sigBytes**: `number`
 
-Defined in: [crypto/word-array.ts:10](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/common/src/crypto/word-array.ts#L10)
+Defined in: [crypto/word-array.ts:10](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/common/src/crypto/word-array.ts#L10)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [crypto/word-array.ts:10](https://github.com/chr33s/pdf/blob/c4bf5b6
 
 > **words**: `number`[]
 
-Defined in: [crypto/word-array.ts:9](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/common/src/crypto/word-array.ts#L9)
+Defined in: [crypto/word-array.ts:9](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/common/src/crypto/word-array.ts#L9)
 
 ## Methods
 
@@ -48,7 +48,7 @@ Defined in: [crypto/word-array.ts:9](https://github.com/chr33s/pdf/blob/c4bf5b65
 
 > **clamp**(): `void`
 
-Defined in: [crypto/word-array.ts:83](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/common/src/crypto/word-array.ts#L83)
+Defined in: [crypto/word-array.ts:83](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/common/src/crypto/word-array.ts#L83)
 
 #### Returns
 
@@ -60,7 +60,7 @@ Defined in: [crypto/word-array.ts:83](https://github.com/chr33s/pdf/blob/c4bf5b6
 
 > **clone**(): `WordArray`
 
-Defined in: [crypto/word-array.ts:91](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/common/src/crypto/word-array.ts#L91)
+Defined in: [crypto/word-array.ts:91](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/common/src/crypto/word-array.ts#L91)
 
 #### Returns
 
@@ -72,7 +72,7 @@ Defined in: [crypto/word-array.ts:91](https://github.com/chr33s/pdf/blob/c4bf5b6
 
 > **concat**(`wordArray`): `WordArray`
 
-Defined in: [crypto/word-array.ts:60](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/common/src/crypto/word-array.ts#L60)
+Defined in: [crypto/word-array.ts:60](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/common/src/crypto/word-array.ts#L60)
 
 #### Parameters
 
@@ -90,7 +90,7 @@ Defined in: [crypto/word-array.ts:60](https://github.com/chr33s/pdf/blob/c4bf5b6
 
 > **toString**(`encoder?`): `string`
 
-Defined in: [crypto/word-array.ts:56](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/common/src/crypto/word-array.ts#L56)
+Defined in: [crypto/word-array.ts:56](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/common/src/crypto/word-array.ts#L56)
 
 #### Parameters
 
@@ -108,7 +108,7 @@ Defined in: [crypto/word-array.ts:56](https://github.com/chr33s/pdf/blob/c4bf5b6
 
 > **toUint8Array**(): `Uint8Array`
 
-Defined in: [crypto/word-array.ts:48](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/common/src/crypto/word-array.ts#L48)
+Defined in: [crypto/word-array.ts:48](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/common/src/crypto/word-array.ts#L48)
 
 Convert WordArray to Uint8Array
 
@@ -122,7 +122,7 @@ Convert WordArray to Uint8Array
 
 > `static` **create**(`words?`, `sigBytes?`): `WordArray`
 
-Defined in: [crypto/word-array.ts:17](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/common/src/crypto/word-array.ts#L17)
+Defined in: [crypto/word-array.ts:17](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/common/src/crypto/word-array.ts#L17)
 
 #### Parameters
 
@@ -144,7 +144,7 @@ Defined in: [crypto/word-array.ts:17](https://github.com/chr33s/pdf/blob/c4bf5b6
 
 > `static` **fromUint8Array**(`bytes`): `WordArray`
 
-Defined in: [crypto/word-array.ts:32](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/common/src/crypto/word-array.ts#L32)
+Defined in: [crypto/word-array.ts:32](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/common/src/crypto/word-array.ts#L32)
 
 Create WordArray from Uint8Array
 
@@ -164,7 +164,7 @@ Create WordArray from Uint8Array
 
 > `static` **random**(`nBytes`): `WordArray`
 
-Defined in: [crypto/word-array.ts:24](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/common/src/crypto/word-array.ts#L24)
+Defined in: [crypto/word-array.ts:24](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/common/src/crypto/word-array.ts#L24)
 
 Creates a word array filled with random bytes.
 

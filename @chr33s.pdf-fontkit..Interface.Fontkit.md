@@ -2,7 +2,7 @@
 
 # Interface: Fontkit
 
-Defined in: [types.ts:257](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/fontkit/src/types.ts#L257)
+Defined in: [types.ts:257](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/fontkit/src/types.ts#L257)
 
 Fontkit registry interface for creating fonts
 
@@ -12,7 +12,7 @@ Fontkit registry interface for creating fonts
 
 > **create**(`buffer`, `postscriptName?`): `Promise`\<[`Font`](../wiki/@chr33s.pdf-fontkit..Interface.Font)\>
 
-Defined in: [types.ts:258](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/fontkit/src/types.ts#L258)
+Defined in: [types.ts:258](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/fontkit/src/types.ts#L258)
 
 #### Parameters
 

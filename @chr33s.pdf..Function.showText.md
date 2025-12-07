@@ -4,7 +4,7 @@
 
 > **showText**(`text`): [`PDFOperator`](../wiki/@chr33s.pdf..Class.PDFOperator)
 
-Defined in: [packages/pdf/src/api/operators.ts:196](https://github.com/chr33s/pdf/blob/c4bf5b65e2b994b2c509c842f82f3faf7f679f1e/packages/pdf/src/api/operators.ts#L196)
+Defined in: [packages/pdf/src/api/operators.ts:196](https://github.com/chr33s/pdf/blob/29ddc0bab334768caff3ee9426cfe58ac4bbcf27/packages/pdf/src/api/operators.ts#L196)
 
 ## Parameters
 
