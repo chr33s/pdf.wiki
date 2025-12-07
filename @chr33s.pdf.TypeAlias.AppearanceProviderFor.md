@@ -4,7 +4,7 @@
 
 > **AppearanceProviderFor**\<`T`\> = `T` *extends* [`PDFCheckBox`](../wiki/@chr33s.pdf.Class.PDFCheckBox) ? `CheckBoxAppearanceProvider` : `T` *extends* [`PDFRadioGroup`](../wiki/@chr33s.pdf.Class.PDFRadioGroup) ? `RadioGroupAppearanceProvider` : `T` *extends* [`PDFButton`](../wiki/@chr33s.pdf.Class.PDFButton) ? `ButtonAppearanceProvider` : `T` *extends* [`PDFDropdown`](../wiki/@chr33s.pdf.Class.PDFDropdown) ? `DropdownAppearanceProvider` : `T` *extends* [`PDFOptionList`](../wiki/@chr33s.pdf.Class.PDFOptionList) ? `OptionListAppearanceProvider` : `T` *extends* [`PDFTextField`](../wiki/@chr33s.pdf.Class.PDFTextField) ? `TextFieldAppearanceProvider` : `T` *extends* [`PDFSignature`](../wiki/@chr33s.pdf.Class.PDFSignature) ? `SignatureAppearanceProvider` : `never`
 
-Defined in: [packages/pdf/src/api/form/appearances.ts:86](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/form/appearances.ts#L86)
+Defined in: [packages/pdf/src/api/form/appearances.ts:86](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/form/appearances.ts#L86)
 
 ## Type Parameters
 

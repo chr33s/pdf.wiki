@@ -2,7 +2,7 @@
 
 # Class: PDFPage
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:66](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L66)
+Defined in: [packages/pdf/src/api/pdf-page.ts:66](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L66)
 
 Represents a single page of a [[PDFDocument]].
 
@@ -12,7 +12,7 @@ Represents a single page of a [[PDFDocument]].
 
 > `readonly` **doc**: [`PDFDocument`](../wiki/@chr33s.pdf.Class.PDFDocument)
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:105](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L105)
+Defined in: [packages/pdf/src/api/pdf-page.ts:105](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L105)
 
 The document to which this page belongs.
 
@@ -22,7 +22,7 @@ The document to which this page belongs.
 
 > `readonly` **node**: [`PDFPageLeaf`](../wiki/@chr33s.pdf.Class.PDFPageLeaf)
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:99](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L99)
+Defined in: [packages/pdf/src/api/pdf-page.ts:99](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L99)
 
 The low-level PDFDictionary wrapped by this page.
 
@@ -32,7 +32,7 @@ The low-level PDFDictionary wrapped by this page.
 
 > `readonly` **ref**: [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:102](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L102)
+Defined in: [packages/pdf/src/api/pdf-page.ts:102](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L102)
 
 The unique reference assigned to this page within the document.
 
@@ -42,7 +42,7 @@ The unique reference assigned to this page within the document.
 
 > **drawCircle**(`options`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:1503](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L1503)
+Defined in: [packages/pdf/src/api/pdf-page.ts:1503](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L1503)
 
 Draw a circle on this page. For example:
 ```js
@@ -78,7 +78,7 @@ The options to be used when drawing the ellipse.
 
 > **drawEllipse**(`options`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:1439](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L1439)
+Defined in: [packages/pdf/src/api/pdf-page.ts:1439](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L1439)
 
 Draw an ellipse on this page. For example:
 ```js
@@ -115,7 +115,7 @@ The options to be used when drawing the ellipse.
 
 > **drawImage**(`image`, `options`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:1057](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L1057)
+Defined in: [packages/pdf/src/api/pdf-page.ts:1057](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L1057)
 
 Draw an image on this page. For example:
 ```js
@@ -163,7 +163,7 @@ The options to be used when drawing the image.
 
 > **drawLine**(`options`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:1277](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L1277)
+Defined in: [packages/pdf/src/api/pdf-page.ts:1277](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L1277)
 
 Draw a line on this page. For example:
 ```js
@@ -196,7 +196,7 @@ The options to be used when drawing the line.
 
 > **drawPage**(`embeddedPage`, `options`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:1126](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L1126)
+Defined in: [packages/pdf/src/api/pdf-page.ts:1126](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L1126)
 
 Draw an embedded PDF page on this page. For example:
 ```js
@@ -250,7 +250,7 @@ The options to be used when drawing the embedded page.
 
 > **drawRectangle**(`options`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:1340](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L1340)
+Defined in: [packages/pdf/src/api/pdf-page.ts:1340](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L1340)
 
 Draw a rectangle on this page. For example:
 ```js
@@ -290,7 +290,7 @@ The options to be used when drawing the rectangle.
 
 > **drawSquare**(`options`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:1414](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L1414)
+Defined in: [packages/pdf/src/api/pdf-page.ts:1414](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L1414)
 
 Draw a square on this page. For example:
 ```js
@@ -327,7 +327,7 @@ The options to be used when drawing the square.
 
 > **drawSvg**(`svg`, `options`): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:1542](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L1542)
+Defined in: [packages/pdf/src/api/pdf-page.ts:1542](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L1542)
 
 Draw an SVG on this page. For example:
 ```js
@@ -370,7 +370,7 @@ The options to be used when drawing the SVG.
 
 > **drawSvgPath**(`path`, `options`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:1214](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L1214)
+Defined in: [packages/pdf/src/api/pdf-page.ts:1214](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L1214)
 
 Draw an SVG path on this page. For example:
 ```js
@@ -430,7 +430,7 @@ The options to be used when drawing the SVG path.
 
 > **drawText**(`text`, `options`): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:966](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L966)
+Defined in: [packages/pdf/src/api/pdf-page.ts:966](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L966)
 
 Draw one or more lines of text on this page. For example:
 ```js
@@ -490,7 +490,7 @@ The options to be used when drawing the text.
 
 > **getArtBox**(): `object`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:534](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L534)
+Defined in: [packages/pdf/src/api/pdf-page.ts:534](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L534)
 
 Get the rectangle defining this page's ArtBox. For example:
 ```js
@@ -531,7 +531,7 @@ An object defining the lower left corner of the ArtBox and its
 
 > **getBleedBox**(): `object`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:494](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L494)
+Defined in: [packages/pdf/src/api/pdf-page.ts:494](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L494)
 
 Get the rectangle defining this page's BleedBox. For example:
 ```js
@@ -575,7 +575,7 @@ An object defining the lower left corner of the BleedBox and its
 
 > **getCropBox**(): `object`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:472](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L472)
+Defined in: [packages/pdf/src/api/pdf-page.ts:472](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L472)
 
 Get the rectangle defining this page's CropBox. For example:
 ```js
@@ -618,7 +618,7 @@ An object defining the lower left corner of the CropBox and its
 
 > **getFont**(): `Promise`\<\[[`PDFFont`](../wiki/@chr33s.pdf.Class.PDFFont), [`PDFName`](../wiki/@chr33s.pdf.Class.PDFName)\]\>
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:1560](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L1560)
+Defined in: [packages/pdf/src/api/pdf-page.ts:1560](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L1560)
 
 #### Returns
 
@@ -630,7 +630,7 @@ Defined in: [packages/pdf/src/api/pdf-page.ts:1560](https://github.com/chr33s/pd
 
 > **getHeight**(): `number`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:430](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L430)
+Defined in: [packages/pdf/src/api/pdf-page.ts:430](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L430)
 
 Get this page's height. For example:
 ```js
@@ -651,7 +651,7 @@ The height of the page.
 
 > **getMediaBox**(): `object`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:451](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L451)
+Defined in: [packages/pdf/src/api/pdf-page.ts:451](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L451)
 
 Get the rectangle defining this page's MediaBox. For example:
 ```js
@@ -695,7 +695,7 @@ An object defining the lower left corner of the MediaBox and its
 
 > **getPosition**(): `object`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:774](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L774)
+Defined in: [packages/pdf/src/api/pdf-page.ts:774](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L774)
 
 Get the default position of this page. For example:
 ```js
@@ -722,7 +722,7 @@ The default position of the page.
 
 > **getRotation**(): [`Rotation`](../wiki/@chr33s.pdf.TypeAlias.Rotation)
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:154](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L154)
+Defined in: [packages/pdf/src/api/pdf-page.ts:154](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L154)
 
 Get this page's rotation angle in degrees. For example:
 ```js
@@ -742,7 +742,7 @@ The rotation angle of the page in degrees (always a multiple of
 
 > **getSize**(): `object`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:401](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L401)
+Defined in: [packages/pdf/src/api/pdf-page.ts:401](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L401)
 
 Get this page's width and height. For example:
 ```js
@@ -772,7 +772,7 @@ The width and height of the page.
 
 > **getTrimBox**(): `object`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:515](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L515)
+Defined in: [packages/pdf/src/api/pdf-page.ts:515](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L515)
 
 Get the rectangle defining this page's TrimBox. For example:
 ```js
@@ -815,7 +815,7 @@ An object defining the lower left corner of the TrimBox and its
 
 > **getWidth**(): `number`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:416](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L416)
+Defined in: [packages/pdf/src/api/pdf-page.ts:416](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L416)
 
 Get this page's width. For example:
 ```js
@@ -836,7 +836,7 @@ The width of the page.
 
 > **getX**(): `number`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:785](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L785)
+Defined in: [packages/pdf/src/api/pdf-page.ts:785](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L785)
 
 Get the default x coordinate of this page. For example:
 ```js
@@ -855,7 +855,7 @@ The default x coordinate of the page.
 
 > **getY**(): `number`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:796](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L796)
+Defined in: [packages/pdf/src/api/pdf-page.ts:796](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L796)
 
 Get the default y coordinate of this page. For example:
 ```js
@@ -874,7 +874,7 @@ The default y coordinate of the page.
 
 > **moveDown**(`yDecrease`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:835](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L835)
+Defined in: [packages/pdf/src/api/pdf-page.ts:835](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L835)
 
 Change the default position of this page to be further down the y-axis.
 For example:
@@ -905,7 +905,7 @@ The amount by which the page's default position along the
 
 > **moveLeft**(`xDecrease`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:871](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L871)
+Defined in: [packages/pdf/src/api/pdf-page.ts:871](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L871)
 
 Change the default position of this page to be further left on the x-axis.
 For example:
@@ -936,7 +936,7 @@ The amount by which the page's default position along the
 
 > **moveRight**(`xIncrease`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:889](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L889)
+Defined in: [packages/pdf/src/api/pdf-page.ts:889](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L889)
 
 Change the default position of this page to be further right on the y-axis.
 For example:
@@ -967,7 +967,7 @@ The amount by which the page's default position along the
 
 > **moveTo**(`x`, `y`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:815](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L815)
+Defined in: [packages/pdf/src/api/pdf-page.ts:815](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L815)
 
 Change the default position of this page. For example:
 ```js
@@ -1005,7 +1005,7 @@ The new default position on the y-axis for this page.
 
 > **moveUp**(`yIncrease`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:853](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L853)
+Defined in: [packages/pdf/src/api/pdf-page.ts:853](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L853)
 
 Change the default position of this page to be further up the y-axis.
 For example:
@@ -1036,7 +1036,7 @@ The amount by which the page's default position along the
 
 > **pushOperators**(...`operator`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:923](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L923)
+Defined in: [packages/pdf/src/api/pdf-page.ts:923](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L923)
 
 Push one or more operators to the end of this page's current content
 stream. For example:
@@ -1083,7 +1083,7 @@ The operators to be pushed.
 
 > **resetPosition**(): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:673](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L673)
+Defined in: [packages/pdf/src/api/pdf-page.ts:673](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L673)
 
 Reset the x and y coordinates of this page to `(0, 0)`. This operation is
 often useful after calling [[translateContent]]. For example:
@@ -1111,7 +1111,7 @@ page.drawText('I am not shifted')
 
 > **scale**(`x`, `y`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:585](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L585)
+Defined in: [packages/pdf/src/api/pdf-page.ts:585](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L585)
 
 Scale the size, content, and annotations of a page.
 
@@ -1146,7 +1146,7 @@ The factor by which the height for the page should be scaled
 
 > **scaleAnnotations**(`x`, `y`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:643](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L643)
+Defined in: [packages/pdf/src/api/pdf-page.ts:643](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L643)
 
 Scale the annotations of a page. This is useful if you want to scale a
 page with comments or other annotations.
@@ -1185,7 +1185,7 @@ The factor by which the y-axis for the annotations should be
 
 > **scaleContent**(`x`, `y`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:611](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L611)
+Defined in: [packages/pdf/src/api/pdf-page.ts:611](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L611)
 
 Scale the content of a page. This is useful after resizing an existing
 page. This scales only the content, not the annotations.
@@ -1226,7 +1226,7 @@ The factor by which the y-axis for the content should be scaled
 
 > **setArtBox**(`x`, `y`, `width`, `height`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:381](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L381)
+Defined in: [packages/pdf/src/api/pdf-page.ts:381](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L381)
 
 Set the ArtBox of this page. For example:
 ```js
@@ -1275,7 +1275,7 @@ The height of the new ArtBox.
 
 > **setBleedBox**(`x`, `y`, `width`, `height`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:329](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L329)
+Defined in: [packages/pdf/src/api/pdf-page.ts:329](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L329)
 
 Set the BleedBox of this page. For example:
 ```js
@@ -1324,7 +1324,7 @@ The height of the new BleedBox.
 
 > **setCropBox**(`x`, `y`, `width`, `height`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:303](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L303)
+Defined in: [packages/pdf/src/api/pdf-page.ts:303](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L303)
 
 Set the CropBox of this page. For example:
 ```js
@@ -1373,7 +1373,7 @@ The height of the new CropBox.
 
 > **setFont**(`font`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:699](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L699)
+Defined in: [packages/pdf/src/api/pdf-page.ts:699](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L699)
 
 Choose a default font for this page. The default font will be used whenever
 text is drawn on this page and no font is specified. For example:
@@ -1411,7 +1411,7 @@ The default font to be used when drawing text on this page.
 
 > **setFontColor**(`fontColor`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:741](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L741)
+Defined in: [packages/pdf/src/api/pdf-page.ts:741](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L741)
 
 Choose a default font color for this page. The default font color will be
 used whenever text is drawn on this page and no font color is specified.
@@ -1445,7 +1445,7 @@ The default font color to be used when drawing text on
 
 > **setFontSize**(`fontSize`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:720](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L720)
+Defined in: [packages/pdf/src/api/pdf-page.ts:720](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L720)
 
 Choose a default font size for this page. The default font size will be
 used whenever text is drawn on this page and no font size is specified.
@@ -1477,7 +1477,7 @@ The default font size to be used when drawing text on this
 
 > **setHeight**(`height`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:255](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L255)
+Defined in: [packages/pdf/src/api/pdf-page.ts:255](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L255)
 
 Resize this page by increasing or decreasing its height. For example:
 ```js
@@ -1506,7 +1506,7 @@ The new height of the page.
 
 > **setLineHeight**(`lineHeight`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:762](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L762)
+Defined in: [packages/pdf/src/api/pdf-page.ts:762](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L762)
 
 Choose a default line height for this page. The default line height will be
 used whenever text is drawn on this page and no line height is specified.
@@ -1540,7 +1540,7 @@ The default line height to be used when drawing text on
 
 > **setMediaBox**(`x`, `y`, `width`, `height`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:277](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L277)
+Defined in: [packages/pdf/src/api/pdf-page.ts:277](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L277)
 
 Set the MediaBox of this page. For example:
 ```js
@@ -1589,7 +1589,7 @@ The height of the new MediaBox.
 
 > **setRotation**(`angle`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:140](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L140)
+Defined in: [packages/pdf/src/api/pdf-page.ts:140](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L140)
 
 Rotate this page by a multiple of 90 degrees. For example:
 ```js
@@ -1620,7 +1620,7 @@ The angle to rotate this page.
 
 > **setSize**(`width`, `height`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:195](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L195)
+Defined in: [packages/pdf/src/api/pdf-page.ts:195](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L195)
 
 Resize this page by increasing or decreasing its width and height. For
 example:
@@ -1678,7 +1678,7 @@ The new height of the page.
 
 > **setTrimBox**(`x`, `y`, `width`, `height`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:355](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L355)
+Defined in: [packages/pdf/src/api/pdf-page.ts:355](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L355)
 
 Set the TrimBox of this page. For example:
 ```js
@@ -1727,7 +1727,7 @@ The height of the new TrimBox.
 
 > **setWidth**(`width`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:238](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L238)
+Defined in: [packages/pdf/src/api/pdf-page.ts:238](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L238)
 
 Resize this page by increasing or decreasing its width. For example:
 ```js
@@ -1756,7 +1756,7 @@ The new width of the page.
 
 > **translateContent**(`x`, `y`): `void`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:556](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L556)
+Defined in: [packages/pdf/src/api/pdf-page.ts:556](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L556)
 
 Translate this page's content to a new location on the page. This operation
 is often useful after resizing the page with [[setSize]]. For example:
@@ -1796,7 +1796,7 @@ The new position on the y-axis for this page's content.
 
 > `static` **create**(`doc`): `PDFPage`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:90](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L90)
+Defined in: [packages/pdf/src/api/pdf-page.ts:90](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L90)
 
 > **NOTE:** You probably don't want to call this method directly. Instead,
 > consider using the [[PDFDocument.addPage]] and [[PDFDocument.insertPage]]
@@ -1822,7 +1822,7 @@ The document to which the page will belong.
 
 > `static` **of**(`leafNode`, `ref`, `doc`): `PDFPage`
 
-Defined in: [packages/pdf/src/api/pdf-page.ts:78](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-page.ts#L78)
+Defined in: [packages/pdf/src/api/pdf-page.ts:78](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-page.ts#L78)
 
 > **NOTE:** You probably don't want to call this method directly. Instead,
 > consider using the [[PDFDocument.addPage]] and [[PDFDocument.insertPage]]

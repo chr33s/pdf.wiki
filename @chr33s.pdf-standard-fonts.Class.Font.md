@@ -2,7 +2,7 @@
 
 # Class: Font
 
-Defined in: [font.ts:100](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L100)
+Defined in: [font.ts:100](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L100)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [font.ts:100](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **Ascender**: `number` \| `void`
 
-Defined in: [font.ts:140](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L140)
+Defined in: [font.ts:140](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L140)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [font.ts:140](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **CapHeight**: `number` \| `void`
 
-Defined in: [font.ts:138](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L138)
+Defined in: [font.ts:138](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L138)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [font.ts:138](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **CharacterSet**: `string`
 
-Defined in: [font.ts:131](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L131)
+Defined in: [font.ts:131](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L131)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [font.ts:131](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **CharMetrics**: [`ICharMetrics`](../wiki/@chr33s.pdf-standard-fonts.Interface.ICharMetrics)[]
 
-Defined in: [font.ts:152](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L152)
+Defined in: [font.ts:152](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L152)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [font.ts:152](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **Comment**: `string`
 
-Defined in: [font.ts:126](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L126)
+Defined in: [font.ts:126](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L126)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [font.ts:126](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **Descender**: `number` \| `void`
 
-Defined in: [font.ts:141](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L141)
+Defined in: [font.ts:141](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L141)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [font.ts:141](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **EncodingScheme**: `string`
 
-Defined in: [font.ts:134](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L134)
+Defined in: [font.ts:134](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L134)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [font.ts:134](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **FamilyName**: `string`
 
-Defined in: [font.ts:129](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L129)
+Defined in: [font.ts:129](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L129)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [font.ts:129](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **FontBBox**: \[`number`, `number`, `number`, `number`\]
 
-Defined in: [font.ts:150](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L150)
+Defined in: [font.ts:150](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L150)
 
 [llx lly urx ury]:
   Font bounding box where llx, lly, urx, and ury are all numbers.
@@ -85,7 +85,7 @@ Defined in: [font.ts:150](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **FontName**: `string`
 
-Defined in: [font.ts:127](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L127)
+Defined in: [font.ts:127](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L127)
 
 ***
 
@@ -93,7 +93,7 @@ Defined in: [font.ts:127](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **FullName**: `string`
 
-Defined in: [font.ts:128](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L128)
+Defined in: [font.ts:128](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L128)
 
 ***
 
@@ -101,7 +101,7 @@ Defined in: [font.ts:128](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **IsFixedPitch**: `boolean`
 
-Defined in: [font.ts:144](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L144)
+Defined in: [font.ts:144](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L144)
 
 ***
 
@@ -109,7 +109,7 @@ Defined in: [font.ts:144](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **ItalicAngle**: `number`
 
-Defined in: [font.ts:135](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L135)
+Defined in: [font.ts:135](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L135)
 
 ***
 
@@ -117,7 +117,7 @@ Defined in: [font.ts:135](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **KernPairs**: [`IKernPair`](../wiki/@chr33s.pdf-standard-fonts.TypeAlias.IKernPair)[]
 
-Defined in: [font.ts:153](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L153)
+Defined in: [font.ts:153](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L153)
 
 ***
 
@@ -125,7 +125,7 @@ Defined in: [font.ts:153](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **Notice**: `string`
 
-Defined in: [font.ts:133](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L133)
+Defined in: [font.ts:133](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L133)
 
 ***
 
@@ -133,7 +133,7 @@ Defined in: [font.ts:133](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **StdHW**: `number`
 
-Defined in: [font.ts:142](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L142)
+Defined in: [font.ts:142](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L142)
 
 ***
 
@@ -141,7 +141,7 @@ Defined in: [font.ts:142](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **StdVW**: `number`
 
-Defined in: [font.ts:143](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L143)
+Defined in: [font.ts:143](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L143)
 
 ***
 
@@ -149,7 +149,7 @@ Defined in: [font.ts:143](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **UnderlinePosition**: `number`
 
-Defined in: [font.ts:136](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L136)
+Defined in: [font.ts:136](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L136)
 
 ***
 
@@ -157,7 +157,7 @@ Defined in: [font.ts:136](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **UnderlineThickness**: `number`
 
-Defined in: [font.ts:137](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L137)
+Defined in: [font.ts:137](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L137)
 
 ***
 
@@ -165,7 +165,7 @@ Defined in: [font.ts:137](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **Version**: `string`
 
-Defined in: [font.ts:132](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L132)
+Defined in: [font.ts:132](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L132)
 
 ***
 
@@ -173,7 +173,7 @@ Defined in: [font.ts:132](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **Weight**: `string`
 
-Defined in: [font.ts:130](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L130)
+Defined in: [font.ts:130](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L130)
 
 ***
 
@@ -181,7 +181,7 @@ Defined in: [font.ts:130](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **XHeight**: `number` \| `void`
 
-Defined in: [font.ts:139](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L139)
+Defined in: [font.ts:139](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L139)
 
 ## Methods
 
@@ -189,7 +189,7 @@ Defined in: [font.ts:139](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **getWidthOfGlyph**(`glyphName`): `number` \| `void`
 
-Defined in: [font.ts:160](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L160)
+Defined in: [font.ts:160](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L160)
 
 #### Parameters
 
@@ -207,7 +207,7 @@ Defined in: [font.ts:160](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **getXAxisKerningForPair**(`leftGlyphName`, `rightGlyphName`): `number` \| `void`
 
-Defined in: [font.ts:162](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L162)
+Defined in: [font.ts:162](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L162)
 
 #### Parameters
 
@@ -229,7 +229,7 @@ Defined in: [font.ts:162](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > `static` **load**(`fontName`): `Promise`\<`Font`\>
 
-Defined in: [font.ts:101](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/standard-fonts/src/font.ts#L101)
+Defined in: [font.ts:101](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/standard-fonts/src/font.ts#L101)
 
 #### Parameters
 

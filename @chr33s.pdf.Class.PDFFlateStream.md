@@ -2,7 +2,7 @@
 
 # Class: PDFFlateStream
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:8](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/structures/pdf-flate-stream.ts#L8)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:8](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/structures/pdf-flate-stream.ts#L8)
 
 ## Extends
 
@@ -20,7 +20,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:8](https://git
 
 > **new PDFFlateStream**(`dict`, `encode`): `PDFFlateStream`
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:13](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/structures/pdf-flate-stream.ts#L13)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:13](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/structures/pdf-flate-stream.ts#L13)
 
 #### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:13](https://gi
 
 > `protected` **contents**: `Uint8Array`\<`ArrayBufferLike`\> \| `undefined`
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:9](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/structures/pdf-flate-stream.ts#L9)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:9](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/structures/pdf-flate-stream.ts#L9)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:9](https://git
 
 > `readonly` **dict**: [`PDFDict`](../wiki/@chr33s.pdf.Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:10](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/objects/pdf-stream.ts#L10)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:10](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-stream.ts#L10)
 
 #### Inherited from
 
@@ -66,7 +66,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:10](https://github.com/
 
 > `protected` `readonly` **encode**: `boolean`
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:10](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/structures/pdf-flate-stream.ts#L10)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:10](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/structures/pdf-flate-stream.ts#L10)
 
 ## Methods
 
@@ -74,7 +74,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:10](https://gi
 
 > **clone**(`_context?`): [`PDFStream`](../wiki/@chr33s.pdf.Class.PDFStream)
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:17](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/objects/pdf-stream.ts#L17)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:17](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-stream.ts#L17)
 
 #### Parameters
 
@@ -96,7 +96,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:17](https://github.com/
 
 > **copyBytesInto**(`buffer`, `offset`): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:56](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/objects/pdf-stream.ts#L56)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:56](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-stream.ts#L56)
 
 #### Parameters
 
@@ -122,7 +122,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:56](https://github.com/
 
 > **getContents**(): `Uint8Array`
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:33](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/structures/pdf-flate-stream.ts#L33)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:33](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/structures/pdf-flate-stream.ts#L33)
 
 #### Returns
 
@@ -138,7 +138,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:33](https://gi
 
 > **getContentsSize**(): `number`
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:42](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/structures/pdf-flate-stream.ts#L42)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:42](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/structures/pdf-flate-stream.ts#L42)
 
 #### Returns
 
@@ -154,7 +154,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:42](https://gi
 
 > **getContentsString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:21](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/objects/pdf-stream.ts#L21)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:21](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-stream.ts#L21)
 
 #### Returns
 
@@ -170,7 +170,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:21](https://github.com/
 
 > **getUnencodedContents**(): `Uint8Array`
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:46](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/structures/pdf-flate-stream.ts#L46)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:46](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/structures/pdf-flate-stream.ts#L46)
 
 #### Returns
 
@@ -182,7 +182,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:46](https://gi
 
 > **init**(): `Promise`\<`PDFFlateStream`\>
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:21](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/structures/pdf-flate-stream.ts#L21)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:21](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/structures/pdf-flate-stream.ts#L21)
 
 #### Returns
 
@@ -194,7 +194,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:21](https://gi
 
 > **invalidate**(): `void`
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:55](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/structures/pdf-flate-stream.ts#L55)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:55](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/structures/pdf-flate-stream.ts#L55)
 
 #### Returns
 
@@ -206,7 +206,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:55](https://gi
 
 > **isInitialized**(): `boolean`
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:29](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/structures/pdf-flate-stream.ts#L29)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:29](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/structures/pdf-flate-stream.ts#L29)
 
 #### Returns
 
@@ -218,7 +218,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:29](https://gi
 
 > **sizeInBytes**(): `number`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:42](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/objects/pdf-stream.ts#L42)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:42](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-stream.ts#L42)
 
 #### Returns
 
@@ -234,7 +234,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:42](https://github.com/
 
 > **toString**(): `string`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:47](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/objects/pdf-stream.ts#L47)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:47](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-stream.ts#L47)
 
 #### Returns
 
@@ -250,7 +250,7 @@ Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:47](https://github.com/
 
 > **updateContents**(`contents`): `void`
 
-Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:50](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/structures/pdf-flate-stream.ts#L50)
+Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:50](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/structures/pdf-flate-stream.ts#L50)
 
 #### Parameters
 
@@ -272,7 +272,7 @@ Defined in: [packages/pdf/src/core/structures/pdf-flate-stream.ts:50](https://gi
 
 > **updateDict**(): `void`
 
-Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:37](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/objects/pdf-stream.ts#L37)
+Defined in: [packages/pdf/src/core/objects/pdf-stream.ts:37](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/objects/pdf-stream.ts#L37)
 
 #### Returns
 

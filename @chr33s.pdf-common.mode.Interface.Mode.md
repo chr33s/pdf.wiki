@@ -2,7 +2,7 @@
 
 # Interface: Mode
 
-Defined in: [crypto/mode.ts:1](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/common/src/crypto/mode.ts#L1)
+Defined in: [crypto/mode.ts:1](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/common/src/crypto/mode.ts#L1)
 
 ## Properties
 
@@ -10,4 +10,4 @@ Defined in: [crypto/mode.ts:1](https://github.com/chr33s/pdf/blob/24f2bf44c10218
 
 > **name**: `string`
 
-Defined in: [crypto/mode.ts:2](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/common/src/crypto/mode.ts#L2)
+Defined in: [crypto/mode.ts:2](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/common/src/crypto/mode.ts#L2)

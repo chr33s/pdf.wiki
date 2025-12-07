@@ -2,7 +2,7 @@
 
 # Interface: ImageFrameRect
 
-Defined in: [upng.ts:1510](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/upng/src/upng.ts#L1510)
+Defined in: [upng.ts:1510](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/upng/src/upng.ts#L1510)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [upng.ts:1510](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2
 
 > **height**: `number`
 
-Defined in: [upng.ts:1514](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/upng/src/upng.ts#L1514)
+Defined in: [upng.ts:1514](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/upng/src/upng.ts#L1514)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [upng.ts:1514](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2
 
 > **width**: `number`
 
-Defined in: [upng.ts:1513](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/upng/src/upng.ts#L1513)
+Defined in: [upng.ts:1513](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/upng/src/upng.ts#L1513)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [upng.ts:1513](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2
 
 > **x**: `number`
 
-Defined in: [upng.ts:1511](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/upng/src/upng.ts#L1511)
+Defined in: [upng.ts:1511](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/upng/src/upng.ts#L1511)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [upng.ts:1511](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2
 
 > **y**: `number`
 
-Defined in: [upng.ts:1512](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/upng/src/upng.ts#L1512)
+Defined in: [upng.ts:1512](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/upng/src/upng.ts#L1512)

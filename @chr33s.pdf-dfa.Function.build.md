@@ -4,7 +4,7 @@
 
 > **build**(`symbolTable`): [`StateMachine`](../wiki/@chr33s.pdf-dfa.Class.StateMachine)
 
-Defined in: [compile.ts:14](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/dfa/src/compile.ts#L14)
+Defined in: [compile.ts:14](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/compile.ts#L14)
 
 ## Parameters
 

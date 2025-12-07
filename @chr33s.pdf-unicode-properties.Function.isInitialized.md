@@ -4,7 +4,7 @@
 
 > **isInitialized**(): `boolean`
 
-Defined in: [index.ts:230](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/unicode-properties/src/index.ts#L230)
+Defined in: [index.ts:230](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/unicode-properties/src/index.ts#L230)
 
 Checks if unicode-properties has been initialized.
 

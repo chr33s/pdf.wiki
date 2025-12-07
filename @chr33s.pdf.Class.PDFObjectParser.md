@@ -2,7 +2,7 @@
 
 # Class: PDFObjectParser
 
-Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:34](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/pdf-object-parser.ts#L34)
+Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:34](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/pdf-object-parser.ts#L34)
 
 ## Extends
 
@@ -19,7 +19,7 @@ Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:34](https://githu
 
 > **new PDFObjectParser**(`byteStream`, `context`, `capNumbers`, `cryptoFactory?`): `PDFObjectParser`
 
-Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:44](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/pdf-object-parser.ts#L44)
+Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:44](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/pdf-object-parser.ts#L44)
 
 #### Parameters
 
@@ -53,7 +53,7 @@ Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:44](https://githu
 
 > `protected` `readonly` **bytes**: `ByteStream`
 
-Defined in: [packages/pdf/src/core/parser/base-parser.ts:12](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/base-parser.ts#L12)
+Defined in: [packages/pdf/src/core/parser/base-parser.ts:12](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/base-parser.ts#L12)
 
 #### Inherited from
 
@@ -65,7 +65,7 @@ Defined in: [packages/pdf/src/core/parser/base-parser.ts:12](https://github.com/
 
 > `protected` `readonly` **capNumbers**: `boolean`
 
-Defined in: [packages/pdf/src/core/parser/base-parser.ts:13](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/base-parser.ts#L13)
+Defined in: [packages/pdf/src/core/parser/base-parser.ts:13](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/base-parser.ts#L13)
 
 #### Inherited from
 
@@ -77,7 +77,7 @@ Defined in: [packages/pdf/src/core/parser/base-parser.ts:13](https://github.com/
 
 > `protected` `readonly` **context**: [`PDFContext`](../wiki/@chr33s.pdf.Class.PDFContext)
 
-Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:41](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/pdf-object-parser.ts#L41)
+Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:41](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/pdf-object-parser.ts#L41)
 
 ## Methods
 
@@ -85,7 +85,7 @@ Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:41](https://githu
 
 > `protected` **findEndOfStreamFallback**(`startPos`): `number`
 
-Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:272](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/pdf-object-parser.ts#L272)
+Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:272](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/pdf-object-parser.ts#L272)
 
 #### Parameters
 
@@ -103,7 +103,7 @@ Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:272](https://gith
 
 > `protected` **matchKeyword**(`keyword`): `boolean`
 
-Defined in: [packages/pdf/src/core/parser/base-parser.ts:107](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/base-parser.ts#L107)
+Defined in: [packages/pdf/src/core/parser/base-parser.ts:107](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/base-parser.ts#L107)
 
 #### Parameters
 
@@ -125,7 +125,7 @@ Defined in: [packages/pdf/src/core/parser/base-parser.ts:107](https://github.com
 
 > `protected` **parseArray**(`ref?`): [`PDFArray`](../wiki/@chr33s.pdf.Class.PDFArray)
 
-Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:177](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/pdf-object-parser.ts#L177)
+Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:177](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/pdf-object-parser.ts#L177)
 
 #### Parameters
 
@@ -143,7 +143,7 @@ Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:177](https://gith
 
 > `protected` **parseDict**(`ref?`): [`PDFDict`](../wiki/@chr33s.pdf.Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:191](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/pdf-object-parser.ts#L191)
+Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:191](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/pdf-object-parser.ts#L191)
 
 #### Parameters
 
@@ -161,7 +161,7 @@ Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:191](https://gith
 
 > `protected` **parseDictOrStream**(`ref?`): [`PDFStream`](../wiki/@chr33s.pdf.Class.PDFStream) \| [`PDFDict`](../wiki/@chr33s.pdf.Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:226](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/pdf-object-parser.ts#L226)
+Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:226](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/pdf-object-parser.ts#L226)
 
 #### Parameters
 
@@ -179,7 +179,7 @@ Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:226](https://gith
 
 > `protected` **parseHexString**(`ref?`): [`PDFHexString`](../wiki/@chr33s.pdf.Class.PDFHexString)
 
-Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:96](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/pdf-object-parser.ts#L96)
+Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:96](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/pdf-object-parser.ts#L96)
 
 #### Parameters
 
@@ -197,7 +197,7 @@ Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:96](https://githu
 
 > `protected` **parseName**(): [`PDFName`](../wiki/@chr33s.pdf.Class.PDFName)
 
-Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:163](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/pdf-object-parser.ts#L163)
+Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:163](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/pdf-object-parser.ts#L163)
 
 #### Returns
 
@@ -209,7 +209,7 @@ Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:163](https://gith
 
 > `protected` **parseNumberOrRef**(): [`PDFNumber`](../wiki/@chr33s.pdf.Class.PDFNumber) \| [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)
 
-Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:77](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/pdf-object-parser.ts#L77)
+Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:77](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/pdf-object-parser.ts#L77)
 
 #### Returns
 
@@ -221,7 +221,7 @@ Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:77](https://githu
 
 > **parseObject**(`ref?`): [`PDFObject`](../wiki/@chr33s.pdf.Class.PDFObject)
 
-Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:56](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/pdf-object-parser.ts#L56)
+Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:56](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/pdf-object-parser.ts#L56)
 
 #### Parameters
 
@@ -239,7 +239,7 @@ Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:56](https://githu
 
 > `protected` **parseRawInt**(): `number`
 
-Defined in: [packages/pdf/src/core/parser/base-parser.ts:20](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/base-parser.ts#L20)
+Defined in: [packages/pdf/src/core/parser/base-parser.ts:20](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/base-parser.ts#L20)
 
 #### Returns
 
@@ -255,7 +255,7 @@ Defined in: [packages/pdf/src/core/parser/base-parser.ts:20](https://github.com/
 
 > `protected` **parseRawNumber**(): `number`
 
-Defined in: [packages/pdf/src/core/parser/base-parser.ts:40](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/base-parser.ts#L40)
+Defined in: [packages/pdf/src/core/parser/base-parser.ts:40](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/base-parser.ts#L40)
 
 #### Returns
 
@@ -271,7 +271,7 @@ Defined in: [packages/pdf/src/core/parser/base-parser.ts:40](https://github.com/
 
 > `protected` **parseString**(`ref?`): [`PDFString`](../wiki/@chr33s.pdf.Class.PDFString)
 
-Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:120](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/pdf-object-parser.ts#L120)
+Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:120](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/pdf-object-parser.ts#L120)
 
 #### Parameters
 
@@ -289,7 +289,7 @@ Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:120](https://gith
 
 > `protected` **skipComment**(): `boolean`
 
-Defined in: [packages/pdf/src/core/parser/base-parser.ts:92](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/base-parser.ts#L92)
+Defined in: [packages/pdf/src/core/parser/base-parser.ts:92](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/base-parser.ts#L92)
 
 #### Returns
 
@@ -305,7 +305,7 @@ Defined in: [packages/pdf/src/core/parser/base-parser.ts:92](https://github.com/
 
 > `protected` **skipLine**(): `void`
 
-Defined in: [packages/pdf/src/core/parser/base-parser.ts:84](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/base-parser.ts#L84)
+Defined in: [packages/pdf/src/core/parser/base-parser.ts:84](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/base-parser.ts#L84)
 
 #### Returns
 
@@ -321,7 +321,7 @@ Defined in: [packages/pdf/src/core/parser/base-parser.ts:84](https://github.com/
 
 > `protected` **skipWhitespace**(): `void`
 
-Defined in: [packages/pdf/src/core/parser/base-parser.ts:78](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/base-parser.ts#L78)
+Defined in: [packages/pdf/src/core/parser/base-parser.ts:78](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/base-parser.ts#L78)
 
 #### Returns
 
@@ -337,7 +337,7 @@ Defined in: [packages/pdf/src/core/parser/base-parser.ts:78](https://github.com/
 
 > `protected` **skipWhitespaceAndComments**(): `void`
 
-Defined in: [packages/pdf/src/core/parser/base-parser.ts:102](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/base-parser.ts#L102)
+Defined in: [packages/pdf/src/core/parser/base-parser.ts:102](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/base-parser.ts#L102)
 
 #### Returns
 
@@ -353,7 +353,7 @@ Defined in: [packages/pdf/src/core/parser/base-parser.ts:102](https://github.com
 
 > `static` **forBytes**(`bytes`, `context`, `capNumbers?`): `PDFObjectParser`
 
-Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:35](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/pdf-object-parser.ts#L35)
+Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:35](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/pdf-object-parser.ts#L35)
 
 #### Parameters
 
@@ -379,7 +379,7 @@ Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:35](https://githu
 
 > `static` **forByteStream**(`byteStream`, `context`, `capNumbers`): `PDFObjectParser`
 
-Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:38](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/parser/pdf-object-parser.ts#L38)
+Defined in: [packages/pdf/src/core/parser/pdf-object-parser.ts:38](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/parser/pdf-object-parser.ts#L38)
 
 #### Parameters
 

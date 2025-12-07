@@ -2,7 +2,7 @@
 
 # Class: UPNG
 
-Defined in: [upng.ts:8](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/upng/src/upng.ts#L8)
+Defined in: [upng.ts:8](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/upng/src/upng.ts#L8)
 
 ## Constructors
 
@@ -20,7 +20,7 @@ Defined in: [upng.ts:8](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a85
 
 > `static` **decode**(`buff`): [`Image`](../wiki/@chr33s.pdf-upng.Interface.Image)
 
-Defined in: [upng.ts:222](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/upng/src/upng.ts#L222)
+Defined in: [upng.ts:222](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/upng/src/upng.ts#L222)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [upng.ts:222](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > `static` **encode**(`bufs`, `w`, `h`, `cnum`, `dels?`, `tabs?`, `forbidPlte?`): `Promise`\<`ArrayBuffer`\>
 
-Defined in: [upng.ts:721](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/upng/src/upng.ts#L721)
+Defined in: [upng.ts:721](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/upng/src/upng.ts#L721)
 
 #### Parameters
 
@@ -80,7 +80,7 @@ Defined in: [upng.ts:721](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > `static` **encodeLL**(`bufs`, `w`, `h`, `cc`, `ac`, `depth`, `dels?`, `tabs?`): `Promise`\<`ArrayBuffer`\>
 
-Defined in: [upng.ts:757](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/upng/src/upng.ts#L757)
+Defined in: [upng.ts:757](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/upng/src/upng.ts#L757)
 
 #### Parameters
 
@@ -126,7 +126,7 @@ Defined in: [upng.ts:757](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > `static` **toRGBA8**(`out`): `ArrayBuffer`[]
 
-Defined in: [upng.ts:9](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/upng/src/upng.ts#L9)
+Defined in: [upng.ts:9](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/upng/src/upng.ts#L9)
 
 #### Parameters
 

@@ -2,7 +2,7 @@
 
 # Class: PDFTrailerDict
 
-Defined in: [packages/pdf/src/core/document/pdf-trailer-dict.ts:4](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/document/pdf-trailer-dict.ts#L4)
+Defined in: [packages/pdf/src/core/document/pdf-trailer-dict.ts:4](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/document/pdf-trailer-dict.ts#L4)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/pdf/src/core/document/pdf-trailer-dict.ts:4](https://githu
 
 > `readonly` **dict**: [`PDFDict`](../wiki/@chr33s.pdf.Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/document/pdf-trailer-dict.ts:7](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/document/pdf-trailer-dict.ts#L7)
+Defined in: [packages/pdf/src/core/document/pdf-trailer-dict.ts:7](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/document/pdf-trailer-dict.ts#L7)
 
 ## Methods
 
@@ -18,7 +18,7 @@ Defined in: [packages/pdf/src/core/document/pdf-trailer-dict.ts:7](https://githu
 
 > **copyBytesInto**(`buffer`, `offset`): `number`
 
-Defined in: [packages/pdf/src/core/document/pdf-trailer-dict.ts:21](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/document/pdf-trailer-dict.ts#L21)
+Defined in: [packages/pdf/src/core/document/pdf-trailer-dict.ts:21](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/document/pdf-trailer-dict.ts#L21)
 
 #### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [packages/pdf/src/core/document/pdf-trailer-dict.ts:21](https://gith
 
 > **sizeInBytes**(): `number`
 
-Defined in: [packages/pdf/src/core/document/pdf-trailer-dict.ts:17](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/document/pdf-trailer-dict.ts#L17)
+Defined in: [packages/pdf/src/core/document/pdf-trailer-dict.ts:17](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/document/pdf-trailer-dict.ts#L17)
 
 #### Returns
 
@@ -52,7 +52,7 @@ Defined in: [packages/pdf/src/core/document/pdf-trailer-dict.ts:17](https://gith
 
 > **toString**(): `string`
 
-Defined in: [packages/pdf/src/core/document/pdf-trailer-dict.ts:13](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/document/pdf-trailer-dict.ts#L13)
+Defined in: [packages/pdf/src/core/document/pdf-trailer-dict.ts:13](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/document/pdf-trailer-dict.ts#L13)
 
 #### Returns
 
@@ -64,7 +64,7 @@ Defined in: [packages/pdf/src/core/document/pdf-trailer-dict.ts:13](https://gith
 
 > `static` **of**(`dict`): `PDFTrailerDict`
 
-Defined in: [packages/pdf/src/core/document/pdf-trailer-dict.ts:5](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/document/pdf-trailer-dict.ts#L5)
+Defined in: [packages/pdf/src/core/document/pdf-trailer-dict.ts:5](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/document/pdf-trailer-dict.ts#L5)
 
 #### Parameters
 

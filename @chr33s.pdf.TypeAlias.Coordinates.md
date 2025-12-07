@@ -4,7 +4,7 @@
 
 > **Coordinates** = `object`
 
-Defined in: [packages/pdf/src/types/index.ts:16](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/types/index.ts#L16)
+Defined in: [packages/pdf/src/types/index.ts:16](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/types/index.ts#L16)
 
 ## Properties
 
@@ -12,7 +12,7 @@ Defined in: [packages/pdf/src/types/index.ts:16](https://github.com/chr33s/pdf/b
 
 > **x**: `number`
 
-Defined in: [packages/pdf/src/types/index.ts:17](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/types/index.ts#L17)
+Defined in: [packages/pdf/src/types/index.ts:17](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/types/index.ts#L17)
 
 ***
 
@@ -20,4 +20,4 @@ Defined in: [packages/pdf/src/types/index.ts:17](https://github.com/chr33s/pdf/b
 
 > **y**: `number`
 
-Defined in: [packages/pdf/src/types/index.ts:18](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/types/index.ts#L18)
+Defined in: [packages/pdf/src/types/index.ts:18](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/types/index.ts#L18)

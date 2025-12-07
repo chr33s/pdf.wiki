@@ -2,7 +2,7 @@
 
 # Class: PDFJavaScript
 
-Defined in: [packages/pdf/src/api/pdf-java-script.ts:9](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-java-script.ts#L9)
+Defined in: [packages/pdf/src/api/pdf-java-script.ts:9](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-java-script.ts#L9)
 
 Represents JavaScript that has been embedded in a [[PDFDocument]].
 
@@ -16,7 +16,7 @@ Represents JavaScript that has been embedded in a [[PDFDocument]].
 
 > `readonly` **doc**: [`PDFDocument`](../wiki/@chr33s.pdf.Class.PDFDocument)
 
-Defined in: [packages/pdf/src/api/pdf-java-script.ts:28](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-java-script.ts#L28)
+Defined in: [packages/pdf/src/api/pdf-java-script.ts:28](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-java-script.ts#L28)
 
 The document to which this embedded script belongs.
 
@@ -26,7 +26,7 @@ The document to which this embedded script belongs.
 
 > `readonly` **ref**: [`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)
 
-Defined in: [packages/pdf/src/api/pdf-java-script.ts:25](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-java-script.ts#L25)
+Defined in: [packages/pdf/src/api/pdf-java-script.ts:25](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-java-script.ts#L25)
 
 The unique reference assigned to this embedded script within the document.
 
@@ -36,7 +36,7 @@ The unique reference assigned to this embedded script within the document.
 
 > **embed**(): `Promise`\<`void`\>
 
-Defined in: [packages/pdf/src/api/pdf-java-script.ts:48](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-java-script.ts#L48)
+Defined in: [packages/pdf/src/api/pdf-java-script.ts:48](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-java-script.ts#L48)
 
 > **NOTE:** You probably don't need to call this method directly. The
 > [[PDFDocument.save]] and [[PDFDocument.saveAsBase64]] methods will
@@ -60,7 +60,7 @@ Resolves when the embedding is complete.
 
 > `static` **of**(`ref`, `doc`, `embedder`): `PDFJavaScript`
 
-Defined in: [packages/pdf/src/api/pdf-java-script.ts:21](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/api/pdf-java-script.ts#L21)
+Defined in: [packages/pdf/src/api/pdf-java-script.ts:21](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/api/pdf-java-script.ts#L21)
 
 > **NOTE:** You probably don't want to call this method directly. Instead,
 > consider using the [[PDFDocument.addJavaScript]] method, which will

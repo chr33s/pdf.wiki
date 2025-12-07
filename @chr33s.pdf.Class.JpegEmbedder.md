@@ -2,7 +2,7 @@
 
 # Class: JpegEmbedder
 
-Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:32](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/embedders/jpeg-embedder.ts#L32)
+Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:32](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/embedders/jpeg-embedder.ts#L32)
 
 A note of thanks to the developers of https://github.com/foliojs/pdfkit, as
 this class borrows from:
@@ -14,7 +14,7 @@ this class borrows from:
 
 > `readonly` **bitsPerComponent**: `number`
 
-Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:69](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/embedders/jpeg-embedder.ts#L69)
+Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:69](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/embedders/jpeg-embedder.ts#L69)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:69](https://github
 
 > `readonly` **colorSpace**: `ColorSpace`
 
-Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:72](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/embedders/jpeg-embedder.ts#L72)
+Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:72](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/embedders/jpeg-embedder.ts#L72)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:72](https://github
 
 > `readonly` **height**: `number`
 
-Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:70](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/embedders/jpeg-embedder.ts#L70)
+Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:70](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/embedders/jpeg-embedder.ts#L70)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:70](https://github
 
 > `readonly` **width**: `number`
 
-Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:71](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/embedders/jpeg-embedder.ts#L71)
+Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:71](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/embedders/jpeg-embedder.ts#L71)
 
 ## Methods
 
@@ -46,7 +46,7 @@ Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:71](https://github
 
 > **embedIntoContext**(`context`, `ref?`): `Promise`\<[`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef)\>
 
-Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:90](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/embedders/jpeg-embedder.ts#L90)
+Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:90](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/embedders/jpeg-embedder.ts#L90)
 
 #### Parameters
 
@@ -68,7 +68,7 @@ Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:90](https://github
 
 > `static` **for**(`imageData`): `Promise`\<`JpegEmbedder`\>
 
-Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:33](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/embedders/jpeg-embedder.ts#L33)
+Defined in: [packages/pdf/src/core/embedders/jpeg-embedder.ts:33](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/embedders/jpeg-embedder.ts#L33)
 
 #### Parameters
 

@@ -2,7 +2,7 @@
 
 # Class: VoidPointer
 
-Defined in: [pointer.ts:196](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/pointer.ts#L196)
+Defined in: [pointer.ts:196](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/pointer.ts#L196)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [pointer.ts:196](https://github.com/chr33s/pdf/blob/24f2bf44c1021838
 
 > **new VoidPointer**(`type`, `value`): `VoidPointer`
 
-Defined in: [pointer.ts:200](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/pointer.ts#L200)
+Defined in: [pointer.ts:200](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/pointer.ts#L200)
 
 #### Parameters
 
@@ -32,7 +32,7 @@ Defined in: [pointer.ts:200](https://github.com/chr33s/pdf/blob/24f2bf44c1021838
 
 > **type**: `any`
 
-Defined in: [pointer.ts:197](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/pointer.ts#L197)
+Defined in: [pointer.ts:197](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/pointer.ts#L197)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [pointer.ts:197](https://github.com/chr33s/pdf/blob/24f2bf44c1021838
 
 > **value**: `any`
 
-Defined in: [pointer.ts:198](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/pointer.ts#L198)
+Defined in: [pointer.ts:198](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/pointer.ts#L198)

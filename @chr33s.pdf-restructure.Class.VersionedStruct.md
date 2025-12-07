@@ -2,7 +2,7 @@
 
 # Class: VersionedStruct
 
-Defined in: [versioned-struct.ts:21](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/versioned-struct.ts#L21)
+Defined in: [versioned-struct.ts:21](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/versioned-struct.ts#L21)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [versioned-struct.ts:21](https://github.com/chr33s/pdf/blob/24f2bf44
 
 > **new VersionedStruct**(`type`, `versions`): `VersionedStruct`
 
-Defined in: [versioned-struct.ts:25](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/versioned-struct.ts#L25)
+Defined in: [versioned-struct.ts:25](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/versioned-struct.ts#L25)
 
 #### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [versioned-struct.ts:25](https://github.com/chr33s/pdf/blob/24f2bf44
 
 > **fields**: `FieldMap`
 
-Defined in: [struct.ts:19](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/struct.ts#L19)
+Defined in: [struct.ts:19](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/struct.ts#L19)
 
 #### Inherited from
 
@@ -52,7 +52,7 @@ Defined in: [struct.ts:19](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2
 
 > `optional` **preEncode**: (`this`, `stream?`) => `void`
 
-Defined in: [struct.ts:18](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/struct.ts#L18)
+Defined in: [struct.ts:18](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/struct.ts#L18)
 
 #### Parameters
 
@@ -78,7 +78,7 @@ Defined in: [struct.ts:18](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2
 
 > `optional` **process**: (`this`, `stream`) => `void`
 
-Defined in: [struct.ts:17](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/struct.ts#L17)
+Defined in: [struct.ts:17](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/struct.ts#L17)
 
 #### Parameters
 
@@ -104,7 +104,7 @@ Defined in: [struct.ts:17](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2
 
 > **type**: `any`
 
-Defined in: [versioned-struct.ts:22](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/versioned-struct.ts#L22)
+Defined in: [versioned-struct.ts:22](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/versioned-struct.ts#L22)
 
 ***
 
@@ -112,7 +112,7 @@ Defined in: [versioned-struct.ts:22](https://github.com/chr33s/pdf/blob/24f2bf44
 
 > **versions**: `VersionDefinitions`
 
-Defined in: [versioned-struct.ts:23](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/versioned-struct.ts#L23)
+Defined in: [versioned-struct.ts:23](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/versioned-struct.ts#L23)
 
 ## Methods
 
@@ -120,7 +120,7 @@ Defined in: [versioned-struct.ts:23](https://github.com/chr33s/pdf/blob/24f2bf44
 
 > `protected` **\_parseFields**(`stream`, `target`, `fields`): `void`
 
-Defined in: [struct.ts:47](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/struct.ts#L47)
+Defined in: [struct.ts:47](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/struct.ts#L47)
 
 #### Parameters
 
@@ -150,7 +150,7 @@ Defined in: [struct.ts:47](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2
 
 > `protected` **\_setup**(`stream`, `parent`, `length`): `Record`\<`string`, `any`\>
 
-Defined in: [struct.ts:34](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/struct.ts#L34)
+Defined in: [struct.ts:34](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/struct.ts#L34)
 
 #### Parameters
 
@@ -180,7 +180,7 @@ Defined in: [struct.ts:34](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2
 
 > **decode**(`stream`, `parent?`, `length?`): `any`
 
-Defined in: [versioned-struct.ts:40](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/versioned-struct.ts#L40)
+Defined in: [versioned-struct.ts:40](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/versioned-struct.ts#L40)
 
 #### Parameters
 
@@ -210,7 +210,7 @@ Defined in: [versioned-struct.ts:40](https://github.com/chr33s/pdf/blob/24f2bf44
 
 > **encode**(`stream`, `val`, `parent?`): `void`
 
-Defined in: [versioned-struct.ts:124](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/versioned-struct.ts#L124)
+Defined in: [versioned-struct.ts:124](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/versioned-struct.ts#L124)
 
 #### Parameters
 
@@ -240,7 +240,7 @@ Defined in: [versioned-struct.ts:124](https://github.com/chr33s/pdf/blob/24f2bf4
 
 > **size**(`val`, `parent?`, `includePointers?`): `number`
 
-Defined in: [versioned-struct.ts:71](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/versioned-struct.ts#L71)
+Defined in: [versioned-struct.ts:71](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/versioned-struct.ts#L71)
 
 #### Parameters
 

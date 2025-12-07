@@ -2,7 +2,7 @@
 
 # Class: Alternation
 
-Defined in: [nodes.ts:99](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/dfa/src/nodes.ts#L99)
+Defined in: [nodes.ts:99](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L99)
 
 Represents an alternation.
 e.g. `a | b`
@@ -17,7 +17,7 @@ e.g. `a | b`
 
 > **new Alternation**(`a`, `b`): `Alternation`
 
-Defined in: [nodes.ts:103](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/dfa/src/nodes.ts#L103)
+Defined in: [nodes.ts:103](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L103)
 
 #### Parameters
 
@@ -43,7 +43,7 @@ Defined in: [nodes.ts:103](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2
 
 > `readonly` **a**: [`ExpressionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.ExpressionNode)
 
-Defined in: [nodes.ts:100](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/dfa/src/nodes.ts#L100)
+Defined in: [nodes.ts:100](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L100)
 
 ***
 
@@ -51,7 +51,7 @@ Defined in: [nodes.ts:100](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2
 
 > `readonly` **b**: [`ExpressionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.ExpressionNode)
 
-Defined in: [nodes.ts:101](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/dfa/src/nodes.ts#L101)
+Defined in: [nodes.ts:101](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L101)
 
 ***
 
@@ -59,7 +59,7 @@ Defined in: [nodes.ts:101](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2
 
 > `readonly` **followpos**: `Set`\<[`PositionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.PositionNode)\>
 
-Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/dfa/src/nodes.ts#L20)
+Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L20)
 
 #### Inherited from
 
@@ -73,7 +73,7 @@ Defined in: [nodes.ts:20](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **get** **firstpos**(): `Set`\<[`PositionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.PositionNode)\>
 
-Defined in: [nodes.ts:113](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/dfa/src/nodes.ts#L113)
+Defined in: [nodes.ts:113](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L113)
 
 ##### Returns
 
@@ -87,7 +87,7 @@ Defined in: [nodes.ts:113](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2
 
 > **get** **lastpos**(): `Set`\<[`PositionNode`](../wiki/@chr33s.pdf-dfa.TypeAlias.PositionNode)\>
 
-Defined in: [nodes.ts:117](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/dfa/src/nodes.ts#L117)
+Defined in: [nodes.ts:117](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L117)
 
 ##### Returns
 
@@ -101,7 +101,7 @@ Defined in: [nodes.ts:117](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2
 
 > **get** **nullable**(): `boolean`
 
-Defined in: [nodes.ts:109](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/dfa/src/nodes.ts#L109)
+Defined in: [nodes.ts:109](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L109)
 
 ##### Returns
 
@@ -113,7 +113,7 @@ Defined in: [nodes.ts:109](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2
 
 > **calcFollowpos**(): `void`
 
-Defined in: [nodes.ts:30](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/dfa/src/nodes.ts#L30)
+Defined in: [nodes.ts:30](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L30)
 
 #### Returns
 
@@ -129,7 +129,7 @@ Defined in: [nodes.ts:30](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a
 
 > **copy**(): `Alternation`
 
-Defined in: [nodes.ts:121](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/dfa/src/nodes.ts#L121)
+Defined in: [nodes.ts:121](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/dfa/src/nodes.ts#L121)
 
 #### Returns
 

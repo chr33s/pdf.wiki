@@ -2,7 +2,7 @@
 
 # Class: PDFStreamWriter
 
-Defined in: [packages/pdf/src/core/writers/pdf-stream-writer.ts:19](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/writers/pdf-stream-writer.ts#L19)
+Defined in: [packages/pdf/src/core/writers/pdf-stream-writer.ts:19](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/writers/pdf-stream-writer.ts#L19)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-stream-writer.ts:19](https://gith
 
 > `protected` `readonly` **context**: [`PDFContext`](../wiki/@chr33s.pdf.Class.PDFContext)
 
-Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:29](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/writers/pdf-writer.ts#L29)
+Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:29](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/writers/pdf-writer.ts#L29)
 
 #### Inherited from
 
@@ -26,7 +26,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:29](https://github.com/
 
 > `protected` `readonly` **objectsPerTick**: `number`
 
-Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:31](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/writers/pdf-writer.ts#L31)
+Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:31](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/writers/pdf-writer.ts#L31)
 
 #### Inherited from
 
@@ -38,7 +38,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:31](https://github.com/
 
 > `protected` **computeBufferSize**(): `Promise`\<\{ `header`: [`PDFHeader`](../wiki/@chr33s.pdf.Class.PDFHeader); `indirectObjects`: \[[`PDFRef`](../wiki/@chr33s.pdf.Class.PDFRef), [`PDFObject`](../wiki/@chr33s.pdf.Class.PDFObject)\][]; `size`: `number`; `trailer`: [`PDFTrailer`](../wiki/@chr33s.pdf.Class.PDFTrailer); \}\>
 
-Defined in: [packages/pdf/src/core/writers/pdf-stream-writer.ts:42](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/writers/pdf-stream-writer.ts#L42)
+Defined in: [packages/pdf/src/core/writers/pdf-stream-writer.ts:42](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/writers/pdf-stream-writer.ts#L42)
 
 #### Returns
 
@@ -54,7 +54,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-stream-writer.ts:42](https://gith
 
 > `protected` **computeIndirectObjectSize**(`__namedParameters`): `number`
 
-Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:98](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/writers/pdf-writer.ts#L98)
+Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:98](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/writers/pdf-writer.ts#L98)
 
 #### Parameters
 
@@ -76,7 +76,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:98](https://github.com/
 
 > `protected` **createTrailerDict**(): [`PDFDict`](../wiki/@chr33s.pdf.Class.PDFDict)
 
-Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:104](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/writers/pdf-writer.ts#L104)
+Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:104](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/writers/pdf-writer.ts#L104)
 
 #### Returns
 
@@ -92,7 +92,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:104](https://github.com
 
 > `protected` **encrypt**(`ref`, `object`, `security`): `void`
 
-Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:152](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/writers/pdf-writer.ts#L152)
+Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:152](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/writers/pdf-writer.ts#L152)
 
 #### Parameters
 
@@ -122,7 +122,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:152](https://github.com
 
 > **serializeToBuffer**(): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:39](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/writers/pdf-writer.ts#L39)
+Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:39](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/writers/pdf-writer.ts#L39)
 
 #### Returns
 
@@ -138,7 +138,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:39](https://github.com/
 
 > `protected` **shouldWaitForTick**(`n`): `boolean`
 
-Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:161](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/writers/pdf-writer.ts#L161)
+Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:161](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/writers/pdf-writer.ts#L161)
 
 #### Parameters
 
@@ -160,7 +160,7 @@ Defined in: [packages/pdf/src/core/writers/pdf-writer.ts:161](https://github.com
 
 > `static` **forContext**(`context`, `objectsPerTick`, `encodeStreams`, `objectsPerStream`): `PDFStreamWriter`
 
-Defined in: [packages/pdf/src/core/writers/pdf-stream-writer.ts:20](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/writers/pdf-stream-writer.ts#L20)
+Defined in: [packages/pdf/src/core/writers/pdf-stream-writer.ts:20](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/writers/pdf-stream-writer.ts#L20)
 
 #### Parameters
 

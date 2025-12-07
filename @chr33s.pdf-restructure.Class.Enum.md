@@ -2,7 +2,7 @@
 
 # Class: Enum\<T\>
 
-Defined in: [enum.ts:5](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/enum.ts#L5)
+Defined in: [enum.ts:5](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/enum.ts#L5)
 
 ## Extends
 
@@ -20,7 +20,7 @@ Defined in: [enum.ts:5](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a85
 
 > **new Enum**\<`T`\>(`type`, `options`): `Enum`\<`T`\>
 
-Defined in: [enum.ts:9](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/enum.ts#L9)
+Defined in: [enum.ts:9](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/enum.ts#L9)
 
 #### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [enum.ts:9](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a85
 
 > **options**: `T`[]
 
-Defined in: [enum.ts:7](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/enum.ts#L7)
+Defined in: [enum.ts:7](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/enum.ts#L7)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [enum.ts:7](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a85
 
 > **type**: `any`
 
-Defined in: [enum.ts:6](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/enum.ts#L6)
+Defined in: [enum.ts:6](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/enum.ts#L6)
 
 ## Methods
 
@@ -62,7 +62,7 @@ Defined in: [enum.ts:6](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a85
 
 > **decode**(`stream`): `T`
 
-Defined in: [enum.ts:15](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/enum.ts#L15)
+Defined in: [enum.ts:15](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/enum.ts#L15)
 
 #### Parameters
 
@@ -80,7 +80,7 @@ Defined in: [enum.ts:15](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a8
 
 > **encode**(`stream`, `value`): `void`
 
-Defined in: [enum.ts:24](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/enum.ts#L24)
+Defined in: [enum.ts:24](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/enum.ts#L24)
 
 #### Parameters
 
@@ -102,7 +102,7 @@ Defined in: [enum.ts:24](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a8
 
 > **fromBuffer**(`buffer`): `T`
 
-Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/base.ts#L5)
+Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/base.ts#L5)
 
 #### Parameters
 
@@ -124,7 +124,7 @@ Defined in: [base.ts:5](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a85
 
 > **size**(): `number`
 
-Defined in: [enum.ts:20](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/enum.ts#L20)
+Defined in: [enum.ts:20](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/enum.ts#L20)
 
 #### Returns
 
@@ -136,7 +136,7 @@ Defined in: [enum.ts:20](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a8
 
 > **toBuffer**(`value`): `Uint8Array`
 
-Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/restructure/src/base.ts#L10)
+Defined in: [base.ts:10](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/restructure/src/base.ts#L10)
 
 #### Parameters
 

@@ -2,7 +2,7 @@
 
 # Class: StalledParserError
 
-Defined in: [packages/pdf/src/core/errors.ts:202](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/errors.ts#L202)
+Defined in: [packages/pdf/src/core/errors.ts:202](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/errors.ts#L202)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/pdf/src/core/errors.ts:202](https://github.com/chr33s/pdf/
 
 > **new StalledParserError**(`pos`): `StalledParserError`
 
-Defined in: [packages/pdf/src/core/errors.ts:203](https://github.com/chr33s/pdf/blob/24f2bf44c1021838d2a855c06d5a2bfa13f3f20e/packages/pdf/src/core/errors.ts#L203)
+Defined in: [packages/pdf/src/core/errors.ts:203](https://github.com/chr33s/pdf/blob/d9d3a2051e05c70b6c5f0c41b8a90073af35c08d/packages/pdf/src/core/errors.ts#L203)
 
 #### Parameters
 
